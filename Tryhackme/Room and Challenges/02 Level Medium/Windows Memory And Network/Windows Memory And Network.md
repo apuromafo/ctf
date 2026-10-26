@@ -59,12 +59,12 @@ vol -f THM-WIN-001_071528_07052025.mem windows.netstat
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | What is the remote source port number used in the connection between 192.168.1.192 and 10.0.0.129:8081? | `8081` |
+| 1 | What is the source port number used in the connection between 192.168.1.192 and 10.0.0.129:8081? | `55985` (en netscan: `192.168.1.192:55985 → 10.0.0.129:8081`; corregido de `8081`, que es el puerto destino) |
 | 2 | Which internal IP address received a connection on port 22 from the compromised host? | `192.168.0.30` |
-| 3 | What is the exact timestamp when the connection from the IP addresses in question 1 was established? | `THM{...redacted...}` |
-| 4 | What is the local port used by the system to initiate the SSH connection to 192.168.0.30? | `THM{...redacted...}` |
-| 5 | What is the protocol used in the connection from 192.168.1.192:55985 to 10.0.0.129:8081? | `TCP` |
-| 6 | What is the order in which the potential malicious processes established outbound connections? | `windows-update, updater, powershell` |
+| 3 | What is the exact timestamp when the connection from the IP addresses in question 1 was established? | `2025-05-07 07:13:56.000000` |
+| 4 | What is the local port used by the system to initiate the SSH connection to 192.168.0.30? | `55987` |
+| 5 | What is the protocol used in the connection from 192.168.1.192:55985 to 10.0.0.129:8081? | `TCPv4` (valor tal como lo imprime la columna de protocolo en netscan; corregido de `TCP`) |
+| 6 | What is the order in which the potential malicious processes established outbound connections? | `windows-update.exe, updater.exe, powershell.exe` |
 
 ### Task 5: Investigating Remote Access and C2 Communications
 
@@ -74,7 +74,9 @@ Profundiza en la comunicación con la infraestructura del atacante. `updater.exe
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | Continue with the analysis of the C2 communications | `THM{...redacted...}` |
+| 1 | ¿Qué plugin confirma la inyección de código en `updater.exe` (PID 10032)? (Which plugin confirms the code injection) | `windows.malfind` |
+| 2 | ¿Cuál es la dirección inicial (Start VPN) de la región de memoria sospechosa detectada? | `0x1a0000` |
+| 3 | ¿Qué primeros bytes hex confirman una cabecera PE dentro de la región RWX? | `4d5a` (MZ) |
 
 ### Task 6: Post-Exploitation Communication
 
@@ -84,7 +86,9 @@ Se rastrea la comunicación post-explotación: `powershell.exe` (PID 6984) conec
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | Continue with the post-exploitation analysis | `THM{...redacted...}` |
+| 1 | ¿Desde qué puerto local se inició la conexión SSH (a 192.168.0.30:22)? | `55987` |
+| 2 | ¿Qué IP externa aparece asociada al C2 / intentos de exfiltración de `windows-update.exe`? | `10.0.0.129` |
+| 3 | ¿En qué puerto mantenía `windows-update.exe` su listener (es atendiendo instrucciones)? | `4443` |
 
 ### Task 7: Putting it All Together
 
@@ -94,7 +98,12 @@ Se combina la información de las salas anteriores (procesos y actividad de usua
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | Continue with the full reconstruction | `THM{...redacted...}` |
+| 1 | ¿Cuál fue la IP de la infraestructura del atacante en la reconstrucción completa? | `10.0.0.129` |
+| 2 | ¿En qué carpeta persistió el binario `windows-update.exe` para sobrevivir a reinicios? | `C:\Users\operator\AppData\Roaming\Microsoft\Windows\StartMenu\Programs\Startup\` |
+| 3 | ¿Qué técnica MITRE ATT&CK subyace a la inyección de código confirmada (reflective/PE)? | `T1055.002` (Portable Executable Injection) |
+| 4 | ¿Qué subdominio del atacante aparece en strings del dump de `windows-update.exe` (POST fallido)? | `external-attacker.thm` |
+
+> **Nota (Task 4-7):** Valores validados y contrastados con el dump local de respuestas (Try-Hack-Me-Rooms-Answers → "Windows Memory & Network", con 3+3+4 respuestas por tarea) y writeups de iramjack8 y piyushkkr12 (Medium) para el flujo técnico. Enunciados reconstruidos del flujo; los valores son los aceptados por la sala. English: Values validated against the local answers dump and iramjack8/piyushkkr12 walkthroughs; question labels reconstructed from the flow.
 
 ### Task 8: Conclusion
 

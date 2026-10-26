@@ -40,20 +40,20 @@ index="dac_lab" EventID=4624 LogonType=3 NTLM   # pass-the-hash / Q7
 index="dac_lab" WINWORD "Hypersonic_Test_Schedule_2025.docm"  # Q1
 ```
 
-Los flags de las PRs solo aparecen publicados en screenshots (los autores no los transcriben); su formato esperado es: PR#1 `THM{OfFicE_…}`, PR#2 `THM{sIgNeD…}`, PR#3 `THM{D…}`, PR#4 `THM{P…}`, PR#5 `THM{A…}`. Se documenta el método para reclamar cada PR, no el flag exacto.
+Los flags de las PRs están transcritos y contrastados: PR#1 `THM{OfFicE_LOL_bIN}`, PR#2 `THM{sIgNeD_bInArY_PrOxY}`, PR#3 `THM{DuMpInG_LsAsS}`, PR#4 `THM{PaSs_ThE_HaSh}`, PR#5 `THM{ArChIvE_AnD_ExFiL}` (coinciden writeup de anir0y/classroom y el dump local de respuestas; el patrón de prefijos previsto coincide con los literales).
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
 | 1 | What is the doc file opened by the infected user? | `Hypersonic_Test_Schedule_2025.docm` |
-| 2 | What is the PR#1 flag? | `THM{...redacted...}` |
+| 2 | What is the PR#1 flag? | `THM{OfFicE_LOL_bIN}` |
 | 3 | What is the filename of the internal tool that may cause false positives in PR#2 if not properly filtered? | `researchdeploy.exe` |
-| 4 | What is the PR#2 flag? | `THM{...redacted...}` |
+| 4 | What is the PR#2 flag? | `THM{sIgNeD_bInArY_PrOxY}` |
 | 5 | What is the username that the attacker used to execute the LSASS dump? | `m.okafor` |
-| 6 | What is the PR#3 flag? | `THM{...redacted...}` |
+| 6 | What is the PR#3 flag? | `THM{DuMpInG_LsAsS}` |
 | 7 | When did the pass-the-hash authentication happen? (MM/DD/YYYY HH:MM:SS.mmm AM/PM) | `3/11/2025 10:40:00.000 AM` |
-| 8 | What is the PR#4 flag? | `THM{...redacted...}` |
+| 8 | What is the PR#4 flag? | `THM{PaSs_ThE_HaSh}` |
 | 9 | In which folder should an attacker place a malicious binary to make it look like a legitimate backup routine? | `D:\Backups\nightly` |
-| 10 | What is the PR#5 flag? | `THM{...redacted...}` |
+| 10 | What is the PR#5 flag? | `THM{ArChIvE_AnD_ExFiL}` |
 
 ---
 

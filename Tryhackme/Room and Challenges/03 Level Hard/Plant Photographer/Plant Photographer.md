@@ -22,9 +22,9 @@ La sala plantea una cadena en la que primero se pide la API key del servicio de 
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | What API key is used to retrieve files from the secure storage service? | `THM{...redacted...}` |
-| 2 | What is the flag in the admin section of the website? | `THM{...redacted...}` |
-| 3 | What flag is stored in a text file in the server's web directory? | `THM{...redacted...}` |
+| 1 | What API key is used to retrieve files from the secure storage service? | `THM{Hello_Im_just_an_API_key}` |
+| 2 | What is the flag in the admin section of the website? | `THM{c4n_i_haz_flagz_plz?}` |
+| 3 | What flag is stored in a text file in the server's web directory? | `THM{SSRF2RCE_2_1337_4_M3}` |
 
 ---
 
@@ -63,6 +63,23 @@ nmap -> 22/tcp + 80/tcp (Werkzeug 0.16.0, debug=True)
 **MITRE ATT&CK:** T1190 (Exploit Public-Facing Application), T1059 (Command and Scripting Interpreter), T1078 (Valid Accounts), T1552.001 (Unsecured Credentials: Credentials In Files), T1210 (Exploitation of Remote Services)
 
 **Fuente:** [TryHackMe - Plant Photographer](https://tryhackme.com/room/plantphotographer)
+
+**Referencias / Writeups consultados:**
+
+- "Plant Photographer Write-up" — 0xb0b → [GitBook](https://0xb0b.gitbook.io/writeups/tryhackme/2026/plant-photographer)
+- "Plant Photographer Write-up" — jaxafed → [jaxafed.github.io](https://jaxafed.github.io/posts/tryhackme-plant_photographer/)
+- "TryHackMe: Plant Photographer" — khyrr → [khyrr.github.io](https://khyrr.github.io/posts/thm-plant-photographer/)
+- "Plant Photographer Writeup" — KaliMax → [Notion (alive-club-f8d)](https://alive-club-f8d.notion.site/Plant-Photographer-Writeup-3331fd44f31080c8b494e6673bb4c931)
+- "Plant Photographer - Write-Up" — cle.hack → [clemensgooooo.github.io](https://clemensgooooo.github.io/posts/Plant-Photographer/)
+- "YouTube video walk through" — djalilayed → [YouTube](https://youtu.be/OJ2xTTdmNSk)
+
+**Otros contrastes usados en la validación (websearch):**
+
+- "TryHackMe: Plant Photographer CTF Walkthrough" — 0xcrax → [0xcrax.github.io](https://0xcrax.github.io/posts/tryhackme-plant-photographer-writeup/)
+- "Plant Photographer TryHackMe Walkthrough (2026)" — m0ro23 → [Medium](https://medium.com/@m0ro23/plant-photographer-tryhackme-walkthrough-2026-ssrf-to-rce-via-werkzeug-console-a546bfb93ad2)
+- "SSRF, File Read, and Werkzeug RCE" — Aniket Pandey → [blogs.aniketpandey.website](https://blogs.aniketpandey.website/tryhackme-plant-photographer-walkthrough-ssrf-file-read-and-werkzeug-rce)
+- Sharon Jebitok → [sharonjebitok.com](https://www.sharonjebitok.com/plant-photographer-tryhackme)
+- Dump local de respuestas (Try-Hack-Me-Rooms-Answers): Plant Photographer → las 3 flags coinciden.
 
 ---
 

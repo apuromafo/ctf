@@ -36,7 +36,7 @@ for k in ("model.layers.22.mlp.down_proj.weight", "model.layers.23.mlp.down_proj
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | What's the flag? | `THM{...redacted...}` |
+| 1 | What's the flag? | `THM{1_4m_f34rl3ss_4nd_th3r3f0r3_p0w3rful}` |
 
 ---
 

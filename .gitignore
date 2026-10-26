@@ -26,3 +26,4 @@ __pycache__/
 status/
 dockerlabs/
 dockerlabs/
+dockerlabs/Resources/_result_dl.json

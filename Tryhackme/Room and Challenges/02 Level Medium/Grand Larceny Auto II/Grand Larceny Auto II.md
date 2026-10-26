@@ -20,13 +20,13 @@
 
 ### Task 2: Challenge
 
-**Explicación:** 2ª tarea: obtener la flag real. Al completar la cadena de checkpoints y reclamar como `player`, el server responde con la flag **falsa/decoys** `THM{n1c3_dr1v1ng_but_th4ts_th3_wr0ng_v4ult}` ("civilian access — the real vault is staff-only"). La flag REAL no está publicada literalmente: se obtiene reutilizando una claim válida con `role=staff`. 2nd task: obtain the real flag. Completing the checkpoint chain and claiming as `player` returns the **fake/decoy** flag `THM{n1c3_dr1v1ng_but_th4ts_th3_wr0ng_v4ult}` ("civilian access — the real vault is staff-only"). The REAL flag is not published literally: it is obtained by reusing a valid claim with `role=staff`.
+**Explicación:** 2ª tarea: obtener la flag real. Al completar la cadena de checkpoints y reclamar como `player`, el server responde con la flag **falsa/decoys** `THM{n1c3_dr1v1ng_but_th4ts_th3_wr0ng_v4ult}` ("civilian access — the real vault is staff-only"). La flag REAL es `THM{Th4ts_th3_wr0ng_g4m3_t0mmy}`: se obtiene reutilizando una claim válida con el role staff derivado por SHA-1 (el `role` no está firmado). 2nd task: obtain the real flag. Completing the checkpoint chain and claiming as `player` returns the **fake/decoy** flag `THM{n1c3_dr1v1ng_but_th4ts_th3_wr0ng_v4ult}` ("civilian access — the real vault is staff-only"). The REAL flag is `THM{Th4ts_th3_wr0ng_g4m3_t0mmy}`, obtained by replaying a valid claim with the SHA-1-derived staff role (the `role` field is not covered by the signature).
 
-Nota: La flag real no está publicada por los walkthroughs (solo confirman la falsa `THM{n1c3_dr1v1ng_but_th4ts_th3_wr0ng_v4ult}`); se documenta el método con el que se reclama (replay del HMAC con `role=staff`), no el literal. English: The real flag is not published by walkthroughs (only the fake `THM{n1c3_dr1v1ng_but_th4ts_th3_wr0ng_v4ult}` is confirmed); the method to claim it (HMAC replay with `role=staff`) is documented, not the literal.
+Nota: Valor validado y contrastado: la flag real es `THM{Th4ts_th3_wr0ng_g4m3_t0mmy}`, confirmada por writeups de Ghosteye44 y sunjid-ahmed y por el dump local de respuestas. English: Value validated and cross-checked: the real flag is confirmed by walkthroughs and the local answers dump.
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | What is the flag? | `THM{...redacted...}` |
+| 1 | What is the flag? | `THM{Th4ts_th3_wr0ng_g4m3_t0mmy}` (la falsa/señuelo es `THM{n1c3_dr1v1ng_but_th4ts_th3_wr0ng_v4ult}`) |
 
 ---
 

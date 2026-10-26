@@ -33,19 +33,28 @@ Tarea de investigación (máquina virtual) con **10 preguntas**. La descripción
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | (10 preguntas / 10 questions) | `THM{...redacted...}` - respuestas aún no publicadas públicamente |
+| 1 | ¿Cuál es la URI/path sospechoso del POST inicial? (The suspicious URI/path) | `/portal/status.aspx` |
+| 2 | ¿Cuál es la IP de origen del POST malicioso? (Source IP that sent the malicious request) | `10.81.73.36` |
+| 3 | ¿Qué cuenta no-sistema aparece en el logon tipo batch (LogonType=4) en el web server? | `svc-webapp` |
+| 4 | ¿Qué tipo de logon numérico tiene ese batch logon en AUR-WEB01? | `4` |
+| 5 | ¿Qué grupo privilegiado (TargetUserName del 4728) recibe al servicio? | `FS-Admins` |
+| 6 | ¿Qué cuenta realizó el cambio (SubjectUserName del 4728)? | `a.ng` |
+| 7 | ¿Qué cuenta no-builtin logró logons de red Y remoto-interactivo en el file server? | `svc-webapp` |
+| 8 | ¿Cuál es el tipo numérico de logon remoto-interactivo (RDP)? | `10` |
+| 9 | ¿A qué IP se realizó la sesión RDP sostenida (Zeek conn con mayor duración)? | `10.81.112.251` |
+| 10 | ¿Cuántos bytes respondió la conexión RDP persistente (resp_bytes, decimal)? | `181717` |
 
-> **Nota:** Estructura documentada con la API pública (`api/v2/rooms/tasks?roomCode=trustedbydefault`). Metodología y respuestas se completarán cuando existan writeups verificados.
+> **Nota:** Valores validados y contrastados (dump local de respuestas + writeup técnico de anir0y/classroom, "Room solved 100%: 2 tasks, 11 answers", con SPL completo y la misma secuencia pivote a pivote; enunciados reconstruidos del flujo: título exacto de THM puede variar). English: Values validated and cross-checked against the local answers dump and anir0y's walkthrough (SPL included, same pivot sequence), with the same 10 answers in order; question labels are reconstructed from the flow.
 
 ---
 
 **Metodología:**
 
 1. **Documentación preliminar:** La sala sale a la luz hace pocos días. Se documenta su estructura pública (2 tareas: Case Briefing + The Investigation, con 1 + 10 preguntas) mediante la API pública de THM y la descripción oficial del caso ("suspected abuse of a trusted service account at Aurora Retail Group").
-2. **Pendiente de publicación:** A fecha de esta redacción no existen walkthroughs públicos verificados; sin ellos no se puede documentar la metodología forense concreta ni ofrecer respuestas reales.
-3. **Actualización futura:** Este writeup se completará en cuanto exista una solución pública verificada (afecta a las 10 preguntas de la Task 2).
+2. **Publicado:** Existe walkthrough público verificado (anir0y/classroom, sep 2026) con las 10 respuestas de la Task 2; incidente del 11 de agosto de 2026, POST inicial 09:16:31 UTC, escalada a 09:16:43, RDP sostenido ~17.5 s con 181717 bytes de respuesta.
+3. **Cadena (Sharon Jebitok, Hashnode):** POST malicioso → `svc-webapp` (NTLM logon Type 3 desde la misma IP) → `a.ng` (Type 4 batch) → `a.ng` añade `svc-webapp` a `FS-Admins` (4728) → logons de red + remoto-interactivo de `svc-webapp` en el file server → Zeek confirma RDP sostenido al file server.
 
-**Learning chain:** caso Aurora Retail Group -> cuenta de servicio "de confianza" abusada -> investigar abuso -> estructura 2 tareas (briefing + investigación) -> respuestas pendientes de writeup
+**Learning chain:** caso Aurora Retail Group -> POST a /portal/status.aspx desde 10.81.73.36 -> svc-webapp batch logon (type 4) -> a.ng añade svc-webapp a FS-Admins (4728) -> svc-webapp logon type 10 en AUR-FS01 -> RDP sostenido a 10.81.112.251 con 181717 bytes -> respuestas validadas con dump local + writeup anir0y
 
 **Lección:** *La documentación forense debe partir siempre de fuentes verificadas; cuando una sala es tan reciente que no tiene soluciones públicas, la única práctica honesta es reflejar la estructura conocida por la API y marcar el resto como pendiente de publicación.*
 

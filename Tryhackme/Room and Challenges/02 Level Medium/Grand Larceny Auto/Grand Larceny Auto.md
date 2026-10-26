@@ -14,11 +14,11 @@
 
 **Explicación:** 1 tarea (descargable). Abrir `GrandLarcenyAuto.dll` (.NET) en **dnSpy**. En el espacio de nombres `GrandLarcenyAuto`: `CheatConsole.Submit` tiene un código hardcodeado (flag señuelo/decoy), `CryptoUtil` contiene las claves, `GameController`, `PlayerState` (`WantedStars`, `Cash`, `X`, `Y`, `InCar`) y `SafehouseVault`. `SafehouseVault.TryOpen()` está ofuscado con control-flow flattening (un switch gigante) y exige **`WantedStars >= 6`**. Vía dinámica: parchear la DLL y jugar hasta abrir la bóveda. Vía estática (la demostrada): proyecto consola .NET 8 con `<Reference HintPath="GrandLarcenyAuto.dll">`; `var player = new PlayerState { WantedStars = 6 }; new SafehouseVault(player).TryOpen();` y `dotnet run` → salida `VAULT UNSEALED` + flag. 1 pregunta. En inglés: 1 task (downloadable). Open `GrandLarcenyAuto.dll` (.NET) in **dnSpy**. In namespace `GrandLarcenyAuto`: `CheatConsole.Submit` has hardcoded code (decoy flag), `CryptoUtil` holds the keys, `GameController`, `PlayerState` (`WantedStars`, `Cash`, `X`, `Y`, `InCar`) and `SafehouseVault`. `SafehouseVault.TryOpen()` is obfuscated with control-flow flattening (a giant switch) and requires **`WantedStars >= 6`**. Dynamic route: patch the DLL and play until the vault opens. Static route (the demonstrated one): a .NET 8 console project with `<Reference HintPath="GrandLarcenyAuto.dll">`; `var player = new PlayerState { WantedStars = 6 }; new SafehouseVault(player).TryOpen();` and `dotnet run` → output `VAULT UNSEALED` + flag. 1 question.
 
-Nota: La salida de `SafehouseVault.TryOpen()` imprime `VAULT UNSEALED` seguido de `THM{...}`; el valor exacto no está publicado por los walkthroughs. Aquí no se compila la flag real (decoy ni original); se documenta el método que la imprime. English: The output of `SafehouseVault.TryOpen()` prints `VAULT UNSEALED` followed by `THM{...}`; the exact value is not published by walkthroughs. No real flag (decoy or original) is compiled here; the method that prints it is documented.
+Nota: Valor validado y contrastado: `THM{h0tf1x3d_my_0wn_w4nt3d_l3v3l}` confirmado por writeups de lawvye, sudoroot523, infosecwriteups y sunjid-ahmed, y por el dump local de respuestas. English: Value validated and cross-checked: confirmed by multiple walkthroughs and the local answers dump.
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | What is the flag? | `THM{...redacted...}` |
+| 1 | What is the flag? | `THM{h0tf1x3d_my_0wn_w4nt3d_l3v3l}` |
 
 ---
 

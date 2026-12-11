@@ -35,7 +35,8 @@ Un certificado digital liga una identidad a una clave pública; contiene la clav
 
 | Pregunta / Question | Respuesta / Answer |
 |----------|--------|
-| Complete the task based on the reading | `THM{...redacted...}` |
+| In asymmetric cryptography, which key is openly shared with others? | `public key` |
+| What certificate component shows information about the certificate entity that issued a certificate? | `CN` |
 
 ### Task 3: Autoridades certificadoras y confianza / Certificate Authorities and trust
 **Explicación:**
@@ -47,9 +48,9 @@ La CA es la entidad de confianza que emite y firma certificados: existe una raí
 
 | Pregunta / Question | Respuesta / Answer |
 |----------|--------|
-| Which type of certificate is used to bridge the root CA and end-entity certificates in the trust chain? | `intermediate certificate` |
+| What do we call a trusted entity for third-party verification of certificates? | `certificate authority` |
 
-### Task 4: Ciclo de vida del certificado / Certificate lifecycle
+### Task 4: Ciclo de vida y jerarquía de confianza / Lifecycle and Trust Hierarchy
 **Explicación:**
 
 El ciclo de vida abarca generación de claves y CSR, solicitud a la CA, emisión y publicación, uso, renovación y, finalmente, revocación o expiración; la revocación retira un certificado antes de su expiración.
@@ -59,7 +60,10 @@ El ciclo de vida abarca generación de claves y CSR, solicitud a la CA, emisión
 
 | Pregunta / Question | Respuesta / Answer |
 |----------|--------|
-| Complete the task based on the reading | `THM{...redacted...}` |
+| What certificate servers act as an intermediary connecting root certificates with intermediate certificates? | `Intermediate server` |
+| What certificate format is often used in Windows servers? | `PFX` |
+| What certificate format is commonly used in Linux? | `PEM` |
+| What is another name for a "chain certificate"? | `intermediate certificate` |
 
 ### Task 5: Mejores prácticas y retos de PKI / PKI best practices and challenges
 **Explicación:**
@@ -73,28 +77,42 @@ Las mejores prácticas pasan por proteger la clave privada (HSM), separar la CA 
 |----------|--------|
 | What is the best way to check a certificate's revocation status? | `OCSP` |
 
-### Task 6: Conclusión / Conclusion
+### Task 6: Parte práctica — TryHatMe / Practical
 **Explicación:**
 
-Resumen de la sala: importancia de PKI para asegurar el ciclo de vida de los certificados y las comunicaciones.
+La parte práctica gira en torno al sitio TryHatMe: se inspecciona su certificado autofirmado (la *locality* del certificado es `Meowing`), se vuelcan credenciales que esconden una flag, y se revisan pedidos de sombreros (el primero ordenado por `cap_collector` es un `witch hat` y hay peticiones ocultas en los pedidos).
 
-> **ES:** Resumen de la sala: importancia de PKI para asegurar el ciclo de vida de los certificados y las comunicaciones.
-> **EN:** Room summary: importance of PKI to secure certificate lifecycles and communications.
+> **ES:** Práctica TryHatMe: inspección del certificado autofirmado (locality `Meowing`), credenciales filtradas con flag oculta, y pedidos de sombreros con peticiones encubiertas.
+> **EN:** TryHatMe practical: inspecting the self-signed certificate (locality `Meowing`), leaked credentials with a hidden flag, and hat orders with covert requests.
 
 | Pregunta / Question | Respuesta / Answer |
 |----------|--------|
-| Complete the room | No answer needed |
+| What's the locality of the self-signed certificate used by the TryHatMe website? | `Meowing` |
+| What's the hidden flag in the credentials dumped? | `THM{Pa55w0rdHats!}` |
+| What's the first hat ordered by cap_collector? | `witch hat` |
+| What other hat requests are lurking in the TryHatMe orders? | `THM{HaTTriCxZ}` |
+
+> **Nota:** El dump local agrupa en la Task 6 solo las 3 últimas respuestas; la `locality` `Meowing` pertenece a la práctica según la clave completa del room (frontera exacta de task puede variar según la versión de la sala). English: the local dump groups only the last 3 answers under Task 6; the `Meowing` locality belongs to the practical per the full room answer key.
 
 ### Tabla de preguntas y respuestas
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | Continue to the next task | `No answer needed` |
-| 2 | Complete the task based on the reading | `THM{...redacted...}` |
-| 3 | Which type of certificate is used to bridge the root CA and end-entity certificates in the trust chain? | `intermediate certificate` |
-| 4 | Complete the task based on the reading | `THM{...redacted...}` |
-| 5 | What is the best way to check a certificate's revocation status? | `OCSP` |
-| 6 | Complete the room | `No answer needed` |
+| 1 | Complete to the next task (Task 1) | `No answer needed` |
+| 2 | In asymmetric cryptography, which key is openly shared with others? | `public key` |
+| 3 | What certificate component shows information about the certificate entity that issued a certificate? | `CN` |
+| 4 | What do we call a trusted entity for third-party verification of certificates? | `certificate authority` |
+| 5 | What certificate servers act as an intermediary connecting root certificates with intermediate certificates? | `Intermediate server` |
+| 6 | What certificate format is often used in Windows servers? | `PFX` |
+| 7 | What certificate format is commonly used in Linux? | `PEM` |
+| 8 | What is another name for a "chain certificate"? | `intermediate certificate` |
+| 9 | What is the best way to check a certificate's revocation status? | `OCSP` |
+| 10 | What's the locality of the self-signed certificate used by the TryHatMe website? | `Meowing` |
+| 11 | What's the hidden flag in the credentials dumped? | `THM{Pa55w0rdHats!}` |
+| 12 | What's the first hat ordered by cap_collector? | `witch hat` |
+| 13 | What other hat requests are lurking in the TryHatMe orders? | `THM{HaTTriCxZ}` |
+
+> **Nota de validación (12 preguntas con respuesta + 1 intro):** clave íntegra contrastada con el dump local de respuestas (Try-Hack-Me-Rooms-Answers → "Public Key Infrastructure") y la clave pública de thmrevenant (GitHub, rooms/public key infrastructure.txt); flujo práctico cross-check con writeups de RosanaFSS, sornphut y sehgalrudra07 (Medium). English: full set of 12 answers cross-validated against the local answers dump, the public thmrevenant answer key, and three Medium walkthroughs.
 
 ---
 

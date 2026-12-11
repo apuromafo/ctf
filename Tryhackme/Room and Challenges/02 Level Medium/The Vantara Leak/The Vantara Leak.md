@@ -5,13 +5,13 @@
 | **Slug** | `thevantaraleak` |
 | **Link** | [TryHackMe](https://tryhackme.com/room/thevantaraleak) |
 | **Sección** | 02 Level Medium |
-| **Fuente** | texto oficial THM + anotaciones propias |
+| **Fuente** | texto oficial THM + anotaciones propias + C09N1T1V3 (GitHub, Forensic/Vantara.md) |
 | **Componentes** | KAPE / EZ Tools / Timeline Explorer / DFIR / MFT / Prefetch / Amcache / SAM / Event 4648 |
 | **Impacto** | Reconstruir una cadena de intrusión completa de Windows a partir de un triage KAPE, incluyendo C2, persistencia y movimiento lateral |
 
 ---
 
-**Contexto:** Sala **DFIR de Windows** de dificultad Media basada en un **triage KAPE** (`Vantara-Artefacts.zip`). El incidente es una cadena de intrusión del **05-06-2026 (05:35-06:26)**: un documento financiero abre el ataque, un binario de `Downloads` se lanza, `certutil` entrega la segunda etapa, el payload se hace pasar por `svchost` en `%TEMP%`, se crea persistencia como tarea programada, se enumera la confianza de dominios con `nltest`, una cuenta de servicio de dominio (`VFG\svc.***`) se usa para movimiento lateral (Event 4648), se crea una cuenta rogue local `help***$` (SAM), y se prepara un archivo de staging. Se resuelve con **EZ Tools + Timeline Explorer** sobre el triage KAPE.
+**Contexto:** Sala **DFIR de Windows** de dificultad Media basada en un **triage KAPE** (`Vantara-Artefacts.zip`). El incidente es una cadena de intrusión del **05-06-2026 (05:35-06:26)**: un documento financiero abre el ataque, `vpnsetup.exe` (desde `Downloads` del usuario `daniel.avery`) se lanza, `certutil` entrega la segunda etapa, el payload se hace pasar por `svchost` en `%TEMP%` (`svchosts.exe`), se crea persistencia como tarea programada (`MicrosoftEdgeupdatecore`), se enumera la confianza de dominios con `nltest`, la cuenta de servicio de dominio `VFG\svc.backup` se usa para movimiento lateral (Event 4648), se crea una cuenta rogue local `helpdesk$` (SAM), y se prepara un archivo de staging. Se resuelve con **EZ Tools + Timeline Explorer** sobre el triage KAPE.
 
 ## Solucionario
 
@@ -29,24 +29,24 @@ Tarea de briefing (sitio estático). Presenta el caso "The Vantara Leak" (fuga d
 
 **Explicación:**
 
-Tarea de investigación (máquina virtual) con **12 preguntas** sobre el triage KAPE. Los autores de los walkthroughs enmascaran los valores exactos; donde el valor exacto sí se conoce y es seguro, se indica de forma parcial. La convención usada aquí: se muestra el patrón del valor (señalando que la versión pública está enmascarada) y `THM{...redacted...}` para el flag.
+Tarea de investigación (máquina virtual) con **12 preguntas** sobre el triage KAPE. La mayoría de los walkthroughs públicas enmascaran los valores exactos; los literales aquí presentes se contrastaron con el informe DFIR de C09N1T1V3 (GitHub, Forensic/Vantara.md, con capturas de PECmd/AmcacheParser/MFTECmd) y encajan con los patrones parcialmente publicados por otros autores. Quedan aún enmascarados y sin fuente pública unmasked: Q2 (SHA1 completo), Q10, Q11, Q12 y la flag final.
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | What executable was launched during the incident from Downloads? | `VPN********.exe` |
-| 2 | What is the SHA1 of that executable (Amcache)? | `d3c83599.d157` |
-| 3 | What is the native binary that delivered the second stage? | `cert****.exe` |
-| 4 | What process did the payload masquerade as? | `svc****.exe` |
-| 5 | What is the name of the scheduled persistence task? | `Microsoft..Core` |
-| 6 | What is the full command path of that task? | `.\AppData\Local\Temp\svc*****.exe` |
-| 7 | What domain trust enumeration tool was used? | `nl****` |
-| 8 | What domain account was used for lateral movement (Event 4648)? | `VFG\svc.******` |
-| 9 | What local rogue account was created (SAM)? | `help****$` |
+| 1 | What executable was launched during the incident from Downloads? | `vpnsetup.exe` |
+| 2 | What is the SHA1 of that executable (Amcache)? | `d3c83599.d157…` *(parcial; el hash completo solo aparece en las capturas del repo C09N1T1V3, no transcritas)* |
+| 3 | What is the native binary that delivered the second stage? | `certutil.exe` |
+| 4 | What process did the payload masquerade as? | `svchost.exe` |
+| 5 | What is the name of the scheduled persistence task? | `MicrosoftEdgeupdatecore` *(así aparece en `TaskCache\Tree`; casing exacto p.ej. `MicrosoftEdgeUpdateCore` — confirmar en lab)* |
+| 6 | What is the full command path of that task? | `.\AppData\Local\Temp\svchosts.exe` *(la transcripción del repo cita la carpeta como `Tmp` — confirmar en lab)* |
+| 7 | What domain trust enumeration tool was used? | `nltest` |
+| 8 | What domain account was used for lateral movement (Event 4648)? | `VFG\svc.backup` |
+| 9 | What local rogue account was created (SAM)? | `helpdesk$` |
 | 10 | What financial document was opened during the attack (LNK)? | `Q1_2026_*******_Summary.txt` |
 | 11 | What is the size in bytes of the staging file (MFT)? | `4**` |
 | 12 | What is the user-discovery command and its run count (Prefetch RunCount)? | `whoami, 1*` |
 
-> **Nota (Q8):** El evento 4648 (logon explícito) que apunta a movimiento lateral usa la cuenta de dominio `VFG\svc.***`; `VFG-CTR-W019\Administrator` es una cuenta **local** que actúa de señuelo (decoy), no es la respuesta.
+> **Nota (Q8):** El evento 4648 (logon explícito) que apunta a movimiento lateral usa la cuenta de dominio `VFG\svc.backup`; `VFG-CTR-W019\Administrator` es una cuenta **local** que actúa de señuelo (decoy), no es la respuesta.
 >
 > **Nota (Q10/Q11):** El documento financiero abierto por el LNK es `Q1_2026_*******_Summary.txt` y el archivo de staging es `data_backup.zip` en `\Windows\Temp` (creado 06:04:29), de tamaño `4**` bytes.
 
@@ -64,11 +64,11 @@ Tarea de investigación (máquina virtual) con **12 preguntas** sobre el triage 
 8. **Q9 (cuenta rogue):** En la **SAM** (a través de Registry Explorer sobre el hive del Registro) se detecta la cuenta local rogue `help****$` (RID `0x3F1`).
 9. **Q10/Q11 (documento y staging):** Con `LECmd` (jump lists/LNK) se ve el documento financiero abierto `Q1_2026_*******_Summary.txt` (Q10); con `MFTECmd` se localiza el `data_backup.zip` de staging en `\Windows\Temp` (creado 06:04:29), cuyo tamaño en la MFT da los `4**` bytes (Q11).
 
-**Learning chain:** KAPE triage -> Timeline Explorer -> documento Q1_2026_*_Summary.txt -> ejecutable Downloads (SHA1 Amcache) -> certutil 2a etapa -> payload svchost impostor (persistencia task Microsoft..Core) -> nltest trust enum -> whoami RunCount -> Event 4648 (VFG\svc) -> SAM rogue help****$ -> data_backup.zip staging
+**Learning chain:** KAPE triage -> Timeline Explorer -> documento Q1_2026_*_Summary.txt -> vpnsetup.exe desde Downloads (SHA1 en Amcache) -> certutil 2a etapa -> payload svchosts.exe impostor (persistencia tarea MicrosoftEdgeupdatecore) -> nltest trust enum -> whoami RunCount -> Event 4648 (VFG\svc.backup) -> SAM rogue helpdesk$ -> data_backup.zip staging
 
 **Lección:** *Un triage **KAPE + EZ Tools + Timeline Explorer** reconstruye la cadena completa del incidente en una sola línea de tiempo: Prefetch y Amcache identifican el binario y su hash, el Registro y Events 4648 cubren la persistencia y el movimiento lateral, y conviene recordar que las cuentas locales (como `VFG-CTR-W019\Administrator`) son señuelos que hay que descartar frente a las cuentas de dominio reales usadas en el ataque.*
 
-**MITRE ATT&CK:** T1190 (Exploit Public-Facing Application) · T1105 (Ingress Tool Transfer) · T1053.005 (Scheduled Task) · T1482 (Domain Trust Discovery) · T1136.001 (Local Account) · CWE-798 (Hard-coded Credentials)
+**MITRE ATT&CK:** T1078.002 (Valid Accounts: Domain Accounts, svc.backup) · T1105 (Ingress Tool Transfer, certutil) · T1053.005 (Scheduled Task) · T1036.005 (Masquerading: svchosts.exe) · T1482 (Domain Trust Discovery, nltest) · T1136.001 (Local Account, helpdesk$) · CWE-798 (Hard-coded Credentials)
 
 **Fuente:** [TryHackMe - The Vantara Leak](https://tryhackme.com/room/thevantaraleak)
 

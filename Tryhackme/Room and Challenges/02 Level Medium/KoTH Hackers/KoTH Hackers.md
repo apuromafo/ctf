@@ -69,15 +69,17 @@ Las 9 flags son archivos distribuidos por el sistema (formato `thm{...}`, **valo
 
 | # | Ubicación / Location | Flag |
 |---|---|---|
-| 1 | `/var/ftp/.flag` (FTP anónimo) | `thm{...redacted...}` |
-| 2 | `/home/rcampbell/.flag` | `thm{...redacted...}` |
-| 3 | `/home/tryhackme/.flag` | `thm{...redacted...}` |
-| 4 | `/home/production/.flag` | `thm{...redacted...}` |
-| 5 | `/root/.flag` | `thm{...redacted...}` |
-| 6 | `/home/gcrawford/business.txt` | `thm{...redacted...}` |
-| 7 | `/home/production/webserver/resources/main.css` (comentario) | `thm{...redacted...}` |
-| 8 | `/etc/vsftpd.conf` (comentario) | `thm{...redacted...}` |
-| 9 | `/etc/ssh/sshd_config` (comentario) | `thm{...redacted...}` |
+| 1 | `/var/ftp/.flag` (FTP anónimo) | `thm{678d0231fb4e2150afc1c4e336fcf44d}` |
+| 2 | `/home/rcampbell/.flag` | `thm{12361ad240fec43005844016092f1e05}` |
+| 3 | `/home/tryhackme/.flag` | `thm{3ce2fe64055d3b543360c3fc880194f8}` |
+| 4 | `/home/production/.flag` | `thm{879f3238fb0a4bf1c23fd82032d237ff}` |
+| 5 | `/root/.flag` | `thm{b94f8d2e715973f8bc75fe099c8492c4}` |
+| 6 | `/home/gcrawford/business.txt` | `thm{d8deb5f0526ec81f784ce68e641cde40}` |
+| 7 | `/home/production/webserver/resources/main.css` (comentario) | `thm{b63670f7192689782a45d8044c63197f}` |
+| 8 | `/etc/vsftpd.conf` (comentario) | `thm{2124a8091b664c98a0e5bdbb7a4fa1cb}` |
+| 9 | `/etc/ssh/sshd_config` (comentario) | `thm{068754683abe0bf81fb621ce55a91964}` |
+
+**Nota de validación:** los 9 literales provienen del transcript raw con outputs reales de `cat` del writeup de jesusgavancho (GitHub) — una misma instancia donde los 9 aparecen consecutivamente, lo que los valida entre sí; ubicaciones contrastadas además con sckull y el transcript. Recordar: si se recapturan en un despliegue nuevo, los valores cambian (lo relevante son las ubicaciones y el método). English: the 9 literals come from a single documented instance (raw transcript with real `cat` outputs); values are regenerated per deployment.
 
 **Learning chain:** Recon (nmap -sV -p-): 21 FTP / 22 SSH / 80 HTTP / 9999 king → FTP anon → note (rcampbell/gcrawford) + Web /robots.txt + /staff → usuario plague → FTP anon + hydra → rcampbell → python3 cap_setuid+ep → root → HTTP hydra /api/login → plague → /backdoor/shell RCE → SSH production → sudo openssl (GTFOBins) → root → FTP gcrawford → id_rsa (ssh2john/john) → SSH → sudo nano (GTFOBins) → root → echo <alias> > /root/king.txt (King) → Defensa: chattr +i/+a, loops, backdoors
 

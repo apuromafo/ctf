@@ -38,7 +38,7 @@ Lista completa de respuestas de la sala tal como se recoge en la nota original, 
 | 4 | 1.4 | `No answer needed` |
 | 5 | 1.5 | `No answer needed` |
 | 6 | 2.1 | `THM{Gu3st_Pl3as3}` |
-| 7 | 2.2 | `admcrocccrew` |
+| 7 | 2.2 | `admCroccCrew` |
 | 8 | 2.3 | `THM{0n-Y0ur-Way-t0-DA}` |
 | 9 | 2.4 | `THM{Wh4t-t0-d0...Wh4t-t0-d0}` |
 | 10 | 2.5 | `THM{Cr0ccCrewStr1kes!}` |
@@ -48,17 +48,19 @@ Lista completa de respuestas de la sala tal como se recoge en la nota original, 
 **Metodología:**
 1. **Fase de reconocimiento:** completar los pasos interactivos iniciales del laboratorio (sin respuesta escrita).
 2. **Acceso inicial:** obtener el acceso como invitado y recoger la primera flag (`THM{Gu3st_Pl3as3}`).
-3. **Escalada de acceso:** validar la cuenta interna `admcrocccrew` para ganar superficie como administrador.
+3. **Escalada de acceso:** validar la cuenta interna `admCroccCrew` para ganar superficie como administrador.
 4. **Compromiso final:** seguir la cadena hasta la flag definitiva del grupo.
 
 ### Cadena de ataque / Attack Chain
 
 1. Pasos interactivos iniciales (sin respuesta).
 2. Acceso invitado → `THM{Gu3st_Pl3as3}`.
-3. Cuenta `admcrocccrew` → camino a administrador.
+3. Cuenta `admCroccCrew` → camino a administrador.
 4. Flags 2.3 → 2.4 → `THM{Cr0ccCrewStr1kes!}`.
 
-**Learning chain:** invitado → `admcrocccrew` → administrador → cadena de flags → flag final del grupo.
+**Learning chain:** invitado → `admCroccCrew` → administrador → cadena de flags → flag final del grupo.
+
+**Nota de validación:** valores contrastados con writeups de jesusgavancho (transcript raw con outputs de `type`/ Evil-WinRM), lawvye (Medium) y od1l1a (Medium); dificultad oficial confirmada como `insane` en la página del room (algunos writeups la citan mal como Hard). English: values cross-checked against multiple writeups; official difficulty confirmed as insane on the room page.
 
 **Lección:** *En los CTF de acceso inicial conviene registrar cada flag intermedia aunque parezca trivial: es la única forma de reconstruir una cadena de compromiso y no perder pistas en el camino.*
 

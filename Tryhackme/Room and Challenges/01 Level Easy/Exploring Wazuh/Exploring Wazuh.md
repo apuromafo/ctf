@@ -1,5 +1,7 @@
 # Exploring Wazuh
 
+> ⚠️ **Nota de desambiguación (2026-10):** Esta ficha documenta la **versión anterior** de la sala de Wazuh (preguntas: año 2015, Agent/Manager, 196 Security Events, Sysmon, `/var/ossec/ruleset/rules`, auditd, API curl/GET/PUT). TryHackMe **rehizo** la sala con contenido nuevo y una estructura distinta; la ficha de la versión actual está en `02 Level Medium\Exploring Wazuh\Exploring Wazuh.md` (IT Hygiene, CIS, Vulnerability Detection, Discover/Dashboards).
+
 | Dificultad | Tipo | Slug | Link | Sección | Fuente | Componentes | Impacto |
 |---|---|---|---|---|---|---|---|
 | Medium | walkthrough | `exploringwazuh` | [TryHackMe](https://tryhackme.com/r/room/exploringwazuh) | SIEM/XDR | THM | Wazuh, agents, manager, sysmon, auditd, API | Medium |

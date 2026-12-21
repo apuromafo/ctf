@@ -1,7 +1,7 @@
 # DockerLabs — Índice de máquinas / Machine index
 
-> **ES:** 209 maquinas en dockerlabs.es + 3 retiradas | 4640 writeups via API oficial (2026-10-12). Carpetas como dificultad_Nombre.
-> **EN:** 209 machines on dockerlabs.es + 3 retired | 4640 writeups via official API (2026-10-12). Folders as difficulty_Name.
+> **ES:** 219 maquinas en dockerlabs.es + 5 retiradas | Carpetas como dificultad_Nombre.
+> **EN:** 219 machines on dockerlabs.es + 5 retired | Folders as difficulty_Name.
 
 | Máquina / Machine | Dificultad / Difficulty | Refs | 📝 | 🎥 | Estado |
 |---|---|---|---|---|---|
@@ -10,6 +10,7 @@
 | [BreakMySSH](Labs/DockerLabs_Practices/muyfacil_BreakMySSH/README.md) | Muy Fácil | 85 | 70 | 15 | con refs |
 | [FirstHacking](Labs/DockerLabs_Practices/muyfacil_FirstHacking/README.md) | Muy Fácil | 87 | 69 | 18 | con refs |
 | [HedgeHog](Labs/DockerLabs_Practices/muyfacil_HedgeHog/README.md) | Muy Fácil | 39 | 31 | 8 | con refs |
+| [MicroBug](Labs/DockerLabs_Practices/muyfacil_MicroBug/README.md) | Muy Fácil | 0 | 0 | 0 | pendiente |
 | [Obsession](Labs/DockerLabs_Practices/muyfacil_Obsession/README.md) | Muy Fácil | 67 | 53 | 14 | con refs |
 | [Tproot](Labs/DockerLabs_Practices/muyfacil_Tproot/README.md) | Muy Fácil | 30 | 28 | 2 | con refs |
 | [Trust](Labs/DockerLabs_Practices/muyfacil_Trust/README.md) | Muy Fácil | 116 | 90 | 26 | con refs |
@@ -54,6 +55,7 @@
 | [Internship](Labs/DockerLabs_Practices/facil_Internship/README.md) | Fácil | 13 | 10 | 3 | con refs |
 | [JenkHack](Labs/DockerLabs_Practices/facil_JenkHack/README.md) | Fácil | 18 | 16 | 2 | con refs |
 | [kmspwned](Labs/DockerLabs_Practices/facil_kmspwned/README.md) | Fácil | 0 | 0 | 0 | pendiente |
+| [Legacybughunter](Labs/DockerLabs_Practices/facil_Legacybughunter/README.md) | Fácil | 0 | 0 | 0 | pendiente |
 | [Library](Labs/DockerLabs_Practices/facil_Library/README.md) | Fácil | 43 | 36 | 7 | con refs |
 | [Los 3 Hackers](Labs/DockerLabs_Practices/facil_Los 3 Hackers/README.md) | Fácil | 0 | 0 | 0 | pendiente |
 | [Los 40 Ladrones](Labs/DockerLabs_Practices/facil_Los 40 Ladrones/README.md) | Fácil | 33 | 27 | 6 | con refs |
@@ -68,13 +70,16 @@
 | [Pinguinazo](Labs/DockerLabs_Practices/facil_Pinguinazo/README.md) | Fácil | 31 | 26 | 5 | con refs |
 | [PkgPoison](Labs/DockerLabs_Practices/facil_PkgPoison/README.md) | Fácil | 9 | 8 | 1 | con refs |
 | [Pntopntobarra](Labs/DockerLabs_Practices/facil_Pntopntobarra/README.md) | Fácil | 23 | 19 | 4 | con refs |
+| [PokePay](Labs/DockerLabs_Practices/facil_PokePay/README.md) | Fácil | 0 | 0 | 0 | pendiente |
 | [Pressenter](Labs/DockerLabs_Practices/facil_Pressenter/README.md) | Fácil | 18 | 17 | 1 | con refs |
 | [Psycho](Labs/DockerLabs_Practices/facil_Psycho/README.md) | Fácil | 46 | 36 | 10 | con refs |
+| [Red](Labs/DockerLabs_Practices/facil_Red/README.md) | Fácil | 0 | 0 | 0 | pendiente |
 | [Redirection](Labs/DockerLabs_Practices/facil_Redirection/README.md) | Fácil | 6 | 5 | 1 | con refs |
 | [Reflection](Labs/DockerLabs_Practices/facil_Reflection/README.md) | Fácil | 16 | 13 | 3 | con refs |
 | [SecretJenkins](Labs/DockerLabs_Practices/facil_SecretJenkins/README.md) | Fácil | 30 | 26 | 4 | con refs |
 | [ShowTime](Labs/DockerLabs_Practices/facil_ShowTime/README.md) | Fácil | 26 | 20 | 6 | con refs |
 | [Stellarjwt](Labs/DockerLabs_Practices/facil_Stellarjwt/README.md) | Fácil | 14 | 11 | 3 | con refs |
+| [Tron](Labs/DockerLabs_Practices/facil_Tron/README.md) | Fácil | 0 | 0 | 0 | pendiente |
 | [Upload](Labs/DockerLabs_Practices/facil_Upload/README.md) | Fácil | 75 | 60 | 15 | con refs |
 | [Verdejo](Labs/DockerLabs_Practices/facil_Verdejo/README.md) | Fácil | 29 | 25 | 4 | con refs |
 | [Vulnvault](Labs/DockerLabs_Practices/facil_Vulnvault/README.md) | Fácil | 23 | 21 | 2 | con refs |
@@ -95,6 +100,7 @@
 | [Asucar](Labs/DockerLabs_Practices/medio_Asucar/README.md) | Medio | 23 | 21 | 2 | con refs |
 | [BadPlugin](Labs/DockerLabs_Practices/medio_BadPlugin/README.md) | Medio | 8 | 6 | 2 | con refs |
 | [BaluHome](Labs/DockerLabs_Practices/medio_BaluHome/README.md) | Medio | 0 | 0 | 0 | pendiente |
+| [BaluJump](Labs/DockerLabs_Practices/medio_BaluJump/README.md) | Medio | 0 | 0 | 0 | pendiente |
 | [Baremetal](Labs/DockerLabs_Practices/medio_Baremetal/README.md) | Medio | 0 | 0 | 0 | pendiente |
 | [Bashpariencias](Labs/DockerLabs_Practices/medio_Bashpariencias/README.md) | Medio | 20 | 18 | 2 | con refs |
 | [Bigbank](Labs/DockerLabs_Practices/medio_Bigbank/README.md) | Medio | 0 | 0 | 0 | pendiente |
@@ -117,6 +123,7 @@
 | [Dark](Labs/DockerLabs_Practices/medio_Dark/README.md) | Medio | 16 | 14 | 2 | con refs |
 | [Database](Labs/DockerLabs_Practices/medio_Database/README.md) | Medio | 26 | 22 | 4 | con refs |
 | [Decompile](Labs/DockerLabs_Practices/medio_Decompile/README.md) | Medio | 0 | 0 | 0 | pendiente |
+| [DeepLab](Labs/DockerLabs_Practices/medio_DeepLab/README.md) | Medio | 0 | 0 | 0 | pendiente |
 | [Devil](Labs/DockerLabs_Practices/medio_Devil/README.md) | Medio | 7 | 7 | 0 | con refs |
 | [DevTools](Labs/DockerLabs_Practices/medio_DevTools/README.md) | Medio | 14 | 13 | 1 | con refs |
 | [DockHackLab](Labs/DockerLabs_Practices/medio_DockHackLab/README.md) | Medio | 15 | 13 | 2 | con refs |
@@ -144,6 +151,8 @@
 | [Memesploit](Labs/DockerLabs_Practices/medio_Memesploit/README.md) | Medio | 11 | 9 | 2 | con refs |
 | [MyBB](Labs/DockerLabs_Practices/medio_MyBB/README.md) | Medio | 22 | 19 | 3 | con refs |
 | [NightBlade](Labs/DockerLabs_Practices/medio_NightBlade/README.md) | Medio | 0 | 0 | 0 | pendiente |
+| [Noctis](Labs/DockerLabs_Practices/medio_Noctis/README.md) | Medio | 0 | 0 | 0 | pendiente |
+| [Novatech](Labs/DockerLabs_Practices/medio_Novatech/README.md) | Medio | 0 | 0 | 0 | pendiente |
 | [Ofuskeit](Labs/DockerLabs_Practices/medio_Ofuskeit/README.md) | Medio | 5 | 4 | 1 | con refs |
 | [Perrito Mágico](Labs/DockerLabs_Practices/medio_Perrito Mágico/README.md) | Medio | 0 | 0 | 0 | pendiente |
 | [PingPong](Labs/DockerLabs_Practices/medio_PingPong/README.md) | Medio | 20 | 18 | 2 | con refs |
@@ -169,6 +178,7 @@
 | [Swiss](Labs/DockerLabs_Practices/medio_Swiss/README.md) | Medio | 10 | 9 | 1 | con refs |
 | [Talent](Labs/DockerLabs_Practices/medio_Talent/README.md) | Medio | 0 | 0 | 0 | pendiente |
 | [TheDog](Labs/DockerLabs_Practices/medio_TheDog/README.md) | Medio | 10 | 8 | 2 | con refs |
+| [TocTou](Labs/DockerLabs_Practices/medio_TocTou/README.md) | Medio | 0 | 0 | 0 | pendiente |
 | [TrailPack](Labs/DockerLabs_Practices/medio_TrailPack/README.md) | Medio | 0 | 0 | 0 | pendiente |
 | [Unrecover](Labs/DockerLabs_Practices/medio_Unrecover/README.md) | Medio | 10 | 8 | 2 | con refs |
 | [UserSearch](Labs/DockerLabs_Practices/medio_UserSearch/README.md) | Medio | 19 | 16 | 3 | con refs |
@@ -213,6 +223,7 @@
 | [Subversion](Labs/DockerLabs_Practices/dificil_Subversion/README.md) | Difícil | 4 | 4 | 0 | con refs |
 | [SummerVibes](Labs/DockerLabs_Practices/dificil_SummerVibes/README.md) | Difícil | 21 | 17 | 4 | con refs |
 | [Tokenaso](Labs/DockerLabs_Practices/dificil_Tokenaso/README.md) | Difícil | 0 | 0 | 0 | pendiente |
+| [Vaultix-v6](Labs/DockerLabs_Practices/dificil_Vaultix-v6/README.md) | Difícil | 0 | 0 | 0 | pendiente |
 | [Vulnerame](Labs/DockerLabs_Practices/dificil_Vulnerame/README.md) | Difícil | 11 | 8 | 3 | con refs |
 | [Waffy](Labs/DockerLabs_Practices/dificil_Waffy/README.md) | Difícil | 4 | 4 | 0 | 🆕 |
 | [Corruptress](Labs/DockerLabs_Practices/sindato_Corruptress/README.md) | Sin dato | 3 | 3 | 0 | con refs |

@@ -888,41 +888,4 @@ if ($process -and $process.Name -ieq 'powershell.exe' -and
 }
 Remove-Item -LiteralPath 'C:\Windows\Temp\SQ10-Summit-Bridge.ps1' -Force
 ```
-
-## Archivos auxiliares
-
-Los auxiliares reciben las direcciones y materiales obtenidos en tu instancia; los archivos privados producidos durante la ejecución quedan fuera del repositorio.
-
-- [sq10_viewstate_exec.py](scripts/sq10_viewstate_exec.py) - firma y envía el ViewState para ejecutar comandos en `stream-web`.
-- [sq10_reverse_client.ps1](scripts/sq10_reverse_client.ps1) - vincula el SSH del gateway al relay inverso iniciado en `stream-web`.
-- [sq10_reverse_server.py](scripts/sq10_reverse_server.py) - empareja el relay inverso con un puerto SSH local en Kali.
-- [sq10_reverse_launch.py](scripts/sq10_reverse_launch.py) - inicia el cliente PowerShell por medio del ViewState.
-- [sq10_addcomputer_samr.py](scripts/sq10_addcomputer_samr.py) - crea la cuenta temporaria por SAMR sobre SMB cuando el puerto 135 no está accesible.
-- [sq10_forge_ticket.py](scripts/sq10_forge_ticket.py) - genera el TGT del dominio hijo con el SID administrativo adicional del padre.
-- [sq10_dns_wrapper.py](scripts/sq10_dns_wrapper.py) - aplica un mapa de nombres solo al proceso Impacket ejecutado.
-- [sq10_pipe_bridge_parent.ps1](scripts/sq10_pipe_bridge_parent.ps1) - sirve el puente por canal SMB en el controlador padre, limitado al CIDR informado.
-- [sq10_pipe_bridge_upload.py](scripts/sq10_pipe_bridge_upload.py) - envía el servidor del puente al controlador por el recurso SMB.
-- [sq10_pipe_bridge_kali.py](scripts/sq10_pipe_bridge_kali.py) - ofrece SOCKS y reenvío local por el puente del controlador padre.
-- [sq10_pipe_bridge.md](scripts/sq10_pipe_bridge.md) - documenta la preparación y el uso del puente por canal SMB.
-- [sq10_certighost_run_windows.py](scripts/sq10_certighost_run_windows.py) - ejecuta la prueba de concepto de la CA con parámetros leídos de un archivo privado.
-- [SQ10-Parent-Setup.ps1](scripts/SQ10-Parent-Setup.ps1) - verifica el hash del bundle y prepara los archivos de ejecución y recuperación.
-- [SQ10-Arm-Parent-PoC.ps1](scripts/SQ10-Arm-Parent-PoC.ps1) - programa una ejecución única de la prueba de concepto como SYSTEM.
-- [SQ10-Run-Parent-PoC.ps1](scripts/SQ10-Run-Parent-PoC.ps1) - abre temporalmente los puertos del controlador para el retorno de la CA y activa la recuperación.
-- [SQ10-Recover-ParentDC.ps1](scripts/SQ10-Recover-ParentDC.ps1) - restaura los servicios originales del controlador y registra el resultado.
-- [sq10_parent_transfer.py](scripts/sq10_parent_transfer.py) - transfiere archivos nombrados del controlador padre por SMB.
-- [sq10_summit_dcsync_admin.py](scripts/sq10_summit_dcsync_admin.py) - obtiene el hash administrativo de SUMMIT por DCSync y lo graba en archivo privado.
-- [sq10_summit_transfer.py](scripts/sq10_summit_transfer.py) - transfiere archivos nombrados en el recurso administrativo de SUMMIT.
-- [sq10_pipe_bridge_summit.ps1](scripts/sq10_pipe_bridge_summit.ps1) - sirve el segundo puente por canal SMB en `SUMMIT-DC`.
-- [sq10_pipe_bridge_summit_kali.py](scripts/sq10_pipe_bridge_summit_kali.py) - reenvía conexiones locales de Kali por el puente de SUMMIT.
-- [sq10_kms_mirror.py](scripts/sq10_kms_mirror.py) - guarda la respuesta del espejo de la KMS en archivo privado.
-- [sq10_signer_pager.sh](scripts/sq10_signer_pager.sh) - recolecta el fragmento de memoria del servicio de firma por el paginador.
-- [sq10_escrow_sql.py](scripts/sq10_escrow_sql.py) - prepara la lectura del backup en SQL, recupera el fragmento y verifica la limpieza.
-- [SQ10-Escrow-OneTime.ps1](scripts/SQ10-Escrow-OneTime.ps1) - localiza y copia el backup de KeyEscrow para lectura temporaria por SQL.
-- [SQ10-Escrow-GPO-Deploy.ps1](scripts/SQ10-Escrow-GPO-Deploy.ps1) - crea la GPO temporaria aplicada solo a la computadora SQL.
-- [SQ10-Escrow-GPO-Cleanup.ps1](scripts/SQ10-Escrow-GPO-Cleanup.ps1) - cambia la tarea de la GPO por una limpieza ejecutada como SYSTEM.
-- [SQ10-Escrow-GPO-Rollback.ps1](scripts/SQ10-Escrow-GPO-Rollback.ps1) - restaura el vínculo original y elimina la GPO temporaria.
-- [sq10_shamir_gf256.py](scripts/sq10_shamir_gf256.py) - implementa la interpolación de las partes Shamir en GF(256).
-- [sq10_reconstruct_wallet.py](scripts/sq10_reconstruct_wallet.py) - reconstruye la clave de la cartera a partir de tres fragmentos privados.
-- [sq10_wallet_post_from_signer.py](scripts/sq10_wallet_post_from_signer.py) - envía la clave a la cartera por SSH y guarda la respuesta en archivo privado.
-
-[Volver a las Side Quests de 2026](README.md)
+ 

@@ -355,7 +355,7 @@ chmod 600 Administrator.ccache
 export KRB5CCNAME="$PWD/Administrator.ccache"
 ```
 
-Respuesta: `THM{3xt...}`
+Respuesta: `THM{3xtras1ds_1ntr4_f0r3st_eebcfb59}`
 
 ## 11. Llegar al bosque SUMMIT
 
@@ -542,7 +542,7 @@ proxychains4 -q -f <PROXYCHAINS_SUMMIT_1083> \
 
 Confirma la lectura vía SMB sin publicar el NT hash ni la respuesta. Al finalizar la sala, elimina la cuenta de computadora temporal, las tareas, el bundle, el JSON privado y los artefactos de certificado del controlador padre y de Kali. Preserva los logs necesarios para tu registro privado hasta verificar las respuestas; no dejes el controlador padre con 389/445 indisponibles.
 
-Respuesta: `THM{adc...}`
+Respuesta: `THM{adcffs_r0gue_c4_summ1t_ecfa01a7}`
 
 ## 13. Consultar la KMS y alcanzar la cartera
 

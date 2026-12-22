@@ -68,6 +68,7 @@ Answer the questions below
 The Stream's Public Face (stream-web)
 
 Answer format: ***{***_*******_******_****_********}
+answer : THM{th3_str34ns_publ1c_f4c3_7cb4a743}
 
 Check
 The Midnight Sweep (stream-broker)

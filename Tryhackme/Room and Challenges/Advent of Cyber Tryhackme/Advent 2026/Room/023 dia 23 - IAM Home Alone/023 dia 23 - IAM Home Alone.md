@@ -104,7 +104,7 @@ La respuesta con contraseña válida devuelve `ACCESS GRANTED`, componentes desb
 - T1552.005 - Unsecured Credentials: Cloud Instance Metadata / Cloud Secrets (secret in S3 object)
 - T1548.005 - Abuse Elevation Control Mechanism: Temporary Elevated Cloud Access
 
-**Fuente:** [TryHackMe - IAM Home Alone (Advent of Cyber 2026, Día 23)](https://tryhackme.com/room/adventofcyber2026) · Tasks JSON proporcionado por el usuario
+**Fuente:** [TryHackMe - IAM Home Alone (Advent of Cyber 2026, Día 23)](https://tryhackme.com/room/awssecurity-aoc2026-qajqc5u42z)
 
 ---
 

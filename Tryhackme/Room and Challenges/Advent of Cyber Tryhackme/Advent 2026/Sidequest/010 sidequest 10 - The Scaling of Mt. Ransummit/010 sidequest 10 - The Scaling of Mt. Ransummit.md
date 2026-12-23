@@ -847,7 +847,7 @@ print(data['flag'])
 PY
 ```
 
-Respuesta: `THM{the...}`
+Respuesta: `THM{the_summit_is_yours_3c78b591}`
 
 ## Limpieza del laboratorio
 
@@ -930,5 +930,5 @@ y la respuesta final. La limpieza se confirmó con:
 | 5 | DC-CREEK | `THM{ch1ld_ntds_dump_cr33k_dc_6f7b43e4}` |
 | 6 | DC-CYPHER | `THM{3xtras1ds_1ntr4_f0r3st_eebcfb59}` |
 | 7 | SUMMIT-DC | `THM{adcffs_r0gue_c4_summ1t_ecfa01a7}` |
-| 8 | Billetera SUMMIT | `THM{the...}` |
+| 8 | Billetera SUMMIT | `THM{the_summit_is_yours_3c78b591}` |
  

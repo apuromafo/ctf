@@ -288,10 +288,10 @@ Cada día tiene su write-up dedicado en su carpeta `NNN dia N - Título/` (junto
 
 1. Índice general del evento AoC 2026 (24 días: 01-22 completos y 23-24 como plantillas)
 2. Write-up diario dedicado por cada reto, con preguntas y respuestas verificadas en los días 01-22
-3. Sidequests 9 y 10 documentados en la carpeta `../Sidequest/`
+3. Sidequests 1-10 documentados en la carpeta `../Sidequest/`
 4. Herramientas transversales: Wireshark, nmap, Burp Suite, Gobuster, binwalk/exiftool, Hydra, SIEM, asistentes LLM y sudo
 
-**Learning chain:** Índice -> Días 01-22 -> Plantillas 23-24 -> Sidequests 9-10
+**Learning chain:** Índice -> Días 01-22 -> Plantillas 23-24 -> Sidequests 1-10
 
 **Lección:** *El AoC 2026 recorre fundamentos de Windows/Linux y web, defensa (SIEM, forense, logs), IA (LLM/prompt injection) y explotación (SQLi, IDOR, race conditions, sudo); documentar cada día con evidencia, método y lección facilita repasar la progresión y reutilizar el conocimiento.*
 

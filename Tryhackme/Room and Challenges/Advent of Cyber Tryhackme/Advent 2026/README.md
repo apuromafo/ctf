@@ -1,10 +1,10 @@
 # Advent 2026
 
-| **Dificultad** | N/A | **Tipo** | Índice / Index (Free Room) | **Slug** | `adventofcyber2026` | | **Link** | [TryHackMe](https://tryhackme.com/room/adventofcyber2026) | | **Sección** | Advent of Cyber Tryhackme | | **Fuente** | texto oficial THM + anotaciones propias | | **Componentes** | Windows / Linux / Web / Redes / SOC / Forense / IA / Pentest / Sidequests | | **Impacto** | Índice general del Advent of Cyber 2026: 24 días (01-22 completos + plantillas de 23-24 con títulos oficiales) y sidequests 9-10 |
+| **Dificultad** | N/A | **Tipo** | Índice / Index (Free Room) | **Slug** | `adventofcyber2026` | | **Link** | [TryHackMe](https://tryhackme.com/room/adventofcyber2026) | | **Sección** | Advent of Cyber Tryhackme | | **Fuente** | texto oficial THM + anotaciones propias | | **Componentes** | Windows / Linux / Web / Redes / SOC / Forense / IA / Pentest / Sidequests | | **Impacto** | Índice general del Advent of Cyber 2026: 24 días (01-22 completos + plantillas de 23-24 con títulos oficiales) y sidequests 1-10 |
 
 ---
 
-**Contexto:** Documento índice del repositorio del **TryHackMe - Advent of Cyber 2026**. Los write-ups diarios disponibles (días 01 a 22) están en carpetas `Room/NNN dia N - Título/` junto con el icono oficial de cada sala, y las plantillas de los días 23 (**IAM Home Alone**) y 24 (**Merry Christmas, Ya Filthy Animal**) tienen su propia carpeta; el índice detallado está en [Room/README.md](Room/README.md). Los sidequests 9 y 10 se encuentran en `Sidequest/`.
+**Contexto:** Documento índice del repositorio del **TryHackMe - Advent of Cyber 2026**. Los write-ups diarios disponibles (días 01 a 22) están en carpetas `Room/NNN dia N - Título/` junto con el icono oficial de cada sala, y las plantillas de los días 23 (**IAM Home Alone**) y 24 (**Merry Christmas, Ya Filthy Animal**) tienen su propia carpeta; el índice detallado está en [Room/README.md](Room/README.md). Los sidequests 1 a 10 se encuentran en `Sidequest/`.
 
 ### Resúmenes Diarios / Daily Write-Ups
 

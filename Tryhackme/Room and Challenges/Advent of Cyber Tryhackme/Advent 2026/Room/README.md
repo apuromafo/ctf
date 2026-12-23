@@ -4,7 +4,7 @@
 
 ---
 
-**Contexto:** Documento índice de los write-ups del **TryHackMe - Advent of Cyber 2026** incluidos en esta carpeta (`Room`). Los días 01 a 22 están resueltos y verificados; los días 23 (**IAM Home Alone**, `6a61e406164610a76b5385b3`) y 24 (**Merry Christmas, Ya Filthy Animal**, `6afb026b26a7ced7912d914e`) cuentan con sendas plantillas siguiendo el mismo molde, pendientes de completar porque las salas seguían bloqueadas al 2026-12-23. Cada día tiene su propia carpeta `NNN dia N - Título/` con el write-up (contexto, solucionario, metodología, lección y técnicas MITRE ATT&CK) y el icono oficial de la sala descargado junto a él. Los sidequests 9 y 10 están documentados en la carpeta hermana `../Sidequest/`.
+**Contexto:** Documento índice de los write-ups del **TryHackMe - Advent of Cyber 2026** incluidos en esta carpeta (`Room`). Los días 01 a 22 están resueltos y verificados; los días 23 (**IAM Home Alone**, `6a61e406164610a76b5385b3`) y 24 (**Merry Christmas, Ya Filthy Animal**, `6afb026b26a7ced7912d914e`) cuentan con sendas plantillas siguiendo el mismo molde, pendientes de completar porque las salas seguían bloqueadas al 2026-12-23. Cada día tiene su propia carpeta `NNN dia N - Título/` con el write-up (contexto, solucionario, metodología, lección y técnicas MITRE ATT&CK) y el icono oficial de la sala descargado junto a él. Los sidequests 1 a 10 están documentados en la carpeta hermana `../Sidequest/`.
 
 ### Resúmenes Diarios / Daily Write-Ups
 
@@ -41,8 +41,16 @@
 
 | Sidequest | Title | Write-up |
 |-----------|-------|----------|
-| Sidequest 9 | Cypher Creek Mountain Operations — Dashing Through the CAN-mas | <../Sidequest/Sidequest 9/sidequest09.md> |
-| Sidequest 10 | The Scaling of Mt. Ransommit | <../Sidequest/Sidequest 10/side-quest-10-the-scaling-of-mt-ransummit.md> |
+| Sidequest 1 | The Unwinnable Game | <../Sidequest/001 sidequest 1 - The Unwinnable Game/001 sidequest 1 - The Unwinnable Game.md> |
+| Sidequest 2 | Box Office | <../Sidequest/002 sidequest 2 - Box Office/002 sidequest 2 - Box Office.md> |
+| Sidequest 3 | Doctor's Orders | <../Sidequest/003 sidequest 3 - Doctor's Orders/003 sidequest 3 - Doctor's Orders.md> |
+| Sidequest 4 | Hand-Me-Down | <../Sidequest/004 sidequest 4 - Hand-Me-Down/004 sidequest 4 - Hand-Me-Down.md> |
+| Sidequest 5 | Silent Night | <../Sidequest/005 sidequest 5 - Silent Night/005 sidequest 5 - Silent Night.md> |
+| Sidequest 6 | The Matryoshka | <../Sidequest/006 sidequest 6 - The Matryoshka/006 sidequest 6 - The Matryoshka.md> |
+| Sidequest 7 | Peak 404 | <../Sidequest/007 sidequest 7 - Peak 404/007 sidequest 7 - Peak 404.md> |
+| Sidequest 8 | The Stream | <../Sidequest/008 sidequest 8 - The Stream/008 sidequest 8 - The Stream.md> |
+| Sidequest 9 | Cypher Creek Mountain Operations — Dashing Through the CAN-mas | <../Sidequest/009 sidequest 9 - Dashing Through the CAN-mas/009 sidequest 9 - Dashing Through the CAN-mas.md> |
+| Sidequest 10 | The Scaling of Mt. Ransommit | <../Sidequest/010 sidequest 10 - The Scaling of Mt. Ransommit/010 sidequest 10 - The Scaling of Mt. Ransummit.md> |
 
 ### Herramientas y Tecnologías Usadas / Tools & Tech Used
 
@@ -264,7 +272,7 @@ Cada día tiene su write-up dedicado en su carpeta `NNN dia N - Título/` (junto
 
 | # | Pregunta | Respuesta |
 | --- | --- | --- |
-| — | ¿Dónde está el write-up completo de la sidequest? | <../Sidequest/Sidequest 9/sidequest09.md> |
+| — | ¿Dónde está el write-up completo de la sidequest? | <../Sidequest/009 sidequest 9 - Dashing Through the CAN-mas/009 sidequest 9 - Dashing Through the CAN-mas.md> |
 
 ### Sidequest 10: The Scaling of Mt. Ransommit
 
@@ -272,7 +280,7 @@ Cada día tiene su write-up dedicado en su carpeta `NNN dia N - Título/` (junto
 
 | # | Pregunta | Respuesta |
 | --- | --- | --- |
-| — | ¿Dónde está el write-up completo de la sidequest? | <../Sidequest/Sidequest 10/side-quest-10-the-scaling-of-mt-ransummit.md> |
+| — | ¿Dónde está el write-up completo de la sidequest? | <../Sidequest/010 sidequest 10 - The Scaling of Mt. Ransummit/010 sidequest 10 - The Scaling of Mt. Ransummit.md> |
 
 ---
 

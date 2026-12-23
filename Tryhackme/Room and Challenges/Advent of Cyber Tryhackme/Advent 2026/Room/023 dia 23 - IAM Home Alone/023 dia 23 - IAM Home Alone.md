@@ -1,6 +1,6 @@
 # IAM Home Alone
 
-| **Dificultad** | Easy | **Tipo** | CTF (Free Room) | **Slug** | `awssecurity-aoc2026-qajqc5u42z` | | **Link** | [TryHackMe](https://tryhackme.com/room/awssecurity-aoc2026-qajqc5u42z) | | **Sección** | Advent of Cyber Tryhackme | | **Fuente** | texto oficial THM (tasks JSON) + anotaciones propias | | **Componentes** | AWS IAM / STS AssumeRole / Switch Role / S3 / Lambda | | **Impacto** | Día 23 del AoC 2026: enumerar IAM, abusar de `sts:AssumeRole` para pivotar entre roles, leer un bucket S3 y ejecutar una función Lambda para desbloquear la Power Plant |
+| **Dificultad** | Easy | **Tipo** | CTF (Free Room) | **Slug** | `awssecurity-aoc2026-qajqc5u42z` | | **Link** | [TryHackMe](https://tryhackme.com/room/awssecurity-aoc2026-qajqc5u42z) | | **Sección** | Advent of Cyber Tryhackme | | **Fuente** | texto oficial THM + anotaciones propias | | **Componentes** | AWS IAM / STS AssumeRole / Switch Role / S3 / Lambda | | **Impacto** | Día 23 del AoC 2026: enumerar IAM, abusar de `sts:AssumeRole` para pivotar entre roles, leer un bucket S3 y ejecutar una función Lambda para desbloquear la Power Plant |
 | **Room ID** | `6a61e406164610a76b5385b3` | **Estado** | Resuelta (tasks proporcionados por el usuario) |
 
 

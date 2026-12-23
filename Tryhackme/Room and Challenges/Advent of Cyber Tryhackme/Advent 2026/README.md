@@ -67,11 +67,11 @@
 
 **Metodología:**
 
-1. Índice general del evento AoC 2026 (días 01-24 + sidequests 9-10)
+1. Índice general del evento AoC 2026 (días 01-24 + sidequests 1-10)
 2. Write-up diario dedicado por cada reto en su carpeta `Room/NNN dia N - Título/` junto con el icono de la sala (01-22 completos, 23-24 en plantilla)
 3. Sidequests complementarios en `Sidequest/`
 
-**Learning chain:** Índice -> Room/NNN dia N (01-22 + plantillas 23-24) -> Sidequests 9-10
+**Learning chain:** Índice -> Room/NNN dia N (01-22 + plantillas 23-24) -> Sidequests 1-10
 
 **Lección:** *El AoC 2026 combina fundamentos, defensa, IA y explotación; un índice claro y write-ups con evidencia, método y lección permiten repasar la progresión del evento y localizar rápidamente cada técnica.*
 

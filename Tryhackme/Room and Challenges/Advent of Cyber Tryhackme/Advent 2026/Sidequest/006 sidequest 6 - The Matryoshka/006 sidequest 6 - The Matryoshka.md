@@ -8,7 +8,7 @@
 
 **Contexto:** La sala expone muchos servicios falsos. La cadena atraviesa un portal vulnerable (Cypher Relay - Operator Portal), un pipeline de telemetría con FTP anónimo, un shell restringido (`rbash`), una segunda red de contenedores accesible solo mediante proxy SOCKS, un servicio de despliegue que monta el disco del host en `/host`, una tarea cron del host fuera del perfil AppArmor y un servicio Redis aislado en el puerto 2341. Cada capa entrega una flag.
 
-> **Nota sobre las flags completas:** la guía oficial presenta las seis flags como `THM{...}` con el texto completo omitido ("Este guía omite las respuestas completas para preservar el ejercicio"). A continuación se documentan los pasos oficiales para obtenerlas; los valores exactos deben leerse de tu propia instancia activa de la sala.
+> **Nota:** las seis flags se obtienen de tu propia instancia activa de la sala siguiendo los pasos de este write-up.
 
 ---
 

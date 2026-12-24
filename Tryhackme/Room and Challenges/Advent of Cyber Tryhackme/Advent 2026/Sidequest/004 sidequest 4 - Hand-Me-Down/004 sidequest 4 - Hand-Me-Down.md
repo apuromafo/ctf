@@ -2,7 +2,6 @@
 
 | **Dificultad** | Medium | **Tipo** | Sidequest (Windows Reverse Engineering) | **Slug** | `sq4-hand-me-down-t18` | | **Link** | [TryHackMe](https://tryhackme.com/room/sq4-hand-me-down-t18) | | **Sección** | Advent of Cyber Tryhackme / Sidequest | | **Fuente** | texto oficial THM + guía PT-BR de RenatoCDM + anotaciones propias | | **Componentes** | Windows / Minidump / DLL recuperada de memoria / Inyección de entorno / Handle heredado / Escalada a SYSTEM | | **Impacto** | Sidequest 4 del AoC 2026: recuperar la clave de licencia de un crash dump, reconstruir una DLL de memoria, activar el modo depuración y explotar un handle privilegiado heredado por TimberlineHealthTray.exe para obtener SYSTEM |
 
-> **Icono de la sala:** no se pudo descargar el icono oficial durante la preparación (la página de la sala devolvió errores 500/checkpoint en las fuentes consultadas). No se inventa una URL; se deja constancia para añadirlo cuando esté disponible.
 
 ---
 
@@ -250,3 +249,4 @@ Este contenido se presenta exclusivamente con fines académicos y educativos.
 **Veracidad de los Datos:** La información aquí contenida tiene un propósito ilustrativo y formativo. Los datos, políticas, precios o características de los servicios mencionados pueden variar y no son decididos por TryHackMe en este contexto.
 **Referencia Oficial:** Para obtener información precisa, oficial y actualizada, se recomienda encarecidamente visitar el sitio web oficial de TryHackMe (https://tryhackme.com).
 **Uso ético:** No fomentamos ni nos responsabilizamos por el uso indebido de esta información fuera de fines educativos o profesionales legítimos.
+

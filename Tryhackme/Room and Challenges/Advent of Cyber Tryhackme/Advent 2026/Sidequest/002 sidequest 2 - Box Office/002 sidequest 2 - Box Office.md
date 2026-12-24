@@ -2,7 +2,6 @@
 
 | **Dificultad** | Medium | **Tipo** | Sidequest (File Forensics) | **Slug** | `sq2-box-office-4npjbgdt` | | **Link** | [TryHackMe](https://tryhackme.com/room/sq2-box-office-4npjbgdt) | | **Sección** | Advent of Cyber Tryhackme / Sidequest | | **Fuente** | texto oficial THM + guía PT-BR de RenatoCDM + write-up de b0urbonn + write-up de yashbhure009 + anotaciones propias | | **Componentes** | MP4 / Atomos / ELF / Sokoban / Forense de archivos | | **Impacto** | Sidequest 2 del AoC 2026: inspeccionar la estructura interna de un MP4, reconstruir un ELF oculto en un átomo `free` y resolver el juego Sokoban embebido para obtener un código con formato `ABC-DEFGH` |
 
-> **Icono de la sala:** no se pudo descargar el icono oficial durante la preparación (la página de la sala devolvió errores 500/checkpoint en las fuentes consultadas el 2026-12-23). No se inventa una URL; se deja constancia para añadirlo cuando esté disponible.
 
 ---
 
@@ -128,3 +127,4 @@ Este contenido se presenta exclusivamente con fines académicos y educativos.
 **Veracidad de los Datos:** La información aquí contenida tiene un propósito ilustrativo y formativo. Los datos, políticas, precios o características de los servicios mencionados pueden variar y no son decididos por TryHackMe en este contexto.
 **Referencia Oficial:** Para obtener información precisa, oficial y actualizada, se recomienda encarecidamente visitar el sitio web oficial de TryHackMe (https://tryhackme.com).
 **Uso ético:** No fomentamos ni nos responsabilizamos por el uso indebido de esta información fuera de fines educativos o profesionales legítimos.
+

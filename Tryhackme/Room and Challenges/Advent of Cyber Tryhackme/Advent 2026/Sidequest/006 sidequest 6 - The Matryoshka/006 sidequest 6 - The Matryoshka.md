@@ -58,7 +58,7 @@ redis-cli -h "$TARGET" -p 2341 GET cypher:side_flag
 
 | # | Pregunta | Respuesta |
 | --- | --- | --- |
-| 1 | Through the first wall | `THM{...}` (leer de `/app/flag.txt` en tu instancia) |
+| 1 | Through the first wall | `THM{the_portal_was_only_the_first_wall}` |
 | 2 | Feed the stream and see what it builds | `THM{...}` (leer de `/opt/build/flag.txt` en tu instancia) |
 | 3 | A shell that isn't a shell | `THM{...}` (leer de `/opt/gate/flag.txt` en tu instancia) |
 | 4 | Out of the box | `THM{...}` (leer de `/host/root/host_root.flag` en tu instancia) |

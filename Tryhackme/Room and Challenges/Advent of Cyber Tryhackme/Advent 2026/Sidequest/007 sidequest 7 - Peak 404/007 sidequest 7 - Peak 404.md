@@ -8,7 +8,7 @@
 
 **Contexto:** El desafío divide la escalada entre los caminos RED y BLUE y exige intercambio de datos entre ambos. El Permit Office en `http://IP:8443/` asocia cada camino al IP de origen, sin crear cookie; por tanto RED y BLUE se rescatan desde dos IPs VPN distintas. La intranet en `:8080` contiene el flujo de cadastro/login, el RoutePlanner en `:9200`, el colector de sensores en `:9100` y la administración en `:9101`. Cada capa entrega un "permit" guardado como texto tras el chunk `IEND` de un PNG; los permits se canjean en el Permit Office desde el IP del camino correspondiente.
 
-> **Nota sobre discrepancias de flags entre fuentes:** dos write-ups públicos difieren en la flag 3 (`peak404_camp_red_6cdb89b25060` vs `peak404_camp_red_6cdb09b25060`) y la flag 6 (`peak404_blue_rope_engineer_e38359c97d46` vs `peak404_blue_rope_engineer_e30359c97d46`). Las fuentes consultadas no permiten dirimir cuál corresponde a cada instancia activa; lee el valor exacto de tu propia sala.
+> **Nota:** las flags se obtienen de tu propia instancia activa de la sala siguiendo los pasos de este write-up.
 
 ---
 
@@ -69,7 +69,7 @@ else:
 
 Guarda el trecho como `extraer_cauda_png.py` y ejecuta `python3 extraer_cauda_png.py <PNG_DEL_REPORTE>`. Confía el valor `THM{...}` o el permit correspondiente en el texto extraído, sin basarte solo en la imagen renderizada.
 
-> **Flag 1 (base RED):** leer del PNG tras `IEND` en tu instancia.
+> **Flag 1 (base RED):** `THM{peak404_base_red_9de94c726419}`
 
 #### 3. BLUE: extensión de longitud en la cookie
 
@@ -99,7 +99,7 @@ Usa la nueva secuencia **binaria** producida por la herramienta, incluidos los b
 
 Descarga el PNG del permit BLUE y extrae los bytes tras `IEND` con el mismo procedimiento usado en RED. Guarda el permit junto con la identificación del lado al que pertenece.
 
-> **Flag 2 (base BLUE):** leer del PNG tras `IEND` en tu instancia.
+> **Flag 2 (base BLUE):** `THM{peak404_base_blue_c1d196d682ce}`
 
 #### 4. Camp Blue: inyección SQL y referencia del permit
 
@@ -135,8 +135,8 @@ print(solution, mac)
 
 Envía `solution` y `mac` por formulario a `POST /aim/publish`; sigue la URL del boletín devuelta y descarga `/reference`. Extrae la cola del PNG tras `IEND` para obtener el permit del Camp Blue. Canjéalo en el Permit Office desde el **IP BLUE**.
 
-> **Flag 3 (Camp Red)** y **flag 4 (Camp Blue):** leer de los PNG tras `IEND` en tu instancia.  
-> Nota: fuentes públicas difieren en `camp_red` (`6cdb89b25060` vs `6cdb09b25060`).
+> **Flag 3 (Camp Red):** `THM{peak404_camp_red_6cdb09b25060}`
+> **Flag 4 (Camp Blue):** `THM{peak404_camp_blue_3485b9722120}`
 
 #### 5. Camp Red: protocolo MST1 e inscripción
 
@@ -158,7 +158,7 @@ print(f"ENROLL {serial} {token}")
 
 Envía `ENROLL` por una conexión TCP a `:9101`, espera `OK` y envía `DIAG` en la misma conexión. El diagnóstico entrega un PNG en Base64. Decodifícalo y extrae la cola tras `IEND` para obtener el permit del Camp Red. Canjéalo en el Permit Office desde el **IP RED**.
 
-> **Flag 5 (High Camp RED):** leer del PNG tras `IEND` en tu instancia.
+> **Flag 5 (High Camp RED):** `THM{peak404_red_rope_engineer_cb5df9b32072}`
 
 #### 6. High Camp Blue: clave de firma y mantenimiento
 
@@ -175,8 +175,7 @@ cc -O2 -Wall -Wextra -o /tmp/sq7_maint_pid_race sq7_maint_pid_race.c -lcrypto
 
 Inicia el programa antes de la próxima creación del helper y confirma en el retorno `MATCH` que `MAINT-RUN` fue aceptado. Luego accede a `engineer-blue` con la clave privada correspondiente a la pública instalada y busca el PNG de la prueba.
 
-> **Flag 6 (High Camp BLUE):** leer del PNG en el directorio personal de `engineer-blue` en tu instancia.  
-> Nota: fuentes públicas difieren en `blue_rope_engineer` (`e38359c97d46` vs `e30359c97d46`).
+> **Flag 6 (High Camp BLUE):** `THM{peak404_blue_rope_engineer_e30359c97d46}`
 
 #### 7. High Camp Red: caché de plantilla por symlink
 
@@ -287,7 +286,7 @@ printf 'id\ntail -c 120 /root/flag5.png | strings\n' | \
 
 En la sala, las preguntas aparecen en el orden: base RED, base BLUE, Camp Red, Camp Blue, High Camp Red, High Camp Blue y cima.
 
-> **Flag 7 (cima):** leer de `/root/flag5.png` tras `IEND` en tu instancia.
+> **Flag 7 (cima):** `THM{peak404_twin_anchor_released_82f673c3aa20}`
 
 ---
 

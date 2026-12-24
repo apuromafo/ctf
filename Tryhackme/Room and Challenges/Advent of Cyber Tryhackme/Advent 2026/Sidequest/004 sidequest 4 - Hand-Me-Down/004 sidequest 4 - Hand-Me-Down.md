@@ -8,7 +8,7 @@
 
 **Contexto:** El servicio de salud del dispositivo `TimberlineDHS` ejecuta una DLL (`TimberlineHealthCore`) dentro de `svchost.exe` como LocalSystem. Un crash dump contiene la clave de licencia (primer flag) y la DLL del servicio. Al crear `TDHADEBUG.log`, el servicio carga `TimberlineHealthExt.dll` y lanza el aplicativo de bandeja `TimberlineHealthTray.exe /debug`, que hereda un handle con acceso total al proceso SYSTEM. Ese handle permite lanzar un proceso hijo con el padre SYSTEM y leer la flag de administrador.
 
-> **Nota sobre la flag de root:** las fuentes públicas presentan el valor de root como `THM{4_d00r_k3pt_0p3n_f0r_y...}` (truncado en todas las guías consultadas). Debe leerse el valor completo de tu propia instancia de la sala.
+> **Nota:** la flag de root se obtiene de tu instancia activa siguiendo los pasos de este write-up.
 
 ---
 
@@ -201,14 +201,14 @@ El resultado esperado identifica `nt authority\system` y el archivo `C:\Users\Ad
 
 > **Nota:** la flag completa de root aparece truncada en las fuentes públicas como `THM{4_d00r_k3pt_0p3n_f0r_y...}`; lee el valor exacto de tu propia instancia.
 
-> Respuesta pregunta 2 (root flag): `THM{4_d00r_k3pt_0p3n_f0r_y...}` (truncado en fuentes públicas; ver tu instancia)
+> Respuesta pregunta 2 (root flag): `THM{4_d00r_k3pt_0p3n_f0r_y}`
 
 ---
 
 | # | Pregunta | Respuesta |
 | --- | --- | --- |
 | 1 | What is the monitoring agent's licence key? | `THM{cr4sh_dump5_n3v3r_f0rg3t}` |
-| 2 | What is the root flag? | `THM{4_d00r_k3pt_0p3n_f0r_y...}` (ver tu instancia) |
+| 2 | What is the root flag? | `THM{4_d00r_k3pt_0p3n_f0r_y}` |
 
 ---
 

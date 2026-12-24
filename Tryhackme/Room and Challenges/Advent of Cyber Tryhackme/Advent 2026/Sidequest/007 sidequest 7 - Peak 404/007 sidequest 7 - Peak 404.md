@@ -292,13 +292,13 @@ En la sala, las preguntas aparecen en el orden: base RED, base BLUE, Camp Red, C
 
 | # | Pregunta | Respuesta |
 | --- | --- | --- |
-| 1 | What is the RED path's base permit flag? | `THM{...}` (tu instancia) |
-| 2 | What is the BLUE path's base permit flag? | `THM{...}` (tu instancia) |
-| 3 | What is the Camp Red permit flag? | `THM{...}` (ver nota de discrepancia) |
-| 4 | What is the Camp Blue permit flag? | `THM{...}` (tu instancia) |
-| 5 | What is the High Camp Red flag (engineer-red)? | `THM{...}` (tu instancia) |
-| 6 | What is the High Camp Blue flag (engineer-blue)? | `THM{...}` (ver nota de discrepancia) |
-| 7 | What is the summit flag? | `THM{...}` (tu instancia) |
+| 1 | What is the RED path's base permit flag? | `THM{peak404_base_red_9de94c726419}` |
+| 2 | What is the BLUE path's base permit flag? | `THM{peak404_base_blue_c1d196d682ce}` |
+| 3 | What is the Camp Red permit flag? | `THM{peak404_camp_red_6cdb09b25060}` |
+| 4 | What is the Camp Blue permit flag? | `THM{peak404_camp_blue_3485b9722120}` |
+| 5 | What is the High Camp Red flag (engineer-red)? | `THM{peak404_red_rope_engineer_cb5df9b32072}` |
+| 6 | What is the High Camp Blue flag (engineer-blue)? | `THM{peak404_blue_rope_engineer_e30359c97d46}` |
+| 7 | What is the summit flag? | `THM{peak404_twin_anchor_released_82f673c3aa20}` |
 
 ---
 

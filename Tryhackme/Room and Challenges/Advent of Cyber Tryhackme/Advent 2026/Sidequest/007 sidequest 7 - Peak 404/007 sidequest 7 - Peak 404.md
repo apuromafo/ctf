@@ -8,7 +8,6 @@
 
 **Contexto:** El desafío divide la escalada entre los caminos RED y BLUE y exige intercambio de datos entre ambos. El Permit Office en `http://IP:8443/` asocia cada camino al IP de origen, sin crear cookie; por tanto RED y BLUE se rescatan desde dos IPs VPN distintas. La intranet en `:8080` contiene el flujo de cadastro/login, el RoutePlanner en `:9200`, el colector de sensores en `:9100` y la administración en `:9101`. Cada capa entrega un "permit" guardado como texto tras el chunk `IEND` de un PNG; los permits se canjean en el Permit Office desde el IP del camino correspondiente.
 
-> **Nota:** las flags se obtienen de tu propia instancia activa de la sala siguiendo los pasos de este write-up.
 
 ---
 
@@ -342,3 +341,4 @@ Este contenido se presenta exclusivamente con fines académicos y educativos.
 **Veracidad de los Datos:** La información aquí contenida tiene un propósito ilustrativo y formativo. Los datos, políticas, precios o características de los servicios mencionados pueden variar y no son decididos por TryHackMe en este contexto.
 **Referencia Oficial:** Para obtener información precisa, oficial y actualizada, se recomienda encarecidamente visitar el sitio web oficial de TryHackMe (https://tryhackme.com).
 **Uso ético:** No fomentamos ni nos responsabilizamos por el uso indebido de esta información fuera de fines educativos o profesionales legítimos.
+

@@ -8,7 +8,6 @@
 
 **Contexto:** La cadena comienza en el rastreador de problemas del Stream Works, pasa por una identidad federada en Azure y por un acceso temporal de prestador de servicio en Azure DevOps, cruza una relación de confianza con AWS y termina en la recuperación del libro de registros de la ciudad. Se requieren las herramientas `curl`, `jq`, Python 3, AWS CLI, `debugfs` (`e2fsprogs`) y el paquete Python `cryptography`. Los identificadores de recursos y los tokens deben venir de tu propia instancia; las flags completas no aparecen en las fuentes consultadas.
 
-> **Nota:** las cinco flags se obtienen de tu propia instancia activa de la sala siguiendo los pasos de este write-up.
 
 ---
 
@@ -314,3 +313,4 @@ Este contenido se presenta exclusivamente con fines académicos y educativos.
 **Veracidad de los Datos:** La información aquí contenida tiene un propósito ilustrativo y formativo. Los datos, políticas, precios o características de los servicios mencionados pueden variar y no son decididos por TryHackMe en este contexto.
 **Referencia Oficial:** Para obtener información precisa, oficial y actualizada, se recomienda encarecidamente visitar el sitio web oficial de TryHackMe (https://tryhackme.com).
 **Uso ético:** No fomentamos ni nos responsabilizamos por el uso indebido de esta información fuera de fines educativos o profesionales legítimos.
+

@@ -2,13 +2,11 @@
 
 | **Dificultad** | Hard | **Tipo** | Sidequest (Boot 2 Root + Nesting) | **Slug** | `sq6-the-matryoshka-h34s` | | **Link** | [TryHackMe](https://tryhackme.com/room/sq6-the-matryoshka-h34s) | | **Sección** | Advent of Cyber Tryhackme / Sidequest | | **Fuente** | texto oficial THM + guía PT-BR de RenatoCDM + anotaciones propias | | **Componentes** | Jinja SSTI / FTP anónimo / YAML inyección / Shell restringido (rbash) / SSH proxy SOCKS / Despliegue con montaje /host / Cron del host / Redis | | **Impacto** | Sidequest 6 del AoC 2026: atravesar seis capas —portal vulnerable, pipeline de telemetría, shell restringido, red administrativa, cofre del host y servicio Redis aislado— para obtener seis flags |
 
-> **Icono de la sala:** no se pudo descargar el icono oficial durante la preparación (la página de la sala devolvió errores 500/checkpoint en las fuentes consultadas). No se inventa una URL; se deja constancia para añadirlo cuando esté disponible.
 
 ---
 
 **Contexto:** La sala expone muchos servicios falsos. La cadena atraviesa un portal vulnerable (Cypher Relay - Operator Portal), un pipeline de telemetría con FTP anónimo, un shell restringido (`rbash`), una segunda red de contenedores accesible solo mediante proxy SOCKS, un servicio de despliegue que monta el disco del host en `/host`, una tarea cron del host fuera del perfil AppArmor y un servicio Redis aislado en el puerto 2341. Cada capa entrega una flag.
 
-> **Nota:** las seis flags se obtienen de tu propia instancia activa de la sala siguiendo los pasos de este write-up.
 
 ---
 
@@ -112,3 +110,4 @@ Este contenido se presenta exclusivamente con fines académicos y educativos.
 **Veracidad de los Datos:** La información aquí contenida tiene un propósito ilustrativo y formativo. Los datos, políticas, precios o características de los servicios mencionados pueden variar y no son decididos por TryHackMe en este contexto.
 **Referencia Oficial:** Para obtener información precisa, oficial y actualizada, se recomienda encarecidamente visitar el sitio web oficial de TryHackMe (https://tryhackme.com).
 **Uso ético:** No fomentamos ni nos responsabilizamos por el uso indebido de esta información fuera de fines educativos o profesionales legítimos.
+

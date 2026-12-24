@@ -8,7 +8,6 @@
 
 **Contexto:** El Sheriff Hashley pide ayuda para averiguar qué le pasa al Dr. Will de la Cypher Creek Clinic. La investigación atraviesa publicaciones en redes sociales del pueblo, un perfil oculto, un console DICOM (RadiantView Modality Console) y el servidor Orthanc de la clínica. La sala pide tres respuestas: el AE Title del PACS, la prueba de usuario (`user.txt`) y la prueba de administrador (`root.txt`).
 
-> **Nota:** las flags de usuario y root se obtienen de tu propia instancia activa de la sala siguiendo los pasos de este write-up.
 
 ---
 
@@ -243,3 +242,4 @@ Este contenido se presenta exclusivamente con fines académicos y educativos.
 **Veracidad de los Datos:** La información aquí contenida tiene un propósito ilustrativo y formativo. Los datos, políticas, precios o características de los servicios mencionados pueden variar y no son decididos por TryHackMe en este contexto.
 **Referencia Oficial:** Para obtener información precisa, oficial y actualizada, se recomienda encarecidamente visitar el sitio web oficial de TryHackMe (https://tryhackme.com).
 **Uso ético:** No fomentamos ni nos responsabilizamos por el uso indebido de esta información fuera de fines educativos o profesionales legítimos.
+

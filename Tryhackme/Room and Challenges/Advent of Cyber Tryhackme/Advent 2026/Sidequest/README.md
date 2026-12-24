@@ -26,9 +26,9 @@
 | # | Sidequest | Título | Dificultad | Tipo | Puntos | Slug | Write-up | Icono |
 |---|-----------|--------|------------|------|--------|------|----------|-------|
 | 1 | Sidequest 1 | The Unwinnable Game | Easy | Boot2Root | 30 | `sq1-the-unwinnable-game-se4d` | <001 sidequest 1 - The Unwinnable Game/001 sidequest 1 - The Unwinnable Game.md> | <001 sidequest 1 - The Unwinnable Game/001 sidequest 1 - The Unwinnable Game.png> |
-| 2 | Sidequest 2 | Box Office | Medium | File Forensics | 60 | `sq2-box-office-4npjbgdt` | <002 sidequest 2 - Box Office/002 sidequest 2 - Box Office.md> | — |
+| 2 | Sidequest 2 | Box Office | Medium | File Forensics | 60 | `sq2-box-office-4npjbgdt` | <002 sidequest 2 - Box Office/002 sidequest 2 - Box Office.md> | <002 sidequest 2 - Box Office/002 sidequest 2 - Box Office.png> |
 | 3 | Sidequest 3 | Doctor's Orders | Medium | OSINT + Priv Esc | 60 | `sq3-doctors-orders-4dtbmvsp` | <003 sidequest 3 - Doctor's Orders/003 sidequest 3 - Doctor's Orders.md> | <003 sidequest 3 - Doctor's Orders/003 sidequest 3 - Doctor's Orders.png> |
-| 4 | Sidequest 4 | Hand-Me-Down | Medium | Windows Reverse Engineering | 60 | `sq4-hand-me-down-t18` | <004 sidequest 4 - Hand-Me-Down/004 sidequest 4 - Hand-Me-Down.md> | — |
+| 4 | Sidequest 4 | Hand-Me-Down | Medium | Windows Reverse Engineering | 60 | `sq4-hand-me-down-t18` | <004 sidequest 4 - Hand-Me-Down/004 sidequest 4 - Hand-Me-Down.md> | <004 sidequest 4 - Hand-Me-Down/004 sidequest 4 - Hand-Me-Down.png> |
 | 5 | Sidequest 5 | Silent Night | Hard | Forensics | 120 | `sq5-silent-night-h2rt6drm` | <005 sidequest 5 - Silent Night/005 sidequest 5 - Silent Night.md> | <005 sidequest 5 - Silent Night/005 sidequest 5 - Silent Night.png> |
 | 6 | Sidequest 6 | The Matryoshka | Hard | Boot 2 Root + Nesting | 90 | `sq6-the-matryoshka-h34s` | <006 sidequest 6 - The Matryoshka/006 sidequest 6 - The Matryoshka.md> | <006 sidequest 6 - The Matryoshka/006 sidequest 6 - The Matryoshka.png> |
 | 7 | Sidequest 7 | Peak 404 | Hard | Boot2Root | 90 | `sq7-peak404-hb8ahdfo` | <007 sidequest 7 - Peak 404/007 sidequest 7 - Peak 404.md> | <007 sidequest 7 - Peak 404/007 sidequest 7 - Peak 404.png> |
@@ -36,7 +36,7 @@
 | 9 | Sidequest 9 | Dashing Through the CAN-mas | Insane | Boot2Root | 120 | `sq9-dashing-through-the-canmas-gffgrw` | <009 sidequest 9 - Dashing Through the CAN-mas/009 sidequest 9 - Dashing Through the CAN-mas.md> | <009 sidequest 9 - Dashing Through the CAN-mas/009 sidequest 9 - Dashing Through the CAN-mas.png> |
 | 10 | Sidequest 10 | The Scaling of Mt. Ransummit | Insane | Network | 120 | `sq10-the-scaling-of-mt-ransummit-3d4r` | <010 sidequest 10 - The Scaling of Mt. Ransummit/010 sidequest 10 - The Scaling of Mt. Ransummit.md> | <010 sidequest 10 - The Scaling of Mt. Ransummit/010 sidequest 10 - The Scaling of Mt. Ransummit.png> |
 
-> **Nota sobre iconos:** los iconos oficiales de SQ1, SQ3, SQ5, SQ6, SQ7, SQ8, SQ9 y SQ10 se descargaron del CDN de TryHackMe (`cdn-images.tryhackme.com/room-icons/...`). Los de SQ2 y SQ4 no pudieron obtenerse durante la preparación (la página de la sala devolvió errores 500/checkpoint); se deja constancia para añadirlos cuando estén disponibles. No se inventó ninguna URL.
+> **Nota sobre iconos:** todos los iconos oficiales (SQ1 a SQ10) se descargaron del CDN de TryHackMe (`cdn-images.tryhackme.com/room-icons/...`) como PNG cuadrados de 2700x2700.
 
 ---
 

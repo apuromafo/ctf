@@ -50,7 +50,7 @@
 | Sidequest 7 | Peak 404 | <../Sidequest/007 sidequest 7 - Peak 404/007 sidequest 7 - Peak 404.md> |
 | Sidequest 8 | The Stream | <../Sidequest/008 sidequest 8 - The Stream/008 sidequest 8 - The Stream.md> |
 | Sidequest 9 | Cypher Creek Mountain Operations — Dashing Through the CAN-mas | <../Sidequest/009 sidequest 9 - Dashing Through the CAN-mas/009 sidequest 9 - Dashing Through the CAN-mas.md> |
-| Sidequest 10 | The Scaling of Mt. Ransommit | <../Sidequest/010 sidequest 10 - The Scaling of Mt. Ransommit/010 sidequest 10 - The Scaling of Mt. Ransummit.md> |
+| Sidequest 10 | The Scaling of Mt. Ransummit | <../Sidequest/010 sidequest 10 - The Scaling of Mt. Ransummit/010 sidequest 10 - The Scaling of Mt. Ransummit.md> |
 
 ### Herramientas y Tecnologías Usadas / Tools & Tech Used
 
@@ -274,7 +274,7 @@ Cada día tiene su write-up dedicado en su carpeta `NNN dia N - Título/` (junto
 | --- | --- | --- |
 | — | ¿Dónde está el write-up completo de la sidequest? | <../Sidequest/009 sidequest 9 - Dashing Through the CAN-mas/009 sidequest 9 - Dashing Through the CAN-mas.md> |
 
-### Sidequest 10: The Scaling of Mt. Ransommit
+### Sidequest 10: The Scaling of Mt. Ransummit
 
 **Explicación:** Write-up dedicado en la carpeta Sidequest: ViewState, DataBus, pivotes, RBCD, bosques y cartera Shamir. Área: Active Directory / Insane.
 

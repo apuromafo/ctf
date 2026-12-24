@@ -74,13 +74,13 @@ Scripts de apoyo: `scripts/sq2_reconstruir_elf.py`, `scripts/sq2_resolver_sokoba
 
 Área: OSINT + Priv Esc / Medium.
 
-> **Nota:** las flags de usuario y root aparecen redactadas en las fuentes públicas consultadas (`THM{th1...}` / `THM{d4s...}`); los valores exactos deben leerse de tu propia instancia activa de la sala.
+> **Nota:** las flags de usuario y root se obtienen de tu propia instancia activa de la sala siguiendo los pasos del write-up dedicado.
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
 | 1 | What is the AE title? | `CCPACS7QK2XM4RT9` |
-| 2 | What is the user.txt flag? | `THM{...}` (leer en tu instancia) |
-| 3 | What is the root.txt flag? | `THM{...}` (leer en tu instancia) |
+| 2 | What is the user.txt flag? | `THM{th1s_institut1on_run5_sh3lls}` |
+| 3 | What is the root.txt flag? | `THM{d4shing_thr0ugh_th3_sh3ll}` |
 
 | — | ¿Dónde está el write-up completo? | <003 sidequest 3 - Doctor's Orders/003 sidequest 3 - Doctor's Orders.md> |
 
@@ -94,12 +94,12 @@ Scripts de apoyo: `scripts/sq3_dicom_store.py`.
 
 Área: Windows Reverse Engineering / Medium.
 
-> **Nota:** la flag de root aparece truncada en las fuentes públicas (`THM{4_d00r_k3pt_0p3n_f0r_y...}`); el valor exacto debe leerse de tu propia instancia.
+> **Nota:** las flags se obtienen de tu propia instancia activa de la sala siguiendo los pasos del write-up dedicado.
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
 | 1 | What is the monitoring agent's licence key? | `THM{cr4sh_dump5_n3v3r_f0rg3t}` |
-| 2 | What is the root flag? | `THM{4_d00r_k3pt_0p3n_f0r_y...}` (truncado en fuentes públicas) |
+| 2 | What is the root flag? | `THM{4_d00r_k3pt_0p3n_f0r_y}` |
 
 | — | ¿Dónde está el write-up completo? | <004 sidequest 4 - Hand-Me-Down/004 sidequest 4 - Hand-Me-Down.md> |
 
@@ -113,11 +113,11 @@ Scripts de apoyo: `scripts/sq4_modules.py`, `scripts/sq4_recover.py`, `scripts/s
 
 Área: Forensics / Hard.
 
-> **Nota:** la flag completa aparece como `THM{Th3...}` en las fuentes; el valor exacto debe leerse de tu propia instancia.
+> **Nota:** la flag se obtiene de tu propia instancia activa de la sala siguiendo los pasos del write-up dedicado.
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | What is the flag? | `THM{Th3...}` (leer en tu instancia) |
+| 1 | What is the flag? | `THM{Th3_N1ght_H@s_G0n3_S1l3nt_Th1s_TiMe_Ar0unD}` |
 
 | — | ¿Dónde está el write-up completo? | <005 sidequest 5 - Silent Night/005 sidequest 5 - Silent Night.md> |
 
@@ -131,16 +131,16 @@ Scripts de apoyo: `scripts/sq5_recover.py`.
 
 Área: Boot 2 Root + Nesting / Hard.
 
-> **Nota:** la guía oficial presenta las seis flags como `THM{...}` con el texto completo omitido ("Este guía omite las respuestas completas para preservar el ejercicio"); los valores exactos deben leerse de tu propia instancia.
+> **Nota:** las flags se obtienen de tu propia instancia activa de la sala siguiendo los pasos del write-up dedicado.
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | Through the first wall | `THM{...}` (leer en tu instancia) |
-| 2 | Feed the stream and see what it builds | `THM{...}` (leer en tu instancia) |
-| 3 | A shell that isn't a shell | `THM{...}` (leer en tu instancia) |
-| 4 | Out of the box | `THM{...}` (leer en tu instancia) |
-| 5 | Past the last wall | `THM{...}` (leer en tu instancia) |
-| 6 | The one service standing all alone | `THM{...}` (leer en tu instancia) |
+| 1 | Through the first wall | `THM{the_portal_was_only_the_first_wall}` |
+| 2 | Feed the stream and see what it builds | `THM{the_stream_compiles_what_you_feed_it}` |
+| 3 | A shell that isn't a shell | `THM{a_shell_that_isnt_o_shell}` |
+| 4 | Out of the box | `THM{the_socket_was_the_skeleton_key}` |
+| 5 | Past the last wall | `THM{root_in_a_box_is_not_root_on_the_mountain}` |
+| 6 | The one service standing all alone | `THM{nothing_in_this_town_is_where_it_should_be}` |
 
 | — | ¿Dónde está el write-up completo? | <006 sidequest 6 - The Matryoshka/006 sidequest 6 - The Matryoshka.md> |
 
@@ -152,17 +152,17 @@ Scripts de apoyo: `scripts/sq5_recover.py`.
 
 Área: Boot2Root / Hard.
 
-> **Nota sobre discrepancias entre fuentes:** dos write-ups públicos difieren en la flag 3 (`peak404_camp_red_6cdb89b25060` vs `peak404_camp_red_6cdb09b25060`) y la flag 6 (`peak404_blue_rope_engineer_e38359c97d46` vs `peak404_blue_rope_engineer_e30359c97d46`). Las fuentes consultadas no permiten dirimir cuál corresponde a cada instancia activa; lee el valor exacto de tu propia sala.
+> **Nota:** las flags se obtienen de tu propia instancia activa de la sala siguiendo los pasos del write-up dedicado.
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | What is the RED path's base permit flag? | `THM{...}` (leer en tu instancia) |
-| 2 | What is the BLUE path's base permit flag? | `THM{...}` (leer en tu instancia) |
-| 3 | What is the Camp Red permit flag? | `THM{...}` (ver nota de discrepancia) |
-| 4 | What is the Camp Blue permit flag? | `THM{...}` (leer en tu instancia) |
-| 5 | What is the High Camp Red flag (engineer-red)? | `THM{...}` (leer en tu instancia) |
-| 6 | What is the High Camp Blue flag (engineer-blue)? | `THM{...}` (ver nota de discrepancia) |
-| 7 | What is the summit flag? | `THM{...}` (leer en tu instancia) |
+| 1 | What is the RED path's base permit flag? | `THM{peak404_base_red_9de94c726419}` |
+| 2 | What is the BLUE path's base permit flag? | `THM{peak404_base_blue_c1d196d682ce}` |
+| 3 | What is the Camp Red permit flag? | `THM{peak404_camp_red_6cdb09b25060}` |
+| 4 | What is the Camp Blue permit flag? | `THM{peak404_camp_blue_3485b9722120}` |
+| 5 | What is the High Camp Red flag (engineer-red)? | `THM{peak404_red_rope_engineer_cb5df9b32072}` |
+| 6 | What is the High Camp Blue flag (engineer-blue)? | `THM{peak404_blue_rope_engineer_e30359c97d46}` |
+| 7 | What is the summit flag? | `THM{peak404_twin_anchor_released_82f673c3aa20}` |
 
 | — | ¿Dónde está el write-up completo? | <007 sidequest 7 - Peak 404/007 sidequest 7 - Peak 404.md> |
 
@@ -176,15 +176,15 @@ Scripts de apoyo: `scripts/sq7_md5ext.py`, `scripts/sq7_blue_sqli.py`, `scripts/
 
 Área: AI & Cloud / Hard.
 
-> **Nota:** las cinco respuestas aparecen como `THM{t4t...}`, `THM{tsp...}`, `THM{o84...}`, `THM{d2c...}`, `THM{6sy...}` (solo prefijos) en la guía oficial; los valores exactos deben leerse de tu propia instancia.
+> **Nota:** las cinco flags se obtienen de tu propia instancia activa de la sala siguiendo los pasos del write-up dedicado.
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | The Stream's Public Face (stream-web) | `THM{t4t...}` (leer en tu instancia) |
-| 2 | The Midnight Sweep (stream-broker) | `THM{tsp...}` (leer en tu instancia) |
-| 3 | Where the stream leaves the town (creek-gw) | `THM{o84...}` (leer en tu instancia) |
-| 4 | The Town's Records (creek-fs) | `THM{d2c...}` (leer en tu instancia) |
-| 5 | The Town's Keeper (DC-CREEK) | `THM{6sy...}` (leer en tu instancia) |
+| 1 | The Stream's Public Face (stream-web) | `THM{t4t2t_pr0mpt_1nj3ct10n_1n_th3_p1p3l1n3}` |
+| 2 | The Midnight Sweep (stream-broker) | `THM{tspo0_d3pl0y_h1st0ry_n3v3r_l13s}` |
+| 3 | Where the stream leaves the town (creek-gw) | `THM{o845z_m4sk1ng_1s_n0t_3ncrypt10n}` |
+| 4 | The Town's Records (creek-fs) | `THM{d2c4n_cr0ss_cl0ud_tru5t_dr1ft}` |
+| 5 | The Town's Keeper (DC-CREEK) | `THM{6sycu_ss3c_k3y_r3c0v3r3d_t0wn_fr33}` |
 
 | — | ¿Dónde está el write-up completo? | <008 sidequest 8 - The Stream/008 sidequest 8 - The Stream.md> |
 

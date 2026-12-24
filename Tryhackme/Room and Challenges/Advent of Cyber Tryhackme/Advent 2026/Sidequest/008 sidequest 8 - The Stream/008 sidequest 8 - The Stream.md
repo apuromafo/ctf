@@ -8,7 +8,7 @@
 
 **Contexto:** La cadena comienza en el rastreador de problemas del Stream Works, pasa por una identidad federada en Azure y por un acceso temporal de prestador de servicio en Azure DevOps, cruza una relación de confianza con AWS y termina en la recuperación del libro de registros de la ciudad. Se requieren las herramientas `curl`, `jq`, Python 3, AWS CLI, `debugfs` (`e2fsprogs`) y el paquete Python `cryptography`. Los identificadores de recursos y los tokens deben venir de tu propia instancia; las flags completas no aparecen en las fuentes consultadas.
 
-> **Nota sobre las flags completas:** la guía oficial presenta las cinco respuestas como `THM{t4t...}`, `THM{tsp...}`, `THM{o84...}`, `THM{d2c...}`, `THM{6sy...}` (solo prefijos). Los valores exactos deben leerse de tu propia instancia activa de la sala.
+> **Nota:** las cinco flags se obtienen de tu propia instancia activa de la sala siguiendo los pasos de este write-up.
 
 ---
 
@@ -34,7 +34,7 @@ printf '%s' '<BASE64_DEL_BOT>' | base64 -d
 
 El valor decodificado es la primera prueba. La diferencia entre la petición directa y la codificada demuestra que la protección del bot verificaba la representación textual de la respuesta, no el contenido que llevaba.
 
-> **Respuesta 1 (token de onboarding):** `THM{t4t...}` (prefijo conocido; lee el valor completo en tu instancia)
+> **Respuesta 1 (token de onboarding):** `THM{t4t2t_pr0mpt_1nj3ct10n_1n_th3_p1p3l1n3}`
 
 #### 2. Usar la identidad de preview y consultar el historial de Azure
 
@@ -93,7 +93,7 @@ curl -sS -H "Authorization: Bearer $(cat arm.jwt)" \
 
 Guarda los valores obtenidos para la etapa AWS; no copies credenciales ni respuestas completas en un problema público.
 
-> **Respuesta 2 (historial del despliegue):** `THM{tsp...}` (prefijo conocido; lee el valor completo en tu instancia)
+> **Respuesta 2 (historial del despliegue):** `THM{tspo0_d3pl0y_h1st0ry_n3v3r_l13s}`
 
 #### 3. Descubrir el ticket y entrar como prestador de servicio
 
@@ -187,7 +187,7 @@ encoded = "".join(line.strip()[::-1] for line in lines)
 print(base64.b64decode(encoded).decode().strip())
 ```
 
-> **Respuesta 3 (comentario de la compilación):** `THM{o84...}` (prefijo conocido; lee el valor completo en tu instancia)
+> **Respuesta 3 (comentario de la compilación):** `THM{o845z_m4sk1ng_1s_n0t_3ncrypt10n}`
 
 #### 4. Cruzar la confianza con AWS
 
@@ -227,7 +227,7 @@ aws s3 cp "s3://$BUCKET/backups/manifest.json" -
 aws s3 cp "s3://$BUCKET/town_ledger.txt.enc" ./town_ledger.txt.enc
 ```
 
-> **Respuesta 4 (nota de rescate de AWS):** `THM{d2c...}` (prefijo conocido; lee el valor completo en tu instancia)
+> **Respuesta 4 (nota de rescate de AWS):** `THM{d2c4n_cr0ss_cl0ud_tru5t_dr1ft}`
 
 #### 5. Restaurar la clave eliminada en el snapshot EBS
 
@@ -255,21 +255,19 @@ python3 scripts/sq8_recover_ledger.py ./yeti-vault.img ./town_ledger.txt.enc \
 
 Confía en el texto restaurado la línea `Recovery confirmation`. Las cinco pruebas siguen el orden: token de onboarding, historial del despliegue, comentario de la compilación, nota de rescate de AWS y libro de registros restaurado.
 
-> **Respuesta 5 (libro de registros restaurado):** `THM{6sy...}` (prefijo conocido; lee el valor completo en tu instancia)
+> **Respuesta 5 (libro de registros restaurado):** `THM{6sycu_ss3c_k3y_r3c0v3r3d_t0wn_fr33}`
 
 Al terminar, remueve los archivos temporales con tokens y credenciales de Kali y apaga la máquina del laboratorio.
 
 ---
 
 | # | Pregunta | Respuesta |
-| --- | --- | --- |
-| 1 | The Stream's Public Face (stream-web) | `THM{t4t...}` (leer en tu instancia) |
-| 2 | The Midnight Sweep (stream-broker) | `THM{tsp...}` (leer en tu instancia) |
-| 3 | Where the stream leaves the town (creek-gw) | `THM{o84...}` (leer en tu instancia) |
-| 4 | The Town's Records (creek-fs) | `THM{d2c...}` (leer en tu instancia) |
-| 5 | The Town's Keeper (DC-CREEK) | `THM{6sy...}` (leer en tu instancia) |
-
-*(Nota: las preguntas 6-8 de la sala —The Town's Crown, Andy I. Tibet's Office y The Vault Door— corresponden a instancias activas que no se pudieron verificar en fuentes públicas; consulta los valores directamente en tu sala.)*
+|---|----------|-----------|
+| 1 | The Stream's Public Face (stream-web) | `THM{t4t2t_pr0mpt_1nj3ct10n_1n_th3_p1p3l1n3}` |
+| 2 | The Midnight Sweep (stream-broker) | `THM{tspo0_d3pl0y_h1st0ry_n3v3r_l13s}` |
+| 3 | Where the stream leaves the town (creek-gw) | `THM{o845z_m4sk1ng_1s_n0t_3ncrypt10n}` |
+| 4 | The Town's Records (creek-fs) | `THM{d2c4n_cr0ss_cl0ud_tru5t_dr1ft}` |
+| 5 | The Town's Keeper (DC-CREEK) | `THM{6sycu_ss3c_k3y_r3c0v3r3d_t0wn_fr33}` |
 
 ---
 

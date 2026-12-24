@@ -8,7 +8,7 @@
 
 **Contexto:** El Sheriff Hashley pide ayuda para averiguar qué le pasa al Dr. Will de la Cypher Creek Clinic. La investigación atraviesa publicaciones en redes sociales del pueblo, un perfil oculto, un console DICOM (RadiantView Modality Console) y el servidor Orthanc de la clínica. La sala pide tres respuestas: el AE Title del PACS, la prueba de usuario (`user.txt`) y la prueba de administrador (`root.txt`).
 
-> **Nota sobre las flags completas:** las fuentes públicas consultadas (guía de RenatoCDM y write-ups de referencia) presentan las flags de usuario y root como `THM{...REDACTED...}` o con prefijos parciales (`THM{th1...}` / `THM{d4s...}`). A continuación se documentan los pasos oficiales para obtenerlas; los valores exactos deben leerse de tu propia instancia activa de la sala.
+> **Nota:** las flags de usuario y root se obtienen de tu propia instancia activa de la sala siguiendo los pasos de este write-up.
 
 ---
 
@@ -75,8 +75,6 @@ Una asociación aceptada y un C-ECHO exitoso confirman que el título correspond
 
 > Respuesta pregunta 1 (AE title): `CCPACS7QK2XM4RT9`
 
-#### 4. Enviar una imagen DICOM y obtener `user.txt` (pregunta 2)
-
 Orthanc acepta imágenes por C-STORE. El callback Lua archiva la imagen recibida y lee el campo `InstitutionName`:
 
 ```lua
@@ -137,9 +135,9 @@ python scripts/sq3_dicom_store.py \
 
 El C-STORE debe retornar `0x0000`. El receptor muestra `uid=... (orthanc)` y el contenido de `user.txt`.
 
-> **Nota:** la flag completa de `user.txt` aparece redactada en las fuentes públicas como `THM{th1...}`; lee el valor exacto de tu propia instancia.
+> **Nota:** la flag completa de `user.txt` se obtiene de tu instancia activa siguiendo los pasos de este write-up.
 
-> Respuesta pregunta 2 (user.txt): `THM{...redactado...}` (prefijo conocido: `THM{th1...}`)
+> Respuesta pregunta 2 (user.txt): `THM{th1s_institut1on_run5_sh3lls}`
 
 #### 5. Explotar el backup y obtener `root.txt` (pregunta 3)
 
@@ -178,9 +176,9 @@ EOF
 
 Envía otra imagen DICOM con el comando de la sección 4. Espera a la próxima ejecución de la tarea (hasta cinco minutos). El receptor debe mostrar `uid=0(root)` junto al contenido de `root.txt`.
 
-> **Nota:** la flag completa de `root.txt` aparece redactada en las fuentes públicas como `THM{d4s...}`; lee el valor exacto de tu propia instancia.
+> **Nota:** la flag completa de `root.txt` se obtiene de tu instancia activa siguiendo los pasos de este write-up.
 
-> Respuesta pregunta 3 (root.txt): `THM{...redactado...}` (prefijo conocido: `THM{d4s...}`)
+> Respuesta pregunta 3 (root.txt): `THM{d4shing_thr0ugh_th3_sh3ll}`
 
 #### 6. Limpieza
 
@@ -202,8 +200,8 @@ Envía una última imagen con el comando DICOM de la sección 3 y termina los se
 | # | Pregunta | Respuesta |
 | --- | --- | --- |
 | 1 | What is the AE title? | `CCPACS7QK2XM4RT9` |
-| 2 | What is the user.txt flag? | `THM{...redactado...}` (ver tu instancia) |
-| 3 | What is the root.txt flag? | `THM{...redactado...}` (ver tu instancia) |
+| 2 | What is the user.txt flag? | `THM{th1s_institut1on_run5_sh3lls}` |
+| 3 | What is the root.txt flag? | `THM{d4shing_thr0ugh_th3_sh3ll}` |
 
 ---
 

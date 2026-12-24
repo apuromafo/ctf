@@ -53,6 +53,27 @@ Para resolver el reto se revisan las cuentas y la actividad registrada: **Vihari
 
 ---
 
+## Actividad previa: Snow Trail
+
+**Explicación:** Antes del inicio oficial del Día 1, se propone la actividad **"Snow Trail"** (static-site, tipo medio). McSkidy recupera su oficina desierta y debe identificar qué dispositivo procesó cada pieza de evidencia: el metraje de vigilancia, el log de red, el perfil del navegador recuperado, el archivo escaneado, el dispositivo que recibió el SMS de ubicación y la clase de dispositivo que hubo que deshabilitar para detener la intrusión.
+
+| # | Pregunta | Respuesta |
+|---|----------|-----------|
+| 1 | Identify the machine that processed the surveillance footage. | `workstation` |
+| 2 | Identify the machine that holds the network log. | `server` |
+| 3 | Identify the machine that holds the recovered browser profile. | `laptop` |
+| 4 | Identify the machine that scanned the archive. | `desktop` |
+| 5 | Identify the device that received the location SMS. | `mobile` |
+| 6 | Identify the class of device you had to disable to stop the intrusion. | `iot-devices` |
+
+![Icono de la sala](<snowtrail.png>)
+
+**Metodología:** Identificar cada dispositivo según el tipo de evidencia que manejó (surveillance footage, network log, browser profile, archive scan, SMS de ubicación) y la clase de dispositivo comprometido (IoT) que debió deshabilitarse.
+
+**Fuente:** [TryHackMe - Snow Trail](https://tryhackme.com/room/snowtrail)
+
+---
+
 ## ⚠️ Descargo de Responsabilidad (Disclaimer)
 
 Este contenido se presenta exclusivamente con fines académicos y educativos.

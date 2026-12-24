@@ -60,10 +60,10 @@ redis-cli -h "$TARGET" -p 2341 GET cypher:side_flag
 | --- | --- | --- |
 | 1 | Through the first wall | `THM{the_portal_was_only_the_first_wall}` |
 | 2 | Feed the stream and see what it builds | `THM{the_stream_compiles_what_you_feed_it}` |
-| 3 | A shell that isn't a shell | `THM{...}` (leer de `/opt/gate/flag.txt` en tu instancia) |
-| 4 | Out of the box | `THM{...}` (leer de `/host/root/host_root.flag` en tu instancia) |
-| 5 | Past the last wall | `THM{...}` (leer de `/opt/relay/vault/flag.txt` en tu instancia) |
-| 6 | The one service standing all alone | `THM{...}` (leer de `cypher:side_flag` en Redis 2341 en tu instancia) |
+| 3 | A shell that isn't a shell | `THM{a_shell_that_isnt_o_shell}` |
+| 4 | Out of the box | `THM{the_socket_was_the_skeleton_key}` |
+| 5 | Past the last wall | `THM{root_in_a_box_is_not_root_on_the_mountain}` |
+| 6 | The one service standing all alone | `THM{nothing_in_this_town_is_where_it_should_be}` |
 
 ---
 

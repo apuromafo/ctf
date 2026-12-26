@@ -1,0 +1,24 @@
+# docker-compose.yml - Despliegue de AV Fashion
+version: "3.8"
+
+services:
+  av-fashion:
+    build: .
+    container_name: av-fashion
+    restart: unless-stopped
+    ports:
+      - "5003:5003"
+    volumes:
+      # Persistir la base de datos y los archivos subidos fuera del contenedor
+      - ./database.db:/app/database.db
+      - ./uploads:/app/uploads
+    environment:
+      - FLASK_ENV=development
+      - PYTHONUNBUFFERED=1
+    # IMPORTANTE: esta app es intencionalmente insegura. No exponer a internet.
+    networks:
+      - av-fashion-net
+
+networks:
+  av-fashion-net:
+    driver: bridge

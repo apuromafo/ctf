@@ -17,7 +17,7 @@ pip install -r requirements.txt
 ```bash
 python app.py
 ```
-4. Browse to `http://127.0.0.1:5000`
+4. Browse to `http://127.0.0.1:5003`
 
 The app auto-creates `database.db` and seeds users/products. Placeholder images are generated under `static/images/` as `image1.jpg` … `image9.jpg`.
 
@@ -34,7 +34,7 @@ The app auto-creates `database.db` and seeds users/products. Placeholder images 
   - Example credential payloads:
     - Username: `' OR 1=1 --`
     - Password: anything
-  - On a successful auth bypass, visit `http://127.0.0.1:5000/flag/sqli` for the flag.
+  - On a successful auth bypass, visit `http://127.0.0.1:5003/flag/sqli` for the flag.
   - Flag: `THM{sqli_login_bypass_success}`
 
 - SQL Injection (Search) — OWASP Top 10: A03:2021-Injection
@@ -51,14 +51,14 @@ The app auto-creates `database.db` and seeds users/products. Placeholder images 
   - Minimal payload ideas:
     - `<script>alert('xss')</script>`
     - `<script>fetch('/flag/xss').then(r=>r.text()).then(t=>document.body.insertAdjacentHTML('afterbegin','<div class="alert">'+t+'</div>'))</script>`
-  - Flag endpoint: `http://127.0.0.1:5000/flag/xss`
+  - Flag endpoint: `http://127.0.0.1:5003/flag/xss`
   - Flag: `THM{stored_xss_comment_pop_executed}`
 
 - IDOR (Profile) — OWASP Top 10: A01:2021-Broken Access Control
   - Route: `/profile/<user_id>`
   - There is no authorization check; change the `user_id` in the URL to view other users.
   - Example: log in as any user, then navigate to `/profile/3` to view the admin profile.
-  - Flag endpoint: `http://127.0.0.1:5000/flag/idor`
+  - Flag endpoint: `http://127.0.0.1:5003/flag/idor`
   - Flag: `THM{insecure_direct_object_reference_profile}`
 
 - Path Traversal (File View) — OWASP Top 10: A05:2021-Security Misconfiguration
@@ -68,14 +68,14 @@ The app auto-creates `database.db` and seeds users/products. Placeholder images 
     - `/view?path=app.py`
     - `/view?path=../database.db`
     - Windows-style: `/view?path=..\\database.db`
-  - Flag endpoint: `http://127.0.0.1:5000/flag/path`
+  - Flag endpoint: `http://127.0.0.1:5003/flag/path`
   - Flag: `THM{directory_traversal_exposed_sensitive_file}`
 
 - Unsafe File Upload — OWASP Top 10: A05:2021-Security Misconfiguration
   - Route: `/upload` (requires login)
   - No file-type checking; filenames are not sanitized; files served at `/uploads/<filename>`.
   - Try uploading arbitrary files, e.g., `.html`, `.js`, or `.php` (note: served as static). Then access them under `/uploads/`.
-  - Flag endpoint: `http://127.0.0.1:5000/flag/upload`
+  - Flag endpoint: `http://127.0.0.1:5003/flag/upload`
   - Flag: `THM{arbitrary_file_upload_and_execute}`
 
 ## Suggested Exploitation Path (Walkthrough)

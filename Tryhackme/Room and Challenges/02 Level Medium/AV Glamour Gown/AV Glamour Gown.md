@@ -36,13 +36,13 @@ Siguiendo el hint ("Look at the navbar and product pages..."), los parámetros i
 |-----------|----------|-------------|
 | `username` | login | — |
 | `password` | login | — |
-| `comment` | product comment | — |
+| `content` | product | comment |
 | `path` | view | — |
 | `file` | upload | — |
 
 Respuestas de la tarea:
 
-1. `username (login), password (login), comment (product comment), path (view), file (upload)`
+1. `username (login), password (login), content (product) (comment), path (view), file (upload)`
 
 ---
 
@@ -64,9 +64,9 @@ Respuestas de la tarea:
 
 ### Task 4 — Search : Reflected XSS
 
-**Explicación:** El buscador en la navbar (`/search?q=`) refleja la entrada del usuario sin sanitizar. Al buscar con la palabra `script` (o un payload `<script>`), el servidor activa `trigger_flag_xss` y muestra un `alert()` con la bandera reflejada.
+**Explicación:** El buscador en la navbar (`<form action="/search" method="get">`, parámetro `q`) refleja la entrada del usuario sin sanitizar en `<h2>Search results for "{{ q }}"</h2>`. Al buscar un payload que contenga `<script` (por ejemplo `<script>alert("script")</script>`), el servidor activa `trigger_flag_xss` y emite un `alert('XSS in search: THM{reflected_xss_comment_pop_executed}')` en la respuesta.
 
-El hint indica específicamente probar buscando la palabra `script`.
+El hint indica específicamente probar buscando la palabra `script`. Verificado contra el contenedor Docker local en `http://127.0.0.1:5003/search?q=%3Cscript%3Ealert(%22script%22)%3C%2Fscript%3E`.
 
 Respuestas de la tarea:
 
@@ -176,5 +176,25 @@ Comandos:
 docker compose up -d
 docker compose down
 ```
+
+Verificación rápida de las banderas con la app desplegada en `http://127.0.0.1:5003`:
+
+```powershell
+# Task 3 (SQLi Login): flag
+Invoke-WebRequest http://127.0.0.1:5003/flag/sqli
+# Task 4 (Reflected XSS en /search?q=)
+$u='http://127.0.0.1:5003/search?q=' + [System.Uri]::EscapeDataString('<script>alert("script")</script>')
+Invoke-WebRequest $u
+# Task 5 (Stored XSS): flag
+Invoke-WebRequest http://127.0.0.1:5003/flag/xss
+# Task 6 (IDOR): flag
+Invoke-WebRequest http://127.0.0.1:5003/flag/idor
+# Task 7 (Path Traversal): flag y código fuente expuesto
+Invoke-WebRequest 'http://127.0.0.1:5003/view?path=app.py'
+# Task 8 (Unsafe Upload): flag
+Invoke-WebRequest http://127.0.0.1:5003/flag/upload
+```
+
+`app-source/` contiene el código fuente completo clonado de https://github.com/SamarasingheAVAV/ctf2 (`app.py`, `templates/`, `Dockerfile`, `docker-compose.yml`, `requirements.txt`, `database.db`, `uploads/`).
 
 > ⚠️ Esta aplicación es intencionalmente insegura. No exponer a internet.

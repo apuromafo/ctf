@@ -1,6 +1,6 @@
 # Agentic Threat Modelling
 
-| **Dificultad** | Por confirmar | **Tipo** | Por confirmar | **Slug** | por-confirmar | | **Link** | [TryHackMe](https://tryhackme.com/room/por-confirmar) | | **Sección** | TryHackMe / Rooms Nuevas | | **Fuente** | archivo de respuestas descargado (respuestas oficiales) + anotaciones propias | | **Componentes** | Por confirmar | | **Impacto** | Room de TryHackMe: Agentic Threat Modelling |
+| **Dificultad** | Por confirmar | **Tipo** | Por confirmar | **Slug** | `agenticthreatmodelling` | | **Link** | [TryHackMe](https://tryhackme.com/room/agenticthreatmodelling) | | **Sección** | TryHackMe / Rooms Nuevas | | **Fuente** | archivo de respuestas descargado (respuestas oficiales) + anotaciones propias | | **Componentes** | Por confirmar | | **Impacto** | Room de TryHackMe: Agentic Threat Modelling |
 
 ---
 
@@ -64,3 +64,4 @@ Este contenido se presenta exclusivamente con fines académicos y educativos.
 **Veracidad de los Datos:** La información aquí contenida tiene un propósito ilustrativo y formativo. Los datos, políticas, precios o características de los servicios mencionados pueden variar y no son decididos por TryHackMe en este contexto.
 **Referencia Oficial:** Para obtener información precisa, oficial y actualizada, se recomienda encarecidamente visitar el sitio web oficial de TryHackMe (https://tryhackme.com).
 **Uso ético:** No fomentamos ni nos responsabilizamos por el uso indebido de esta información fuera de fines educativos o profesionales legítimos.
+

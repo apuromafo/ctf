@@ -1,0 +1,1 @@
+# Nmap 7.98 scan initiated Sat Dec 26 23:36:33 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -p- --max-parallelism 10 -T3 -oA "C:\\Users\\pente\\Documents\\Github\\Github_Apuromafo\\ctf\\Tryhackme\\Room and Challenges\\02 Level Medium\\Hackback2_pendiente\\Task11_Jack_and_The_ELK_Stalk\\full" 10.80.173.184

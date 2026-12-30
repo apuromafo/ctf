@@ -1,0 +1,4 @@
+# Nmap 7.98 scan initiated Sat Dec 26 23:25:42 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sV -sC -T3 --max-parallelism 20 -oA "C:\\Users\\pente\\Documents\\Github\\Github_Apuromafo\\ctf\\Tryhackme\\Room and Challenges\\02 Level Medium\\Hackback2_pendiente\\Task11_Jack_and_The_ELK_Stalk\\recon" 10.80.173.184
+Host: 10.80.173.184 ()	Status: Up
+Host: 10.80.173.184 ()	Ports: 111/open/tcp//rpcbind///, 8000/open/tcp//http//SimpleHTTPServer 0.6 (Python 3.7.4)/, 9200/open/tcp//wap-wsp?///	Ignored State: closed (997)
+# Nmap done at Sat Dec 26 23:29:05 2026 -- 1 IP address (1 host up) scanned in 202.85 seconds

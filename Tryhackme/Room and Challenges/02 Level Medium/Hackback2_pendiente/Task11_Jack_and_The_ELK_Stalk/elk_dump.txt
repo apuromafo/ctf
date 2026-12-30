@@ -1,0 +1,534 @@
+=== ROOT ===
+{
+  "name": "sn6hfBl",
+  "cluster_name": "elasticsearch",
+  "cluster_uuid": "zAlVFkDaQlSBTQkLCqWJCQ",
+  "version": {
+    "number": "6.4.2",
+    "build_flavor": "default",
+    "build_type": "rpm",
+    "build_hash": "04711c2",
+    "build_date": "2018-09-26T13:34:09.098244Z",
+    "build_snapshot": false,
+    "lucene_version": "7.4.0",
+    "minimum_wire_compatibility_version": "5.6.0",
+    "minimum_index_compatibility_version": "5.0.0"
+  },
+  "tagline": "You Know, for Search"
+}
+=== INDICES ===
+health status index    uuid                   pri rep docs.count docs.deleted store.size pri.store.size
+green  open   .kibana  LVBQAm6QT1m95lDwXSmUPA   1   0          1            0        4kb            4kb
+yellow open   messages PrMUsu_GTgiPVv3wNWiXLw   5   1        200            0     43.3kb         43.3kb
+
+=== MAPPING .kibana ===
+{
+  ".kibana": {
+    "mappings": {
+      "doc": {
+        "dynamic": "strict",
+        "properties": {
+          "config": {
+            "dynamic": "true",
+            "properties": {
+              "buildNum": {
+                "type": "keyword"
+              },
+              "telemetry:optIn": {
+                "type": "boolean"
+              }
+            }
+          },
+          "dashboard": {
+            "properties": {
+              "description": {
+                "type": "text"
+              },
+              "hits": {
+                "type": "integer"
+              },
+              "kibanaSavedObjectMeta": {
+                "properties": {
+                  "searchSourceJSON": {
+                    "type": "text"
+                  }
+                }
+              },
+              "optionsJSON": {
+                "type": "text"
+              },
+              "panelsJSON": {
+                "type": "text"
+              },
+              "refreshInterval": {
+                "properties": {
+                  "display": {
+                    "type": "keyword"
+                  },
+                  "pause": {
+                    "type": "boolean"
+                  },
+                  "section": {
+                    "type": "integer"
+                  },
+                  "value": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "timeFrom": {
+                "type": "keyword"
+              },
+              "timeRestore": {
+                "type": "boolean"
+              },
+              "timeTo": {
+                "type": "keyword"
+              },
+              "title": {
+                "type": "text"
+              },
+              "uiStateJSON": {
+                "type": "text"
+              },
+              "version": {
+                "type": "integer"
+              }
+            }
+          },
+          "graph-workspace": {
+            "properties": {
+              "description": {
+                "type": "text"
+              },
+              "kibanaSavedObjectMeta": {
+                "properties": {
+                  "searchSourceJSON": {
+                    "type": "text"
+                  }
+                }
+              },
+              "numLinks": {
+                "type": "integer"
+              },
+              "numVertices": {
+                "type": "integer"
+              },
+              "title": {
+                "type": "text"
+              },
+              "version": {
+                "type": "integer"
+              },
+              "wsState": {
+                "type": "text"
+              }
+            }
+          },
+          "index-pattern": {
+            "properties": {
+              "fieldFormatMap": {
+                "type": "text"
+              },
+              "fields": {
+                "type": "text"
+              },
+              "intervalName": {
+                "type": "keyword"
+              },
+              "notExpandable": {
+                "type": "boolean"
+              },
+              "sourceFilters": {
+                "type": "text"
+              },
+              "timeFieldName": {
+                "type": "keyword"
+              },
+              "title": {
+                "type": "text"
+              }
+            }
+          },
+          "search": {
+            "properties": {
+              "columns": {
+                "type": "keyword"
+              },
+              "description": {
+                "type": "text"
+              },
+              "hits": {
+                "type": "integer"
+              },
+              "kibanaSavedObjectMeta": {
+                "properties": {
+                  "searchSourceJSON": {
+                    "type": "text"
+                  }
+                }
+              },
+              "sort": {
+                "type": "keyword"
+              },
+              "title": {
+                "type": "text"
+              },
+              "version": {
+                "type": "integer"
+              }
+            }
+          },
+          "server": {
+            "properties": {
+              "uuid": {
+                "type": "keyword"
+              }
+            }
+          },
+          "timelion-sheet": {
+            "properties": {
+              "description": {
+                "type": "text"
+              },
+              "hits": {
+                "type": "integer"
+              },
+              "kibanaSavedObjectMeta": {
+                "properties": {
+                  "searchSourceJSON": {
+                    "type": "text"
+                  }
+                }
+              },
+              "timelion_chart_height": {
+                "type": "integer"
+              },
+              "timelion_columns": {
+                "type": "integer"
+              },
+              "timelion_interval": {
+                "type": "keyword"
+              },
+              "timelion_other_interval": {
+                "type": "keyword"
+              },
+              "timelion_rows": {
+                "type": "integer"
+              },
+              "timelion_sheet": {
+                "type": "text"
+              },
+              "title": {
+                "type": "text"
+              },
+              "version": {
+                "type": "integer"
+              }
+            }
+          },
+          "type": {
+            "type": "keyword"
+          },
+          "updated_at": {
+            "type": "date"
+          },
+          "url": {
+            "properties": {
+              "accessCount": {
+                "type": "long"
+              },
+              "accessDate": {
+                "type": "date"
+              },
+              "createDate": {
+                "type": "date"
+              },
+              "url": {
+                "type": "text",
+                "fields": {
+                  "keyword": {
+                    "type": "keyword",
+                    "ignore_above": 2048
+                  }
+                }
+              }
+            }
+          },
+          "visualization": {
+            "properties": {
+              "description": {
+                "type": "text"
+              },
+              "kibanaSavedObjectMeta": {
+                "properties": {
+                  "searchSourceJSON": {
+                    "type": "text"
+                  }
+                }
+              },
+              "savedSearchId": {
+                "type": "keyword"
+              },
+              "title": {
+                "type": "text"
+              },
+              "uiStateJSON": {
+                "type": "text"
+              },
+              "version": {
+                "type": "integer"
+              },
+              "visState": {
+                "type": "text"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+=== DOCS .kibana ===
+total 1 returned 1
+config:6.4.2 {"type": "config", "updated_at": "2019-10-20T15:10:20.243Z", "config": {"buildNum": 18010, "telemetry:optIn": false}}
+=== MAPPING messages ===
+{
+  "messages": {
+    "mappings": {
+      "_doc": {
+        "properties": {
+          "message": {
+            "type": "text",
+            "fields": {
+              "keyword": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          },
+          "receiver": {
+            "type": "text",
+            "fields": {
+              "keyword": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          },
+          "sender": {
+            "type": "text",
+            "fields": {
+              "keyword": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+=== DOCS messages ===
+total 200 returned 200
+0 {"sender": "ben", "receiver": "kirsten", "message": "Android > IOS"}
+14 {"sender": "susan", "receiver": "chris", "message": "i have so much goss for you!!"}
+19 {"sender": "mary", "receiver": "chris", "message": "Android > IOS"}
+22 {"sender": "jean", "receiver": "chris", "message": "im so happy python2 is being deprecated"}
+24 {"sender": "andy", "receiver": "bob", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+25 {"sender": "mary", "receiver": "bob", "message": "i have so much goss for you!!"}
+26 {"sender": "bob", "receiver": "wendy", "message": "i have so much goss for you!!"}
+29 {"sender": "beth", "receiver": "mandy", "message": "omg, the huel deal is so cheap today"}
+40 {"sender": "bob", "receiver": "wendy", "message": "Android > IOS"}
+41 {"sender": "susan", "receiver": "pierre", "message": "Android > IOS"}
+44 {"sender": "jean", "receiver": "matt", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+48 {"sender": "mary", "receiver": "chris", "message": "ew, elasticsearch is the worst"}
+52 {"sender": "bob", "receiver": "susan", "message": "how was the event today"}
+60 {"sender": "varun", "receiver": "kirsten", "message": "omg, the huel deal is so cheap today"}
+73 {"sender": "mary", "receiver": "wendy", "message": "hey, can you access my dev account for me. My username is l33tperson and my password is 9Qs58Ol3AXkMWLxiEyUyyf"}
+79 {"sender": "beth", "receiver": "wendy", "message": "i have so much goss for you!!"}
+84 {"sender": "andy", "receiver": "chris", "message": "i have so much goss for you!!"}
+89 {"sender": "andy", "receiver": "wendy", "message": "Android > IOS"}
+92 {"sender": "susan", "receiver": "pierre", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+98 {"sender": "jean", "receiver": "pierre", "message": "Android > IOS"}
+99 {"sender": "andy", "receiver": "mandy", "message": "Android > IOS"}
+105 {"sender": "susan", "receiver": "wendy", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+108 {"sender": "bob", "receiver": "pierre", "message": "ugh, i cant keep up with the cool kids these days"}
+110 {"sender": "susan", "receiver": "kirsten", "message": "omg, the huel deal is so cheap today"}
+116 {"sender": "ben", "receiver": "matt", "message": "im so happy python2 is being deprecated"}
+119 {"sender": "beth", "receiver": "chris", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+120 {"sender": "varun", "receiver": "chris", "message": "ew, elasticsearch is the worst"}
+123 {"sender": "jean", "receiver": "pierre", "message": "Android > IOS"}
+126 {"sender": "ben", "receiver": "matt", "message": "im so happy python2 is being deprecated"}
+129 {"sender": "jean", "receiver": "pierre", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+130 {"sender": "beth", "receiver": "kirsten", "message": "Android > IOS"}
+132 {"sender": "susan", "receiver": "wendy", "message": "im so happy python2 is being deprecated"}
+143 {"sender": "bob", "receiver": "kirsten", "message": "ew, elasticsearch is the worst"}
+144 {"sender": "varun", "receiver": "chris", "message": "how was the event today"}
+145 {"sender": "ben", "receiver": "chris", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+149 {"sender": "andy", "receiver": "wendy", "message": "im so happy python2 is being deprecated"}
+166 {"sender": "jean", "receiver": "chris", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+172 {"sender": "bob", "receiver": "chris", "message": "i have so much goss for you!!"}
+183 {"sender": "susan", "receiver": "pierre", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+190 {"sender": "susan", "receiver": "chris", "message": "omg, the huel deal is so cheap today"}
+5 {"sender": "andy", "receiver": "bob", "message": "Android > IOS"}
+8 {"sender": "jean", "receiver": "matt", "message": "ugh, i cant keep up with the cool kids these days"}
+9 {"sender": "beth", "receiver": "wendy", "message": "ew, elasticsearch is the worst"}
+10 {"sender": "mary", "receiver": "pierre", "message": "ugh, i cant keep up with the cool kids these days"}
+12 {"sender": "susan", "receiver": "bob", "message": "ugh, i cant keep up with the cool kids these days"}
+21 {"sender": "susan", "receiver": "pierre", "message": "omg, the huel deal is so cheap today"}
+30 {"sender": "jean", "receiver": "kirsten", "message": "omg, the huel deal is so cheap today"}
+32 {"sender": "susan", "receiver": "pierre", "message": "Android > IOS"}
+33 {"sender": "varun", "receiver": "mandy", "message": "ew, elasticsearch is the worst"}
+34 {"sender": "bob", "receiver": "pierre", "message": "ew, elasticsearch is the worst"}
+42 {"sender": "jean", "receiver": "mandy", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+59 {"sender": "bob", "receiver": "chris", "message": "i have so much goss for you!!"}
+62 {"sender": "mary", "receiver": "matt", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+65 {"sender": "beth", "receiver": "mandy", "message": "how was the event today"}
+70 {"sender": "andy", "receiver": "wendy", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+78 {"sender": "ben", "receiver": "susan", "message": "ew, elasticsearch is the worst"}
+82 {"sender": "varun", "receiver": "matt", "message": "im so happy python2 is being deprecated"}
+87 {"sender": "andy", "receiver": "mandy", "message": "ew, elasticsearch is the worst"}
+88 {"sender": "varun", "receiver": "pierre", "message": "i have so much goss for you!!"}
+94 {"sender": "ben", "receiver": "susan", "message": "omg, the huel deal is so cheap today"}
+96 {"sender": "ben", "receiver": "chris", "message": "how was the event today"}
+100 {"sender": "beth", "receiver": "bob", "message": "i have so much goss for you!!"}
+101 {"sender": "bob", "receiver": "susan", "message": "ew, elasticsearch is the worst"}
+103 {"sender": "andy", "receiver": "susan", "message": "how was the event today"}
+104 {"sender": "varun", "receiver": "pierre", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+113 {"sender": "mary", "receiver": "bob", "message": "omg, the huel deal is so cheap today"}
+117 {"sender": "bob", "receiver": "susan", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+127 {"sender": "bob", "receiver": "susan", "message": "im so happy python2 is being deprecated"}
+135 {"sender": "bob", "receiver": "chris", "message": "ugh, i cant keep up with the cool kids these days"}
+136 {"sender": "bob", "receiver": "pierre", "message": "Android > IOS"}
+137 {"sender": "andy", "receiver": "mandy", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+142 {"sender": "susan", "receiver": "bob", "message": "i have so much goss for you!!"}
+146 {"sender": "varun", "receiver": "chris", "message": "ugh, i cant keep up with the cool kids these days"}
+157 {"sender": "ben", "receiver": "kirsten", "message": "omg, the huel deal is so cheap today"}
+160 {"sender": "jean", "receiver": "mandy", "message": "im so happy python2 is being deprecated"}
+164 {"sender": "beth", "receiver": "mandy", "message": "omg, the huel deal is so cheap today"}
+168 {"sender": "varun", "receiver": "matt", "message": "ew, elasticsearch is the worst"}
+191 {"sender": "bob", "receiver": "mandy", "message": "Android > IOS"}
+2 {"sender": "andy", "receiver": "matt", "message": "im so happy python2 is being deprecated"}
+4 {"sender": "varun", "receiver": "wendy", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+6 {"sender": "andy", "receiver": "mandy", "message": "Android > IOS"}
+15 {"sender": "ben", "receiver": "pierre", "message": "ugh, i cant keep up with the cool kids these days"}
+20 {"sender": "mary", "receiver": "matt", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+27 {"sender": "varun", "receiver": "matt", "message": "ew, elasticsearch is the worst"}
+35 {"sender": "mary", "receiver": "wendy", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+36 {"sender": "bob", "receiver": "matt", "message": "ugh, i cant keep up with the cool kids these days"}
+38 {"sender": "ben", "receiver": "wendy", "message": "ew, elasticsearch is the worst"}
+43 {"sender": "susan", "receiver": "wendy", "message": "i have so much goss for you!!"}
+51 {"sender": "jean", "receiver": "kirsten", "message": "omg, the huel deal is so cheap today"}
+54 {"sender": "ben", "receiver": "chris", "message": "ugh, i cant keep up with the cool kids these days"}
+55 {"sender": "mary", "receiver": "kirsten", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+57 {"sender": "andy", "receiver": "bob", "message": "Android > IOS"}
+80 {"sender": "jean", "receiver": "kirsten", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+85 {"sender": "mary", "receiver": "matt", "message": "how was the event today"}
+93 {"sender": "jean", "receiver": "susan", "message": "how was the event today"}
+106 {"sender": "bob", "receiver": "pierre", "message": "i have so much goss for you!!"}
+109 {"sender": "bob", "receiver": "matt", "message": "im so happy python2 is being deprecated"}
+114 {"sender": "varun", "receiver": "mandy", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+118 {"sender": "beth", "receiver": "bob", "message": "ew, elasticsearch is the worst"}
+131 {"sender": "beth", "receiver": "pierre", "message": "im so happy python2 is being deprecated"}
+134 {"sender": "mary", "receiver": "kirsten", "message": "Android > IOS"}
+150 {"sender": "mary", "receiver": "kirsten", "message": "how was the event today"}
+159 {"sender": "varun", "receiver": "pierre", "message": "Android > IOS"}
+161 {"sender": "mary", "receiver": "wendy", "message": "ugh, i cant keep up with the cool kids these days"}
+162 {"sender": "andy", "receiver": "matt", "message": "omg, the huel deal is so cheap today"}
+163 {"sender": "susan", "receiver": "pierre", "message": "how was the event today"}
+169 {"sender": "beth", "receiver": "wendy", "message": "ew, elasticsearch is the worst"}
+170 {"sender": "varun", "receiver": "pierre", "message": "Android > IOS"}
+175 {"sender": "andy", "receiver": "kirsten", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+176 {"sender": "susan", "receiver": "chris", "message": "im so happy python2 is being deprecated"}
+178 {"sender": "varun", "receiver": "chris", "message": "omg, the huel deal is so cheap today"}
+180 {"sender": "susan", "receiver": "mandy", "message": "Android > IOS"}
+188 {"sender": "beth", "receiver": "wendy", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+198 {"sender": "jean", "receiver": "kirsten", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+199 {"sender": "ben", "receiver": "matt", "message": "im so happy python2 is being deprecated"}
+1 {"sender": "andy", "receiver": "kirsten", "message": "ew, elasticsearch is the worst"}
+7 {"sender": "susan", "receiver": "mandy", "message": "omg, the huel deal is so cheap today"}
+13 {"sender": "susan", "receiver": "mandy", "message": "i have so much goss for you!!"}
+16 {"sender": "beth", "receiver": "chris", "message": "ew, elasticsearch is the worst"}
+18 {"sender": "andy", "receiver": "mandy", "message": "i have so much goss for you!!"}
+28 {"sender": "jean", "receiver": "susan", "message": "im so happy python2 is being deprecated"}
+39 {"sender": "andy", "receiver": "kirsten", "message": "how was the event today"}
+46 {"sender": "bob", "receiver": "matt", "message": "im so happy python2 is being deprecated"}
+49 {"sender": "mary", "receiver": "pierre", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+66 {"sender": "beth", "receiver": "wendy", "message": "ugh, i cant keep up with the cool kids these days"}
+67 {"sender": "beth", "receiver": "wendy", "message": "i have so much goss for you!!"}
+71 {"sender": "andy", "receiver": "susan", "message": "i have so much goss for you!!"}
+72 {"sender": "ben", "receiver": "mandy", "message": "how was the event today"}
+77 {"sender": "beth", "receiver": "wendy", "message": "i have so much goss for you!!"}
+81 {"sender": "ben", "receiver": "wendy", "message": "ugh, i cant keep up with the cool kids these days"}
+86 {"sender": "andy", "receiver": "matt", "message": "i have so much goss for you!!"}
+95 {"sender": "beth", "receiver": "mandy", "message": "ew, elasticsearch is the worst"}
+97 {"sender": "mary", "receiver": "susan", "message": "omg, the huel deal is so cheap today"}
+107 {"sender": "andy", "receiver": "mandy", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+111 {"sender": "ben", "receiver": "susan", "message": "im so happy python2 is being deprecated"}
+112 {"sender": "bob", "receiver": "pierre", "message": "im so happy python2 is being deprecated"}
+115 {"sender": "jean", "receiver": "pierre", "message": "omg, the huel deal is so cheap today"}
+121 {"sender": "ben", "receiver": "matt", "message": "im so happy python2 is being deprecated"}
+124 {"sender": "andy", "receiver": "wendy", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+125 {"sender": "jean", "receiver": "wendy", "message": "ugh, i cant keep up with the cool kids these days"}
+128 {"sender": "ben", "receiver": "kirsten", "message": "ew, elasticsearch is the worst"}
+138 {"sender": "beth", "receiver": "matt", "message": "how was the event today"}
+139 {"sender": "bob", "receiver": "wendy", "message": "Android > IOS"}
+140 {"sender": "mary", "receiver": "wendy", "message": "i have so much goss for you!!"}
+147 {"sender": "mary", "receiver": "pierre", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+155 {"sender": "susan", "receiver": "kirsten", "message": "im so happy python2 is being deprecated"}
+158 {"sender": "andy", "receiver": "pierre", "message": "Android > IOS"}
+179 {"sender": "mary", "receiver": "wendy", "message": "i have so much goss for you!!"}
+181 {"sender": "susan", "receiver": "matt", "message": "ugh, i cant keep up with the cool kids these days"}
+185 {"sender": "jean", "receiver": "chris", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+187 {"sender": "beth", "receiver": "mandy", "message": "im so happy python2 is being deprecated"}
+189 {"sender": "andy", "receiver": "susan", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+197 {"sender": "varun", "receiver": "chris", "message": "how was the event today"}
+3 {"sender": "bob", "receiver": "pierre", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+11 {"sender": "susan", "receiver": "chris", "message": "Android > IOS"}
+17 {"sender": "bob", "receiver": "pierre", "message": "ew, elasticsearch is the worst"}
+23 {"sender": "bob", "receiver": "wendy", "message": "im so happy python2 is being deprecated"}
+31 {"sender": "andy", "receiver": "kirsten", "message": "i have so much goss for you!!"}
+37 {"sender": "bob", "receiver": "susan", "message": "im so happy python2 is being deprecated"}
+45 {"sender": "andy", "receiver": "matt", "message": "omg, the huel deal is so cheap today"}
+47 {"sender": "andy", "receiver": "pierre", "message": "ugh, i cant keep up with the cool kids these days"}
+50 {"sender": "jean", "receiver": "mandy", "message": "omg, the huel deal is so cheap today"}
+53 {"sender": "mary", "receiver": "chris", "message": "how was the event today"}
+56 {"sender": "ben", "receiver": "bob", "message": "ugh, i cant keep up with the cool kids these days"}
+58 {"sender": "varun", "receiver": "wendy", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+61 {"sender": "andy", "receiver": "pierre", "message": "Android > IOS"}
+63 {"sender": "susan", "receiver": "matt", "message": "omg, the huel deal is so cheap today"}
+64 {"sender": "andy", "receiver": "chris", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+68 {"sender": "mary", "receiver": "pierre", "message": "Android > IOS"}
+69 {"sender": "susan", "receiver": "kirsten", "message": "i have so much goss for you!!"}
+74 {"sender": "varun", "receiver": "pierre", "message": "Android > IOS"}
+75 {"sender": "andy", "receiver": "chris", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+76 {"sender": "mary", "receiver": "kirsten", "message": "how was the event today"}
+83 {"sender": "andy", "receiver": "kirsten", "message": "im so happy python2 is being deprecated"}
+90 {"sender": "jean", "receiver": "chris", "message": "how was the event today"}
+91 {"sender": "andy", "receiver": "matt", "message": "i have so much goss for you!!"}
+102 {"sender": "beth", "receiver": "matt", "message": "omg, the huel deal is so cheap today"}
+122 {"sender": "varun", "receiver": "kirsten", "message": "im so happy python2 is being deprecated"}
+133 {"sender": "mary", "receiver": "kirsten", "message": "i have so much goss for you!!"}
+141 {"sender": "ben", "receiver": "kirsten", "message": "what are your plans tomorrowlets meet up on Wednesday"}
+148 {"sender": "ben", "receiver": "kirsten", "message": "i have so much goss for you!!"}
+151 {"sender": "susan", "receiver": "mandy", "message": "Android > IOS"}
+152 {"sender": "beth", "receiver": "kirsten", "message": "ew, elasticsearch is the worst"}
+153 {"sender": "ben", "receiver": "bob", "message": "Android > IOS"}
+154 {"sender": "beth", "receiver": "matt", "message": "Android > IOS"}
+156 {"sender": "mary", "receiver": "pierre", "message": "omg, the huel deal is so cheap today"}
+165 {"sender": "varun", "receiver": "chris", "message": "how was the event today"}
+167 {"sender": "andy", "receiver": "kirsten", "message": "i have so much goss for you!!"}
+171 {"sender": "beth", "receiver": "mandy", "message": "im so happy python2 is being deprecated"}
+173 {"sender": "ben", "receiver": "susan", "message": "ugh, i cant keep up with the cool kids these days"}
+174 {"sender": "jean", "receiver": "mandy", "message": "ew, elasticsearch is the worst"}
+177 {"sender": "andy", "receiver": "wendy", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}
+182 {"sender": "varun", "receiver": "matt", "message": "i have so much goss for you!!"}
+184 {"sender": "beth", "receiver": "mandy", "message": "omg, the huel deal is so cheap today"}
+186 {"sender": "mary", "receiver": "pierre", "message": "omg, the huel deal is so cheap today"}
+192 {"sender": "beth", "receiver": "wendy", "message": "Android > IOS"}
+193 {"sender": "beth", "receiver": "mandy", "message": "Android > IOS"}
+194 {"sender": "jean", "receiver": "mandy", "message": "i have so much goss for you!!"}
+195 {"sender": "susan", "receiver": "kirsten", "message": "omg, the huel deal is so cheap today"}
+196 {"sender": "jean", "receiver": "wendy", "message": "Did any of you sign up for HackBack2 - sounds like itll be so much fun"}

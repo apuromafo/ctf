@@ -1,0 +1,18 @@
+=== wevtutil qe System /c:50 /f:text /q:"*[System[Level=2]]" ===
+Event[0]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2019-10-12T17:57:54.912
+  Event ID: 7023
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: EC2AMAZ-U6F93PH
+  Description: 
+The iphlpsvc service terminated with the following error: 
+The device is not ready.
+
+

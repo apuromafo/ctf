@@ -1,0 +1,5 @@
+=== dir "C:\Users\Administrator\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\" /s /b ===
+
+=== STDERR ===
+The system cannot find the path specified.
+

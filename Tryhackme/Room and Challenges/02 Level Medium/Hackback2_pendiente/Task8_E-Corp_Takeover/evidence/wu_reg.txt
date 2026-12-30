@@ -1,0 +1,102 @@
+=== reg query "HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate" /s ===
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate
+    SusClientId    REG_SZ    d2aaeb56-0cea-4b6d-8bde-a07c924397a7
+    LastDownloadsPurgeTime    REG_SZ    2026-12-27 02:58:10
+    SusClientIdValidation    REG_BINARY    06022801000076006F006C0030003100640033006400330065006600660065003300650037006300310039006300060AFFEDEAB575
+    LastTaskOperationHandle    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Auto Update
+    AcceleratedInstallRequired    REG_DWORD    0x1
+    IsOOBEInProgress    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Auto Update\Power
+    Firmware-Final    REG_DWORD    0x1e
+    OfferInstallAtShutdown-Final    REG_DWORD    0x28
+    ContinueInstallAtShutdown-Final    REG_DWORD    0xa
+    FirmwareForcedInstall-Final    REG_DWORD    0x23
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Orchestrator
+    OobeCompleteTimeStamp    REG_BINARY    E3070A0006000C0011003B0016005C02
+    USODiagnostics    REG_QWORD    0x1dd95ae62116c20
+    FlightPendingCommit    REG_DWORD    0x0
+    PolicyHash    REG_SZ    s8oH/50yn//XpE19IzJq8KBISoPmhDC4jJblgl9dIGw=
+    PolicyTimeStamp    REG_QWORD    0x1dd95ae8888d5a0
+    NextRefreshTime    REG_QWORD    0x1d58221f05c9a70
+    SettingsETag    REG_SZ    1656:6BB17FA72497B3419B1132B4::2F02C81559
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Orchestrator\ActiveUpdateSessions
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Orchestrator\Expedited
+    ExpeditedMode    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Orchestrator\Lus
+    displayblockoverrideforrebootrequiredindays    REG_SZ    21
+    downloadescalationsarray    REG_SZ    [{"escalationvalues":[{"variablename":"featuredownloadkeepalivedurationinmins","variablevalue":"55"},{"variablename":"qualitydownloadkeepalivedurationinmins","variablevalue":"56"}],"timetoescalationminutes":"0"},{"escalationvalues":[{"variablename":"featuredownloadkeepalivedurationinmins","variablevalue":"57"},{"variablename":"qualitydownloadkeepalivedurationinmins","variablevalue":"58"}],"timetoescalationminutes":"30"}]
+    enhancedautoreboottointermediateautorebootinhours    REG_SZ    504
+    enhancedengagedacceptautotoenterautoinhours    REG_SZ    48
+    enhancedengagedautorebootimminenttoautofailedinhours    REG_SZ    87360
+    enhancedengagedrebootreminderdialogcadenceinhours    REG_SZ    24
+    enhancedengagedrebootreminderdialogtoacceptautoreminderinhours    REG_SZ    168
+    enhancedengagedrebootremindertoastcadenceinhours    REG_SZ    72
+    enhancedengagedrebootremindertoasttodialogreminderinhours    REG_SZ    168
+    enhancedintermediateautoreboottoultimateautorebootinhours    REG_SZ    67360
+    installcallbacktimeoutinms    REG_SZ    14400000
+    installescalationsarray    REG_SZ    [{"escalationvalues":[{"variablename":"featureinstallkeepalivedurationinmins","variablevalue":"59"},{"variablename":"qualityinstallkeepalivedurationinmins","variablevalue":"60"},{"variablename":"deferdriverinstall","variablevalue":"true"}],"timetoescalationminutes":"0"},{"escalationvalues":[{"variablename":"featureinstallkeepalivedurationinmins","variablevalue":"61"},{"variablename":"qualityinstallkeepalivedurationinmins","variablevalue":"62"},{"variablename":"deferdriverinstall","variablevalue":"true"}],"timetoescalationminutes":"30"},{"escalationvalues":[{"variablename":"featureinstallkeepalivedurationinmins","variablevalue":"61"},{"variablename":"qualityinstallkeepalivedurationinmins","variablevalue":"62"},{"variablename":"deferdriverinstall","variablevalue":"false"}],"timetoescalationminutes":"10080"}]
+    prioritizewuscantimeinmins    REG_SZ    5256000
+    rebootschedulevalidtimeindays    REG_SZ    7
+    scanescalationsarray    REG_SZ    [{"escalationvalues":[{"variablename":"acpowerkeepalive","variablevalue":"true"},{"variablename":"scankeepalivedurationinmins","variablevalue":"30"},{"variablename":"scheduledtimewarnmissedcount","variablevalue":"2"},{"variablename":"scheduledtimemaxmissedcount","variablevalue":"0"}],"timetoescalationminutes":"0"},{"escalationvalues":[{"variablename":"acpowerkeepalive","variablevalue":"true"},{"variablename":"scankeepalivedurationinmins","variablevalue":"31"},{"variablename":"triggeroninternetconnect","variablevalue":"false"},{"variablename":"triggeronacpower","variablevalue":"true"},{"variablename":"scanintervalinhours","variablevalue":"2"},{"variablename":"scantriggerintervalinhours","variablevalue":"2"},{"variablename":"scheduledtimewarnmissedcount","variablevalue":"2"},{"variablename":"scheduledtimemaxmissedcount","variablevalue":"0"}],"timetoescalationminutes":"1440"},{"escalationvalues":[{"variablename":"acpowerkeepalive","variablevalue":"true"},{"variablename":"scankeepalivedurationinmins","variablevalue":"32"},{"variablename":"triggeroninternetconnect","variablevalue":"true"},{"variablename":"triggeronacpower","variablevalue":"true"},{"variablename":"scanintervalinhours","variablevalue":"1"},{"variablename":"scantriggerintervalinhours","variablevalue":"1"},{"variablename":"scheduledtimewarnmissedcount","variablevalue":"2"},{"variablename":"scheduledtimemaxmissedcount","variablevalue":"0"}],"timetoescalationminutes":"2880"}]
+    settingsconfigversion    REG_SZ    1
+    trayiconvisibility    REG_SZ    -1
+    unpcampaignguids    REG_SZ    {f6055168-f512-4168-87af-eac2d822426d}
+    unpuxproductannouncementcampaignguidlist    REG_SZ    {f6055168-f512-4168-87af-eac2d822426d}
+    usepartialscansuccess    REG_SZ    -1
+    usoscanintervalinmins    REG_SZ    1440
+    SettingsCached    REG_SZ    -1
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Orchestrator\Scheduler
+    UsoCrmScan    REG_QWORD    0x1dd95ae6213b610
+    SmartSchedulerValidationTask    REG_QWORD    0x1dd95ae6213b610
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Orchestrator\InstallAtShutdown
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\PostBootInstall
+    Timestamp    REG_SZ    2026-12-27T02:59:58Z
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Reporting
+    SamplingValue2    REG_DWORD    0x9e
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Reporting\EventCache.v2
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Reporting\EventCache.v2\Legacy
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Reporting\RebootWatch
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Services
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Services\855E8A7C-ECB4-4CA3-B045-1DFA50104289
+    RegisteredWithAU    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Services\8B24B027-1DEE-BABB-9A95-3517DFB9C552
+    RegisteredWithAU    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Services\9482F4B4-E343-43B6-B170-9A65BC822C77
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Services\Pending
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\SLS
+    ClientHash2    REG_DWORD    0x3b2
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\SLS\{855E8A7C-ECB4-4CA3-B045-1DFA50104289}
+    ResponseHash    REG_BINARY    0C212F4F09B322A6A2EB5A3391E990C715310D4B846665A0A5E82A1AA74D5057
+    ResponseMarker    REG_QWORD    0x1d5812698a902db
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\SLS\{8B24B027-1DEE-BABB-9A95-3517DFB9C552}
+    ResponseHash    REG_BINARY    834C41BEF410849B5D8CA90AE3ED7349C51E035A4214837A77E8F1EA8E79441D
+    ResponseMarker    REG_QWORD    0x1d5812698e6ff05
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\SLS\{9482F4B4-E343-43B6-B170-9A65BC822C77}
+    ResponseHash    REG_BINARY    E8F31577A4D0E7F0DC2EC9057BF95741D071F982EBE77C7439C880D1568D6581
+    ResponseMarker    REG_QWORD    0x1d58126986b059a
+
+

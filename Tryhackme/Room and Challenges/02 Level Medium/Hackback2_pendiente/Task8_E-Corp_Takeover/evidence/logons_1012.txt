@@ -1,0 +1,30 @@
+=== PS: Get-WinEvent -FilterHashtable @{LogName='Security'; ID=4624} | Where-Object {$_.TimeCreated -gt '2019-10-12' -and $_.TimeCreated -lt '2019-10-13'} | Select-Object TimeCreated, @{N='User';E={$_.Properties[5].Value}}, @{N='LogonType';E={$_.Properties[8].Value}} | Sort-Object TimeCreated -Descending | Select-Object -First 20 ===
+
+TimeCreated           User          LogonType
+-----------           ----          ---------
+10/12/2019 8:52:23 PM john                 10
+10/12/2019 8:52:23 PM john                 10
+10/12/2019 8:52:22 PM DWM-4                 2
+10/12/2019 8:52:22 PM DWM-4                 2
+10/12/2019 8:52:22 PM UMFD-4                2
+10/12/2019 8:52:22 PM john                  3
+10/12/2019 8:52:02 PM SYSTEM                5
+10/12/2019 8:51:56 PM Administrator        10
+10/12/2019 8:51:55 PM DWM-4                 2
+10/12/2019 8:51:55 PM DWM-4                 2
+10/12/2019 8:51:55 PM UMFD-4                2
+10/12/2019 8:51:55 PM Administrator         3
+10/12/2019 8:51:12 PM john                 10
+10/12/2019 8:51:12 PM john                 10
+10/12/2019 8:51:11 PM DWM-3                 2
+10/12/2019 8:51:11 PM DWM-3                 2
+10/12/2019 8:51:11 PM UMFD-3                2
+10/12/2019 8:51:11 PM john                  3
+10/12/2019 8:50:54 PM emily                 3
+10/12/2019 8:50:26 PM SYSTEM                5
+
+
+
+=== STDERR ===
+#< CLIXML
+<Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04"><Obj S="progress" RefId="0"><TN RefId="0"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj><Obj S="progress" RefId="1"><TNRef RefId="0" /><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>

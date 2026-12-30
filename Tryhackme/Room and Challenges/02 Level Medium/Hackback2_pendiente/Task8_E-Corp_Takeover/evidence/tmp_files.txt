@@ -1,0 +1,18 @@
+=== dir C:\TMP /s /b ===
+C:\TMP\127.0.0.1.txt
+C:\TMP\d.txt
+C:\TMP\mim-out.txt
+C:\TMP\mim.exe
+C:\TMP\moutput.tmp
+C:\TMP\nbtscan.exe
+C:\TMP\nc.ps1
+C:\TMP\p.exe
+C:\TMP\scan1.tmp
+C:\TMP\scan2.tmp
+C:\TMP\scan3.tmp
+C:\TMP\schtasks-backdoor.ps1
+C:\TMP\somethingwindows.dmp
+C:\TMP\sys.txt
+C:\TMP\WMIBackdoor.ps1
+C:\TMP\xCmd.exe
+

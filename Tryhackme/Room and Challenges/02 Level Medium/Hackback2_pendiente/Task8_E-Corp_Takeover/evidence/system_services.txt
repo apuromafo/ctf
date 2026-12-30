@@ -1,0 +1,40 @@
+=== PS: Get-WinEvent -FilterHashtable @{LogName='System'; ID=7036} | Select-Object TimeCreated, Message | Sort-Object TimeCreated -Descending | Select-Object -First 30 ===
+
+TimeCreated           Message                                                                             
+-----------           -------                                                                             
+12/27/2026 3:04:10 AM The Windows Modules Installer service entered the stopped state.                    
+12/27/2026 3:04:03 AM The Microsoft Account Sign-in Assistant service entered the stopped state.          
+12/27/2026 3:03:39 AM The Capability Access Manager Service service entered the stopped state.            
+12/27/2026 3:03:36 AM The AppX Deployment Service (AppXSVC) service entered the stopped state.            
+12/27/2026 3:03:23 AM The Amazon SSM Agent service entered the running state.                             
+12/27/2026 3:02:03 AM The Windows Modules Installer service entered the running state.                    
+12/27/2026 3:01:32 AM The Software Protection service entered the stopped state.                          
+12/27/2026 3:01:03 AM The Client License Service (ClipSVC) service entered the running state.             
+12/27/2026 3:01:03 AM The Microsoft Account Sign-in Assistant service entered the running state.          
+12/27/2026 3:01:03 AM The Windows Update Medic Service service entered the running state.                 
+12/27/2026 3:01:03 AM The Network Setup Service service entered the stopped state.                        
+12/27/2026 3:00:35 AM The Device Install Service service entered the stopped state.                       
+12/27/2026 3:00:26 AM The Windows Modules Installer service entered the stopped state.                    
+12/27/2026 3:00:25 AM The Portable Device Enumerator Service service entered the stopped state.           
+12/27/2026 3:00:11 AM The Network Setup Service service entered the running state.                        
+12/27/2026 3:00:09 AM The Update Orchestrator Service service entered the running state.                  
+12/27/2026 3:00:07 AM The User Access Logging Service service entered the running state.                  
+12/27/2026 3:00:05 AM The Software Protection service entered the running state.                          
+12/27/2026 3:00:05 AM The Distributed Transaction Coordinator service entered the running state.          
+12/27/2026 3:00:05 AM The Diagnostic Policy Service service entered the running state.                    
+12/27/2026 2:59:23 AM The Function Discovery Resource Publication service entered the running state.      
+12/27/2026 2:59:23 AM The Function Discovery Provider Host service entered the running state.             
+12/27/2026 2:59:22 AM The Application Information service entered the running state.                      
+12/27/2026 2:58:39 AM The Capability Access Manager Service service entered the running state.            
+12/27/2026 2:58:28 AM The Connected Devices Platform Service service entered the running state.           
+12/27/2026 2:58:27 AM The AppX Deployment Service (AppXSVC) service entered the running state.            
+12/27/2026 2:58:27 AM The Web Account Manager service entered the running state.                          
+12/27/2026 2:58:27 AM The Connected Devices Platform User Service_32a78 service entered the running state.
+12/27/2026 2:58:27 AM The Windows Push Notifications User Service_32a78 service entered the running state.
+12/27/2026 2:58:26 AM The Touch Keyboard and Handwriting Panel Service service entered the running state. 
+
+
+
+=== STDERR ===
+#< CLIXML
+<Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04"><Obj S="progress" RefId="0"><TN RefId="0"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj><Obj S="progress" RefId="1"><TNRef RefId="0" /><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>

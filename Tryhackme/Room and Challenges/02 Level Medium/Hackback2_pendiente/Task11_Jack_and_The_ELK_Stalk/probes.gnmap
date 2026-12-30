@@ -1,0 +1,5 @@
+# Nmap 7.98 scan initiated Sat Dec 26 23:33:08 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sV --version-all --script ssl-heartbleed,http-title,http-headers -p 111,8000,9200 --max-parallelism 10 -vv -oA "C:\\Users\\pente\\Documents\\Github\\Github_Apuromafo\\ctf\\Tryhackme\\Room and Challenges\\02 Level Medium\\Hackback2_pendiente\\Task11_Jack_and_The_ELK_Stalk\\probes" 10.80.173.184
+# Ports scanned: TCP(3;111,8000,9200) UDP(0;) SCTP(0;) PROTOCOLS(0;)
+Host: 10.80.173.184 ()	Status: Up
+Host: 10.80.173.184 ()	Ports: 111/closed/tcp//rpcbind///, 8000/open/tcp//http-alt?///, 9200/open/tcp//http//Elasticsearch REST API 6.4.2 (name: sn6hfBl; cluster: elasticsearch; Lucene 7.4.0)/
+# Nmap done at Sat Dec 26 23:35:27 2026 -- 1 IP address (1 host up) scanned in 138.75 seconds

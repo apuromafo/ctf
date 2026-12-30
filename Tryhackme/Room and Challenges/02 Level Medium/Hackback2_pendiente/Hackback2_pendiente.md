@@ -170,16 +170,22 @@
 
 **Explicación:** Forense de compromiso en Windows con preguntas sobre el momento del compromiso, IP del servidor de actualizaciones malicioso (Hint: local DNS cache), logon fallido de Emily (Hint: audit failure), último logon exitoso, comando de la tarea programada "GameOver", web shell backdoor, último comando de powershell y servidor C2 externo del atacante.
 
+**IP máquina:** `10.80.134.226` | **Acceso:** WinRM 5985 `Administrator` / `letmein123!`
+
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | When did the compromise take place? | `[Pendiente]` (Formato: \*\*/\*\*/\*\*\*\*) |
-| 2 | IP of the malicious update server? (Hint: local DNS cache) | `[Pendiente]` (Formato: \*\*.\*.\*.\*) |
-| 3 | When did Emily last attempt, but fail, to logon? (Hint: audit failure) | `[Pendiente]` (Formato: \*\*/\*\*/\*\*\*\* \*:\*\*:\*\* \*\*) |
-| 4 | What user last successfully logged onto the machine? | `[Pendiente]` (Formato: \*\*\*\*) |
-| 5 | What command (with arguments) is run from the scheduled task "GameOver"? | `[Pendiente]` |
-| 6 | Whats the name of the web shell backdoor placed on the system? | `[Pendiente]` (Formato: \*\*\*\*\*.\*\*\*) |
+| 1 | When did the compromise take place? | `12/10/2019` (Formato: \*\*/\*\*/\*\*\*\*) |
+| 2 | IP of the malicious update server? (Hint: local DNS cache) | `10.2.2.2` (Formato: \*\*.\*.\*.\*) |
+| 3 | When did Emily last attempt, but fail, to logon? (Hint: audit failure) | `10/12/2019 7:54:41 PM` (Formato: \*\*/\*\*/\*\*\*\* \*:\*\*:\*\* \*\*) |
+| 4 | What user last successfully logged onto the machine? | `john` (Formato: \*\*\*\*) |
+| 5 | What command (with arguments) is run from the scheduled task "GameOver"? | `C:\TMP\mim.exe sekurlsa::LogonPasswords > C:\TMP\o.txt` |
+| 6 | Whats the name of the web shell backdoor placed on the system? | `index.jsp` (Formato: \*\*\*\*\*.\*\*\*) |
 | 7 | What was the last powershell command to run? | `[Pendiente]` |
-| 8 | What was the attackers external control and command servers IP? | `[Pendiente]` (Formato: \*\*.\*\*.\*.\*) |
+| 8 | What was the attackers external control and command servers IP? | `10.34.2.3` (Formato: \*\*.\*\*.\*.\*) |
+
+**Avance Task 8 (guardado):** IP `10.80.134.226`. Scripts en `Task8_E-Corp_Takeover\`: `task8_forensics*.py` (4 partes), `task8_verify.py`, `task8_q4q7.py`, `task8_q7_*.py`. Evidencia en `evidence/`: DNS cache, security events, system events, archivos C:\TMP (mim.exe, p.exe, nc.ps1, schtasks-backdoor.ps1, WMIBackdoor.ps1, somethingwindows.dmp), index.jsp. Writeup completo en `Task8_E-Corp_Takeover\Task8_E-Corp_Takeover.md` y cadena de custodia en `CHAIN_OF_CUSTODY.md`.
+
+**Pendientes:** Q2 (IP servidor actualizaciones malicioso, formato `**.*.*.*` — NO es `2.18.238.120`, buscar otra IP en DNS cache) y Q7 (último comando PowerShell, formato `**********.*** ************ ****** **** **`).
 
 ### Task 9: [Medium] [Steganography] Now you see me
 
@@ -195,6 +201,8 @@
 | 6 | What was his employee number when he first joined? (Hint: reverse image search) | `7` |
 | 7 | What is flag 7? Think outside the box... (Hint: key=hey iv=seed) | `[Pendiente]` (Formato: \*\*\*\*\*\*\*\*\*\*) |
 
+**Avance flag 7 (guardado):** en `Task9_Now_you_see_me\Task9_Now_you_see_me.md` está el paso a paso de los 6 flags y la sección «Avances del flag 7»: clave/frase `alwaysThinkoutsideTheBox` hallada en el EXIF `Artist: flag6: alwaysThinkoutsideTheBox` de la captura del tutorial DesKel (`img/deskel_task11_10_exif_flag6.png`), candidato a ciphertext `tEXt Artist = 606896a1f71134052436b737ce3c5fe7` de `stegoHackBack2.png`, y todos los scripts de análisis (`task9_*.py`, `deskel_*.py`) en `Task9_Now_you_see_me\`. Sin descifrado válido todavía.
+
 ### Task 10: [Hard] [Web & Networking] Cardboard
 
 **Explicación:** Desafío web & networking con 5 flags. (Formatos de respuesta de 32 caracteres cada uno.)
@@ -209,12 +217,16 @@
 
 ### Task 11: [Medium] [Networking] Jack and The ELK Stalk
 
-**Explicación:** Desafío de networking/ELK: encontrar la contraseña en la base de datos y leer el /root.txt.
+**Explicación:** Elasticsearch 6.4.2 + Kibana 6.4.2 sin autenticación. Flag 1: credenciales en documento del índice `messages` (Elasticsearch 9200). Flag 2: explotación CVE-2019-7609 (Timelion prototype pollution RCE en Kibana 5601) para leer `/root/root.txt`.
 
 | # | Pregunta | Respuesta |
 |---|----------|-----------|
-| 1 | Find the password in the database | `[Pendiente]` |
-| 2 | Read the contents of the /root.txt file | `[Pendiente]` |
+| 1 | Find the password in the database | `9Qs58Ol3AXkMWLxiEyUyyf` (Formato: \**********************) |
+| 2 | Read the contents of the /root.txt file | `someELKfun` (Formato: \**********) |
+
+**Avance Task 11 (guardado):** IP `10.80.173.184`. Scripts en `Task11_Jack_and_The_ELK_Stalk\`: `elk_enum.py` (enum ES), `elk_dump.txt` (documentos con password `l33tperson`/`9Qs58Ol3AXkMWLxiEyUyyf`), `listener.py` (TCP listener), `cve_2019_7609.py` (exploit LandGrey parcheado), `read_root*.py` (adaptaciones para leer /root/root.txt), `kibana_rce*.py` y `kibana_test*.py` (pruebas de endpoints). Writeup completo en `Task11_Jack_and_The_ELK_Stalk\Task11_Jack_and_The_ELK_Stalk.md`.
+
+**Nota:** Esta máquina/escenario se reutilizó en el **Advent of Cyber 1 (2019), Día 24** (misma resolución: ES sin auth + Kibana CVE-2019-7609 RCE).
 
 ### Task 12: [Easy] [Scripting/Linux] Ninja Skills
 

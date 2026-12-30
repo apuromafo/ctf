@@ -1,0 +1,2 @@
+=== type "C:\Users\john\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt" 2>nul ===
+

@@ -1,0 +1,30 @@
+=== PS: Get-WinEvent -FilterHashtable @{LogName='Security'; ID=4625} | Select-Object TimeCreated, @{N='User';E={$_.Properties[5].Value}}, @{N='SourceIP';E={$_.Properties[18].Value}} | Sort-Object TimeCreated -Descending | Select-Object -First 20 ===
+
+TimeCreated           User          SourceIP
+-----------           ----          --------
+10/12/2019 7:54:41 PM emily         -       
+10/12/2019 7:49:30 PM john          -       
+10/12/2019 7:48:28 PM john          -       
+10/12/2019 7:47:50 PM john          -       
+10/12/2019 7:46:53 PM Administrator -       
+10/12/2019 7:46:52 PM Administrator -       
+10/12/2019 7:46:50 PM Administrator -       
+10/12/2019 7:46:49 PM Administrator -       
+10/12/2019 7:46:47 PM Administrator -       
+10/12/2019 7:46:46 PM Administrator -       
+10/12/2019 7:46:45 PM Administrator -       
+10/12/2019 7:46:43 PM Administrator -       
+10/12/2019 7:46:42 PM Administrator -       
+10/12/2019 7:46:40 PM Administrator -       
+10/12/2019 7:46:39 PM John          -       
+10/12/2019 7:46:39 PM Administrator -       
+10/12/2019 7:46:37 PM Administrator -       
+10/12/2019 7:46:35 PM Administrator -       
+10/12/2019 7:46:34 PM Administrator -       
+10/12/2019 7:46:32 PM Administrator -       
+
+
+
+=== STDERR ===
+#< CLIXML
+<Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04"><Obj S="progress" RefId="0"><TN RefId="0"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj><Obj S="progress" RefId="1"><TNRef RefId="0" /><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>

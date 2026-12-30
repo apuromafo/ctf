@@ -1,0 +1,11 @@
+# Nmap 7.98 scan initiated Sat Dec 26 23:25:42 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sV -sC -T3 --max-parallelism 20 -oA "C:\\Users\\pente\\Documents\\Github\\Github_Apuromafo\\ctf\\Tryhackme\\Room and Challenges\\02 Level Medium\\Hackback2_pendiente\\Task11_Jack_and_The_ELK_Stalk\\recon" 10.80.173.184
+Nmap scan report for 10.80.173.184
+Host is up (0.23s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT     STATE SERVICE  VERSION
+111/tcp  open  rpcbind
+8000/tcp open  http     SimpleHTTPServer 0.6 (Python 3.7.4)
+9200/tcp open  wap-wsp?
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec 26 23:29:05 2026 -- 1 IP address (1 host up) scanned in 202.85 seconds

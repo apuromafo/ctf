@@ -1,0 +1,3 @@
+=== dir C:\inetpub\wwwroot /s /b ===
+C:\inetpub\wwwroot\index.jsp
+

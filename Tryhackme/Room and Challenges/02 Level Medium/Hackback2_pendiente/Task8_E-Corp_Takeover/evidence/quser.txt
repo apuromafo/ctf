@@ -1,0 +1,4 @@
+=== quser ===
+ USERNAME              SESSIONNAME        ID  STATE   IDLE TIME  LOGON TIME
+ administrator         rdp-tcp#1           2  Active          .  12/27/2026 2:58 AM
+

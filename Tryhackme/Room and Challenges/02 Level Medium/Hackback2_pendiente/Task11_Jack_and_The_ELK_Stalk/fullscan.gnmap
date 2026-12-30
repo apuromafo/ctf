@@ -1,0 +1,4 @@
+# Nmap 7.98 scan initiated Sat Dec 26 23:44:33 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -p- --max-parallelism 20 -T4 -oA "C:\\Users\\pente\\Documents\\Github\\Github_Apuromafo\\ctf\\Tryhackme\\Room and Challenges\\02 Level Medium\\Hackback2_pendiente\\Task11_Jack_and_The_ELK_Stalk\\fullscan" 10.80.173.184
+Host: 10.80.173.184 ()	Status: Up
+Host: 10.80.173.184 ()	Ports: 22/open/tcp//ssh///, 5601/open/tcp//esmagent///, 8000/open/tcp//http-alt///, 9200/open/tcp//wap-wsp///, 9300/open/tcp//vrace///
+# Nmap done at Sun Dec 27 00:35:27 2026 -- 1 IP address (1 host up) scanned in 3054.67 seconds

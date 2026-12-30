@@ -1,0 +1,4 @@
+=== netstat -ano | findstr ESTABLISHED ===
+  TCP    10.80.134.226:3389     10.80.97.91:35956      ESTABLISHED     560
+  TCP    10.80.134.226:5985     192.168.130.56:13232   ESTABLISHED     4
+

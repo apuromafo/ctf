@@ -1,0 +1,2 @@
+=== dir "C:\Users\emily\" /s /b *ConsoleHost_history.txt 2>nul ===
+

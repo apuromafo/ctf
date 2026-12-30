@@ -1,0 +1,32 @@
+=== schtasks /query /tn "falshupdate22" /fo LIST /v ===
+
+Folder: \
+HostName:                             EC2AMAZ-54OI1AN
+TaskName:                             \falshupdate22
+Next Run Time:                        N/A
+Status:                               Disabled
+Logon Mode:                           Interactive only
+Last Run Time:                        10/12/2019 7:51:55 PM
+Last Result:                          0
+Author:                               Administrator
+Task To Run:                          powershell.exe -WindowStyle Hidden -nop -c ""
+Start In:                             N/A
+Comment:                              N/A
+Scheduled Task State:                 Disabled
+Idle Time:                            Disabled
+Power Management:                     Stop On Battery Mode, No Start On Batteries
+Run As User:                          Administrator
+Delete Task If Not Rescheduled:       Disabled
+Stop Task If Runs X Hours and X Mins: 72:00:00
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Minute 
+Start Time:                           7:13:55 PM
+Start Date:                           10/12/2019
+End Date:                             N/A
+Days:                                 N/A
+Months:                               N/A
+Repeat: Every:                        0 Hour(s), 2 Minute(s)
+Repeat: Until: Time:                  None
+Repeat: Until: Duration:              Disabled
+Repeat: Stop If Still Running:        Disabled
+

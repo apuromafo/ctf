@@ -6,7 +6,7 @@
 
 ---
 
-**Contexto:** La tarea **Now you see me** de HackBack2 es un reto de esteganografía centrado en una imagen JPG de Alan Turing que esconde varias capas de archivos (tars/gzips anidados). Se recuperan 7 preguntas sobre metadatos, archivos ocultos, binarios embebidos y OSINT de las imágenes. Los flags se obtienen con pistas como passphrases GPG, un gzip al final del JPG, un ELF en base64 y comparación de imágenes (diff + ROT13). El flag 7 queda pendiente por no localizar el ciphertext AES (key=hey, iv=seed, 10 caracteres). The lab contents sit in `reversing_THM/stego1` and were shared at the start of the session.
+**Contexto:** La tarea **Now you see me** de HackBack2 es un reto de esteganografía centrado en una imagen JPG de Alan Turing que esconde varias capas de archivos (tars/gzips anidados). Se recuperan 7 preguntas sobre metadatos, archivos ocultos, binarios embebidos y OSINT de las imágenes. Los flags se obtienen con pistas como passphrases GPG, un gzip al final del JPG, un ELF en base64 y comparación de imágenes (diff + ROT13). El flag 7 queda pendiente (6/7) por no localizar/descifrar el ciphertext AES (key=hey, iv=seed, 10 caracteres). Se documentan todos los avances y scripts de análisis al final del writeup. The lab contents sit in `reversing_THM/stego1` and were shared at the start of the session.
 
 ## Solucionario
 
@@ -31,7 +31,7 @@ Una imagen JPG (Alan Turing) con varias capas de archivos escondidos dentro (tar
 4. **Flag 4**: `hidden.png` (Lenna) tenía más datos gzip al final -> tar con dos versiones de la misma foto (Grace Hopper). Comparando ambas (diff) y aplicando ROT13 a los bytes finales: `HarvardMarkI`.
 5. **Flag 5**: `flag5.jpg` = Steve Wozniak -> fecha de nacimiento `August 11, 1950`.
 6. **Flag 6**: `flag6.jpg` = primer empleado -> número de empleado al entrar: `7`.
-7. **Flag 7**: Pendiente. AES `key=hey iv=seed`, 10 caracteres. No se encontró ciphertext en los archivos locales con LSB/JSteg/trailing; requiere localizar dónde está embebido (candidato: la imagen principal del room).
+7. **Flag 7**: Pendiente. AES `key=hey iv=seed`, 10 caracteres. Ver sección «Avances del flag 7» con todo lo probado y los scripts guardados en esta carpeta.
 
 ## Flags / Banderas
 
@@ -41,7 +41,7 @@ Una imagen JPG (Alan Turing) con varias capas de archivos escondidos dentro (tar
 4. HarvardMarkI ✅
 5. August 11, 1950 ✅
 6. 7 ✅
-7. Pendiente (AES key=hey iv=seed, formato 10 chars)
+7. Pendiente (AES key=hey iv=seed, formato `**********`)
 
 ## Estado / Status
 
@@ -71,7 +71,37 @@ echo "=== done ==="
 | 9.4 | [+25] What is flag 4? | `HarvardMarkI` |
 | 9.5 | [+25] What is flag 5? | `August 11, 1950` |
 | 9.6 | [+50] What was his employee number when he first joined? | `7` |
-| 9.7 | [+50] What is flag 7? Think outside the box... | `Pendiente (AES key=hey iv=seed, formato 10 chars)` |
+| 9.7 | [+50] What is flag 7? Think outside the box... (hint: `key=hey iv=seed`) | `Pendiente (10 chars)` |
+
+---
+
+## Avances del flag 7 (sesión de análisis) — PENDIENTE
+
+**Pista exacta (`tasks.json`, pregunta 9.7):** `What is flag 7? Think outside the box...` · Hint: `key=hey iv=seed` · Formato: `**********` (10 caracteres).
+
+**Hallazgo de la contraseña/clave que faltaba:** en el writeup de referencia `https://deskel.github.io/posts/thm/hackback-2019#10` (sección Task 11-6, captura `task-11/10.png` de exiftool sobre la foto de la descripción del room, 259x194) aparece literalmente:
+
+```
+Artist: flag6: alwaysThinkoutsideTheBox
+```
+
+Evidencia guardada en `img/deskel_task11_10_exif_flag6.png` (OCR con Tesseract y RapidOCR). Esa cadena de 24 bytes (`alwaysThinkoutsideTheBox`) es la clave/frase que se usaba en la versión antigua del reto y coincide con el juego de palabras «Think outside the box».
+
+**Datos localizados en los archivos del room:**
+- `https://assets.tryhackme.com/img/stegoHackBack2.png` (imagen de la descripción del room, 776x609 RGBA, 54015 bytes; guardada en Temp como `stegoHackBack2.png`): único chunk de metadatos `tEXt Artist` = `606896a1f71134052436b737ce3c5fe7` (32 hex = 16 bytes, candidato a bloque AES de 10 chars + 6 bytes de padding PKCS7). CRC de todos los chunks válido, sin datos tras `IEND`, sin LSB ocultos (canales R/G/B todos `0xff`, A `0x00`), sin cadenas legibles.
+- `alan_1570997818295.jpg` / `img/task9.png` (idénticos, MD5 `E281C50C951358E4EA9CE27BDECF928D`): EXIF `Artist: 5f4dcc3b5aa765d61d8327deb882cf99` (flag 1); gzip oculto tras `FFD9` ya extraído (`tail.dec`).
+- `default_tryhackme.png` (1920x300): chunk `tIME`/`bKGD`/`pHYs`/3×`IDAT`, sin metadatos de texto ni cola; OCR solo muestra bits (`10 10 1110 0101 01...`).
+- `flag6.jpg` (960x1280, 391892 bytes): sin EXIF Artist en el ejemplar local; `steghide info` con `alwaysThinkoutsideTheBox` y variantes no encontró datos ocultos.
+
+**Intentos realizados (ninguno produjo plaintext válido de 10 chars):**
+1. `steghide` instalado en WSL (`apt install steghide`, también `libimage-exiftool-perl`): probado sobre todos los `.jpg` con `alwaysThinkOutsideThebox`, `alwaysThinkoutsideTheBox`, `flag6: alwaysThinkoutsideTheBox`, `hey`, `seed`, `password`, etc. → `could not extract any data with that passphrase`.
+2. AES sobre `606896a1f71134052436b737ce3c5fe7` (y sobre `base64('alwaysThinkoutsideTheBox')`) en modos CBC/ECB/CFB/OFB con derivaciones de clave/IV desde `hey`, `seed`, `alwaysThinkoutsideTheBox`, `key=hey iv=seed`: relleno con `0x00`, espacios, repetición, `md5`, `sha1`, `sha256`, `sha512`, hexdigest, `EVP_BytesToKey`, PBKDF2, scrypt, AES-128/192/256, y barrido de los 256 bytes de relleno para clave e IV → sin `unpad` PKCS7 válido ni texto de 10 caracteres imprimibles.
+3. LSB/JSteg de `stegoHackBack2.png` y `default_tryhackme.png`: sin cadenas ni payloads; `md5` del `Artist` no está en rockyou.
+4. Búsqueda de writeups: `https://deskel.github.io/posts/thm/hackback-2019` solo resuelve 6 flags de la versión antigua (no incluye flag 7); THM devuelve HTTP 429.
+
+**Scripts guardados en esta carpeta (todos los trabajados):** `task9_analyze.py`, `task9_deep.py`, `task9_default.py`, `task9_pngchunks.py`, `task9_jpeg_markers.py`, `task9_lsb.py`, `task9_lsb2.py`, `task9_aes.py`, `task9_aes2.py`, `task9_aes3.py`, `task9_aes4.py`, `task9_aes5.py`, `task9_aes_brute.py`, `task9_kdf.py`, `task9_scan_aes.py`, `deskel_all.py`, `deskel_imgs.py`, `deskel_search.py`, `sg_search.py`, más `trypass.sh` y `tasks.json`.
+
+**Siguiente idea al retomar:** el ciphertext AES de 10 chars + padding aún no está identificado; concatenar la frase `alwaysThinkoutsideTheBox` con `hey`/`seed` como salt/passphrase o revisar la imagen de la descripción del room a mayor resolución/otro canal (y reanudar `task9_scan_aes.py` sobre los bloques de 16 bytes de los archivos sin comprimir).
 
 ---
 

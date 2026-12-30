@@ -1,0 +1,12 @@
+# Nmap 7.98 scan initiated Sat Dec 26 23:44:33 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -p- --max-parallelism 20 -T4 -oA "C:\\Users\\pente\\Documents\\Github\\Github_Apuromafo\\ctf\\Tryhackme\\Room and Challenges\\02 Level Medium\\Hackback2_pendiente\\Task11_Jack_and_The_ELK_Stalk\\fullscan" 10.80.173.184
+Nmap scan report for 10.80.173.184
+Host is up (0.23s latency).
+Not shown: 63181 closed tcp ports (reset), 2349 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+5601/tcp open  esmagent
+8000/tcp open  http-alt
+9200/tcp open  wap-wsp
+9300/tcp open  vrace
+
+# Nmap done at Sun Dec 27 00:35:27 2026 -- 1 IP address (1 host up) scanned in 3054.67 seconds

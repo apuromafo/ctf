@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.98 scan initiated Sat Dec 26 23:33:08 2026 as: &quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -sV -&#45;version-all -&#45;script ssl-heartbleed,http-title,http-headers -p 111,8000,9200 -&#45;max-parallelism 10 -vv -oA &quot;C:\\Users\\pente\\Documents\\Github\\Github_Apuromafo\\ctf\\Tryhackme\\Room and Challenges\\02 Level Medium\\Hackback2_pendiente\\Task11_Jack_and_The_ELK_Stalk\\probes&quot; 10.80.173.184 -->
+<nmaprun scanner="nmap" args="&quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -sV -&#45;version-all -&#45;script ssl-heartbleed,http-title,http-headers -p 111,8000,9200 -&#45;max-parallelism 10 -vv -oA &quot;C:\\Users\\pente\\Documents\\Github\\Github_Apuromafo\\ctf\\Tryhackme\\Room and Challenges\\02 Level Medium\\Hackback2_pendiente\\Task11_Jack_and_The_ELK_Stalk\\probes&quot; 10.80.173.184" start="1798338788" startstr="Sat Dec 26 23:33:08 2026" version="7.98" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="3" services="111,8000,9200"/>
+<verbose level="2"/>
+<debugging level="0"/>
+<taskbegin task="NSE" time="1798338789"/>
+<taskend task="NSE" time="1798338789"/>
+<taskbegin task="NSE" time="1798338789"/>
+<taskend task="NSE" time="1798338789"/>
+<taskbegin task="Ping Scan" time="1798338790"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="10.80.173.184" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<taskend task="Ping Scan" time="1798338790" extrainfo="1 total hosts"/>
+<taskbegin task="Parallel DNS resolution of 1 host." time="1798338790"/>
+<taskend task="Parallel DNS resolution of 1 host." time="1798338791"/>
+<taskbegin task="SYN Stealth Scan" time="1798338791"/>
+<taskend task="SYN Stealth Scan" time="1798338791" extrainfo="3 total ports"/>
+<taskbegin task="Service scan" time="1798338791"/>
+<taskend task="Service scan" time="1798338892" extrainfo="2 services on 1 host"/>
+<taskbegin task="NSE" time="1798338892"/>
+<taskend task="NSE" time="1798338918"/>
+<taskbegin task="NSE" time="1798338918"/>
+<taskend task="NSE" time="1798338927"/>
+<host starttime="1798338791" endtime="1798338927"><status state="up" reason="echo-reply" reason_ttl="253"/>
+<address addr="10.80.173.184" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="111"><state state="closed" reason="reset" reason_ttl="253"/><service name="rpcbind" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8000"><state state="open" reason="syn-ack" reason_ttl="253"/><service name="http-alt" method="table" conf="3"/></port>
+<port protocol="tcp" portid="9200"><state state="open" reason="syn-ack" reason_ttl="253"/><service name="http" product="Elasticsearch REST API" version="6.4.2" extrainfo="name: sn6hfBl; cluster: elasticsearch; Lucene 7.4.0" method="probed" conf="10"><cpe>cpe:/a:elasticsearch:elasticsearch:6.4.2</cpe></service><script id="http-headers" output="&#xa;  content-type: application/json; charset=UTF-8&#xa;  content-length: 493&#xa;  &#xa;  (Request type: HEAD)&#xa;"/><script id="http-title" output="Site doesn&apos;t have a title (application/json; charset=UTF-8)."></script></port>
+</ports>
+<times srtt="229109" rttvar="96827" to="616417"/>
+</host>
+<taskbegin task="NSE" time="1798338927"/>
+<taskend task="NSE" time="1798338927"/>
+<taskbegin task="NSE" time="1798338927"/>
+<taskend task="NSE" time="1798338927"/>
+<runstats><finished time="1798338927" timestr="Sat Dec 26 23:35:27 2026" summary="Nmap done at Sat Dec 26 23:35:27 2026; 1 IP address (1 host up) scanned in 138.75 seconds" elapsed="138.75" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

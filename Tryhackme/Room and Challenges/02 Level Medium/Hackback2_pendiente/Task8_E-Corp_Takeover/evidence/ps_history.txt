@@ -1,0 +1,12 @@
+=== PS: Get-Content (Get-PSReadlineOption).HistorySavePath -Tail 50 ===
+
+=== STDERR ===
+Get-Content : Cannot find path 
+'C:\Users\Administrator\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt' because it 
+does not exist.
+At line:1 char:1
++ Get-Content (Get-PSReadlineOption).HistorySavePath -Tail 50
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Admini...ost_history.txt:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand

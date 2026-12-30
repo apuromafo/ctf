@@ -1,0 +1,2 @@
+=== dir "C:\Users\emily\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\" /s /b 2>nul ===
+

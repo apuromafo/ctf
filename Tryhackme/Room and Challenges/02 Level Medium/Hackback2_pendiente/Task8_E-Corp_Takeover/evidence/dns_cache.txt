@@ -1,0 +1,216 @@
+=== ipconfig /displaydns ===
+
+Windows IP Configuration
+
+    1.0.0.127.in-addr.arpa
+    ----------------------------------------
+    Record Name . . . . . : 1.0.0.127.in-addr.arpa.
+    Record Type . . . . . : 12
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 8
+    Section . . . . . . . : Answer
+    PTR Record  . . . . . : www.virustotal.com
+
+
+    Record Name . . . . . : 1.0.0.127.in-addr.arpa.
+    Record Type . . . . . : 12
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 8
+    Section . . . . . . . : Answer
+    PTR Record  . . . . . : www.www.com
+
+
+    Record Name . . . . . : 1.0.0.127.in-addr.arpa.
+    Record Type . . . . . : 12
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 8
+    Section . . . . . . . : Answer
+    PTR Record  . . . . . : dci.sophosupd.com
+
+
+    Record Name . . . . . : 1.0.0.127.in-addr.arpa.
+    Record Type . . . . . : 12
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 8
+    Section . . . . . . . : Answer
+    PTR Record  . . . . . : www.virustotal.com
+
+
+    Record Name . . . . . : 1.0.0.127.in-addr.arpa.
+    Record Type . . . . . : 12
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 8
+    Section . . . . . . . : Answer
+    PTR Record  . . . . . : www.www.com
+
+
+    Record Name . . . . . : 1.0.0.127.in-addr.arpa.
+    Record Type . . . . . : 12
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 8
+    Section . . . . . . . : Answer
+    PTR Record  . . . . . : dci.sophosupd.com
+
+
+    Record Name . . . . . : 1.0.0.127.in-addr.arpa.
+    Record Type . . . . . : 12
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 8
+    Section . . . . . . . : Answer
+    PTR Record  . . . . . : www.virustotal.com
+
+
+    Record Name . . . . . : 1.0.0.127.in-addr.arpa.
+    Record Type . . . . . : 12
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 8
+    Section . . . . . . . : Answer
+    PTR Record  . . . . . : www.www.com
+
+
+    Record Name . . . . . : 1.0.0.127.in-addr.arpa.
+    Record Type . . . . . : 12
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 8
+    Section . . . . . . . : Answer
+    PTR Record  . . . . . : dci.sophosupd.com
+
+
+    go.microsoft.com
+    ----------------------------------------
+    Record Name . . . . . : go.microsoft.com
+    Record Type . . . . . : 5
+    Time To Live  . . . . : 16
+    Data Length . . . . . : 8
+    Section . . . . . . . : Answer
+    CNAME Record  . . . . : go.microsoft.com.edgekey.net
+
+
+    Record Name . . . . . : go.microsoft.com.edgekey.net
+    Record Type . . . . . : 5
+    Time To Live  . . . . : 16
+    Data Length . . . . . : 8
+    Section . . . . . . . : Answer
+    CNAME Record  . . . . : e11290.dspg.akamaiedge.net
+
+
+    Record Name . . . . . : e11290.dspg.akamaiedge.net
+    Record Type . . . . . : 1
+    Time To Live  . . . . : 16
+    Data Length . . . . . : 4
+    Section . . . . . . . : Answer
+    A (Host) Record . . . : 2.18.238.120
+
+
+    dci.sophosupd.com
+    ----------------------------------------
+    No records of type AAAA
+
+
+    dci.sophosupd.com
+    ----------------------------------------
+    Record Name . . . . . : dci.sophosupd.com
+    Record Type . . . . . : 1
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 4
+    Section . . . . . . . : Answer
+    A (Host) Record . . . : 127.0.0.1
+
+
+    Record Name . . . . . : dci.sophosupd.com
+    Record Type . . . . . : 1
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 4
+    Section . . . . . . . : Answer
+    A (Host) Record . . . : 127.0.0.1
+
+
+    Record Name . . . . . : dci.sophosupd.com
+    Record Type . . . . . : 1
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 4
+    Section . . . . . . . : Answer
+    A (Host) Record . . . : 127.0.0.1
+
+
+    sls.update.microsoft.com
+    ----------------------------------------
+    Record Name . . . . . : sls.update.microsoft.com
+    Record Type . . . . . : 5
+    Time To Live  . . . . : 115
+    Data Length . . . . . : 8
+    Section . . . . . . . : Answer
+    CNAME Record  . . . . : glb.sls.prod.dcat.dsp.trafficmanager.net
+
+
+    Record Name . . . . . : glb.sls.prod.dcat.dsp.trafficmanager.net
+    Record Type . . . . . : 1
+    Time To Live  . . . . : 115
+    Data Length . . . . . : 4
+    Section . . . . . . . : Answer
+    A (Host) Record . . . : 74.178.240.61
+
+
+    www.virustotal.com
+    ----------------------------------------
+    No records of type AAAA
+
+
+    www.virustotal.com
+    ----------------------------------------
+    Record Name . . . . . : www.virustotal.com
+    Record Type . . . . . : 1
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 4
+    Section . . . . . . . : Answer
+    A (Host) Record . . . : 127.0.0.1
+
+
+    Record Name . . . . . : www.virustotal.com
+    Record Type . . . . . : 1
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 4
+    Section . . . . . . . : Answer
+    A (Host) Record . . . : 127.0.0.1
+
+
+    Record Name . . . . . : www.virustotal.com
+    Record Type . . . . . : 1
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 4
+    Section . . . . . . . : Answer
+    A (Host) Record . . . : 127.0.0.1
+
+
+    www.www.com
+    ----------------------------------------
+    No records of type AAAA
+
+
+    www.www.com
+    ----------------------------------------
+    Record Name . . . . . : www.www.com
+    Record Type . . . . . : 1
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 4
+    Section . . . . . . . : Answer
+    A (Host) Record . . . : 127.0.0.1
+
+
+    Record Name . . . . . : www.www.com
+    Record Type . . . . . : 1
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 4
+    Section . . . . . . . : Answer
+    A (Host) Record . . . : 127.0.0.1
+
+
+    Record Name . . . . . : www.www.com
+    Record Type . . . . . : 1
+    Time To Live  . . . . : 604492
+    Data Length . . . . . : 4
+    Section . . . . . . . : Answer
+    A (Host) Record . . . : 127.0.0.1
+
+
+

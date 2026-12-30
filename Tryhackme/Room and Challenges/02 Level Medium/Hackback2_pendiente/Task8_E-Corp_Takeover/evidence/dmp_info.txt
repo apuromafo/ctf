@@ -1,0 +1,10 @@
+=== dir C:\TMP\somethingwindows.dmp ===
+ Volume in drive C has no label.
+ Volume Serial Number is C604-FB4A
+
+ Directory of C:\TMP
+
+10/12/2019  07:07 PM        47,653,474 somethingwindows.dmp
+               1 File(s)     47,653,474 bytes
+               0 Dir(s)  18,911,117,312 bytes free
+

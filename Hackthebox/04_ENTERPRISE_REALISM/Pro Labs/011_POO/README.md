@@ -1,80 +1,34 @@
- 
-# P.O.O. - Professional Offensive Operations
+# POO
 
-## Mission / Misión
+## Descripción
 
-**EN:** Professional Offensive Operations is a rising name in the cyber security world. Lately they've been working into migrating core services and components to a state of the art cluster which offers cutting edge software and hardware.
+POO es un Pro Lab de HackTheBox diseñado como entorno de aprendizaje y práctica de pentesting.
 
-**ES:** Professional Offensive Operations es un nombre emergente en el mundo de la ciberseguridad. Últimamente han estado trabajando en la migración de servicios y componentes centrales a un clúster de última generación que ofrece software y hardware de vanguardia.
+## Reto
 
----
+- **Plataforma:** HackTheBox
+- **Tipo:** Pro Lab
+- **Flags:** 5
+- **Enlace:** [HackTheBox - POO](https://app.hackthebox.com/labs/Poo) *(reemplazar con el enlace real si es diferente)*
 
-## What is P.O.O.? / ¿Qué es P.O.O.?
+## Flags
 
-**EN:** P.O.O. is designed to put your skills in enumeration, lateral movement, and privilege escalation to the test within a small Active Directory environment configured with the latest and greatest operating systems and technologies. The goal is to compromise the perimeter host, escalate privileges and ultimately compromise the domain while collecting several flags along the way.
+| # | Reto / Categoría | Flag |
+|---|------------------|------|
+| 1 | — | `POO{fcfb0767f5bd3cbc22f40ff5011ad555}` |
+| 2 | — | `POO{88d829eb39f2d11697e689d779810d42}` |
+| 3 | — | `POO{4882bd2ccfd4b5318978540d9843729f}` |
+| 4 | — | `POO{ff87c4fe10e2ef096f9a96a01c646f8f}` |
+| 5 | — | `POO{1196ef8bc523f084ad1732a38a0851d6}` |
 
-**ES:** P.O.O. está diseñado para poner a prueba tus habilidades en enumeración, movimiento lateral y escalada de privilegios dentro de un entorno pequeño de Active Directory configurado con los últimos sistemas operativos y tecnologías. El objetivo es comprometer el host perimetral, escalar privilegios y, finalmente, comprometer el dominio mientras se recolectan varias flags en el camino.
+## Disclaimer
 
----
+Este documento y su contenido tienen un propósito **estrictamente educativo y de aprendizaje**. Toda la información proporcionada debe usarse únicamente en entornos donde se tenga autorización explícita para realizar pruebas de seguridad (por ejemplo, laboratorios propios, máquinas vulnerables proporcionadas por plataformas de entrenamiento como HackTheBox, o entornos con permiso escrito del propietario).
 
-## Targeted Audience / ¿A quién va dirigido?
+El autor no se hace responsable del mal uso de la información aquí contenida. El acceso no autorizado a sistemas informáticos es ilegal y está penado por la ley.
 
-**EN:** P.O.O. is designed for penetration testers and red teamers in search of a quick and challenging lab in order to hone their engagement skills.
+> **Nota:** Si solo vas a copiar las flags en HTB, no las pegues de inmediato. HTB puede banearte. Intenta resolver los retos y usa esto únicamente como respaldo educativo.
 
-**ES:** P.O.O. está diseñado para penetration testers y red teamers que buscan un laboratorio rápido y desafiante para perfeccionar sus habilidades de compromiso (engagement).
+## Tutorial
 
----
-
-## Requirements & Mindset / Requisitos y Mentalidad
-
-### Skills / Habilidades
-
-* **EN:** A grasp of penetration testing methodologies. / **ES:** Comprensión de las metodologías de penetration testing.
-* **EN:** An understanding of the Linux and Windows operating system. / **ES:** Conocimiento de los sistemas operativos Linux y Windows.
-* **EN:** Basic knowledge of Active Directory. / **ES:** Conocimientos básicos de Active Directory.
-* **EN:** Knowledge in web application attacks. / **ES:** Conocimiento en ataques a aplicaciones web.
-
-### Attitude / Actitud
-
-* **EN:** A willingness to undertake a significant amount of research. / **ES:** Disposición para realizar una cantidad significativa de investigación.
-* **EN:** Patience and perseverance. / **ES:** Paciencia y perseverancia.
-* **EN:** Thinking outside the box. / **ES:** Pensar fuera de la caja (creatividad).
-
----
-
-## Learning Outcomes / ¿Qué ganarás?
-
-**EN:** Upon completion of this lab, players will have a good understanding of Active Directory attacks and be well versed in the following areas:
-
-**ES:** Al completar este laboratorio, los jugadores tendrán una buena comprensión de los ataques de Active Directory y dominarán las siguientes áreas:
-
-| Area / Área | Description / Descripción |
-| --- | --- |
-| **Enumeration** | Enumeración general de sistemas y servicios. |
-| **Active Directory Attacks** | Enumeración y ataques específicos de AD. |
-| **Lateral Movement** | Técnicas de movimiento lateral entre sistemas. |
-| **Privilege Escalation** | Escalada de privilegios local (LPE). |
-| **Situational Awareness** | Reconocimiento del entorno y conciencia situacional. |
-| **Web App Attacks** | Enumeración y ataques a aplicaciones web. |
-
-
-### 🛠️ Technical Details
-| Feature | Detail |
-| :--- | :--- |
-| **ID** | 11 |
-| **Identifier** | POO |
-| **Skill Level** | BEGINNER |
-| **Category** | Red Team Operator |
-| **Level** | 1 |
-| **Machines** | 2 |
-| **Flags** | 5 |
-| **Lab Servers** | 2 |
-| **Release Date** | 2018-04-02 |
-| **Type** | Mini Lab |
-| **Status** | PAID |
-
-
----
-
-*Documentación para propósitos educativos y registro de CTF.*
- 
+Para el paso a paso detallado, consultar el archivo `11_POO.md`.
